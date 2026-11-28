@@ -478,6 +478,19 @@
       "speakers": 10,
       "clips": 125,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Fire_Rescue_-_Med-1_Ambulance_Push-in_Ceremony-E3ZC6Y3MEqw": {
+      "identifier": "cochwy-Cheyenne_Fire_Rescue_-_Med-1_Ambulance_Push-in_Ceremony-E3ZC6Y3MEqw",
+      "date": "2026-09-03",
+      "title": "Cheyenne Fire Rescue - Med-1 Ambulance Push-in Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-09-03-E3ZC6Y3MEqw",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-09-03-E3ZC6Y3MEqw",
+      "index_path": "speaker-videos/2026-09-03_Cheyenne_Fire_Rescue_-_Med-1_Ambulance_Push-in_Ce/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-09-03_Cheyenne_Fire_Rescue_-_Med-1_Ambulance_Push-in_Ce/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
