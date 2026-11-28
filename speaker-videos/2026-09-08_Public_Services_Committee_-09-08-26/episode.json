@@ -1,0 +1,86 @@
+{
+  "identifier": "cochwy-Public_Services_Committee_-09-08-26-znfsfJ9O0mo",
+  "title": "Public Services Committee -09-08-26",
+  "date": "2026-09-08",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-09-08-znfsfJ9O0mo",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-09-08-znfsfJ9O0mo",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Public_Services_Committee_-09-08-26-znfsfJ9O0mo",
+  "archive_stream_url": "https://archive.org/download/cochwy-Public_Services_Committee_-09-08-26-znfsfJ9O0mo/Public_Services_Committee_-09-08-26-znfsfJ9O0mo.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_08",
+      "clips_count": 31,
+      "size_bytes": 165119058,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_01_Voice_Cluster_08_31_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 15,
+      "size_bytes": 121247416,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_02_Voice_Cluster_02_15_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Meeting_Chair",
+      "clips_count": 12,
+      "size_bytes": 38807064,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_03_Meeting_Chair_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_04",
+      "clips_count": 12,
+      "size_bytes": 17671380,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_04_Voice_Cluster_04_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_03",
+      "clips_count": 23,
+      "size_bytes": 51675776,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_05_Voice_Cluster_03_23_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_09",
+      "clips_count": 2,
+      "size_bytes": 3139374,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_06_Voice_Cluster_09_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_01",
+      "clips_count": 26,
+      "size_bytes": 192532113,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_07_Voice_Cluster_01_26_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_07",
+      "clips_count": 1,
+      "size_bytes": 511728,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_08_Voice_Cluster_07_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 1442551,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_10_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_05",
+      "clips_count": 2,
+      "size_bytes": 2371221,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-09-08-znfsfJ9O0mo/Speaker_11_Voice_Cluster_05_02_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 1188.16,
+      "hms": "00h19m48s",
+      "summary": "Number 12G, ordinance, second reading, annexing to the city of Cheyenne, Wyoming, land west of Roundtop Road and adjacent to HappyJack Road."
+    },
+    {
+      "start": 4110.56,
+      "hms": "01h08m31s",
+      "summary": "Okay. This item will move forward with a recommendation to approve at the next meeting of the council on second reading. Next item please. Number 12H. Ordinance, second reading, amending the official zoning map of the city of Cheyenne, establishing the zoning classification of AG"
+    }
+  ],
+  "turns_count": 125
+}
