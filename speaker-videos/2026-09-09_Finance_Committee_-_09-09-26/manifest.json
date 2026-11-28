@@ -1,0 +1,702 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 43.12,
+    "end": 100.47,
+    "hms": "00h00m43s-00h01m40s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h00m43s-00h01m40s.mp4",
+    "text_preview": "September 9th, 2026 finance committee uh meeting. A couple of housekeeping items. If you could make sure that your phone is either on vibrate or muted. Um, anybody who wants to make public comment, please approach the po"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 100.48,
+    "end": 101.83,
+    "hms": "00h01m40s-00h01m42s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn01_global002_00h01m40s-00h01m42s.mp4",
+    "text_preview": "Staff report, please."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 101.84,
+    "end": 135.51,
+    "hms": "00h01m42s-00h02m16s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn01_global003_00h01m42s-00h02m16s.mp4",
+    "text_preview": "Members of the committee, Kylie Soden, city clerk. The item before you is an application for a transfer of location and ownership of retail liquor license submitted by Capital City Hospitality LLC doing business as Wyomi"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 135.52,
+    "end": 149.83,
+    "hms": "00h02m16s-00h02m30s",
+    "file_name": "Speaker_04_Meeting_Chair_turn01_global004_00h02m16s-00h02m30s.mp4",
+    "text_preview": "Any questions for staff? none, we will go out to uh the public for public comment."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 152.24,
+    "end": 201.51,
+    "hms": "00h02m32s-00h03m22s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn01_global005_00h02m32s-00h03m22s.mp4",
+    "text_preview": "Welcome. Thank you. Um I'm John Johnson. I'm representing Capitol City Hospitality. Um we purchased the Big Lots building. I recognize you guys from a couple weeks ago. We purchased the Big Lots building down there at 35"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 201.52,
+    "end": 204.63,
+    "hms": "00h03m22s-00h03m25s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn01_global006_00h03m22s-00h03m25s.mp4",
+    "text_preview": "Any questions for Mr. Johnson?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 204.64,
+    "end": 215.51,
+    "hms": "00h03m25s-00h03m36s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global007_00h03m25s-00h03m36s.mp4",
+    "text_preview": "Well, thank you for being here, sir, and we uh we look forward to uh the possibilities that uh your project or is putting before us. So,"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 215.52,
+    "end": 227.67,
+    "hms": "00h03m36s-00h03m48s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn02_global008_00h03m36s-00h03m48s.mp4",
+    "text_preview": "thank you. Thank you. Thank you. Any other comments from the public? the committee?"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_07_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 227.68,
+    "end": 232.31,
+    "hms": "00h03m48s-00h03m52s",
+    "file_name": "Speaker_07_Voice_Cluster_08_turn01_global009_00h03m48s-00h03m52s.mp4",
+    "text_preview": "Mr. Chairman, um I move uh to approve."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 233.04,
+    "end": 243.43,
+    "hms": "00h03m53s-00h04m03s",
+    "file_name": "Speaker_04_Meeting_Chair_turn02_global010_00h03m53s-00h04m03s.mp4",
+    "text_preview": "It's been moved and approved. Uh any comments from the from the committee hearing? None. All those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 244.8,
+    "end": 254.87,
+    "hms": "00h04m05s-00h04m15s",
+    "file_name": "Speaker_04_Meeting_Chair_turn03_global011_00h04m05s-00h04m15s.mp4",
+    "text_preview": "I. That item uh was I unanimously. So uh there is no opposition. That item will move forward. Next item, please."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 254.88,
+    "end": 265.19,
+    "hms": "00h04m15s-00h04m25s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn01_global012_00h04m15s-00h04m25s.mp4",
+    "text_preview": "Number 9D. Contract between the city of Cheyenne, Office of Youth Alternatives, and Laramie County to provide services to the Larmy County Juvenile Crisis Shelter."
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 265.2,
+    "end": 307.19,
+    "hms": "00h04m25s-00h05m07s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn03_global013_00h04m25s-00h05m07s.mp4",
+    "text_preview": "Staff report. can remember, so I know it's something we do each and every year. Um, chair through you. I do know um that youth alternatives um is responding or has been responding this week um to a situation at one of th"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_10_Jay_Sullivan",
+    "speaker_turn": 1,
+    "start": 307.2,
+    "end": 316.15,
+    "hms": "00h05m07s-00h05m16s",
+    "file_name": "Speaker_10_Jay_Sullivan_turn01_global014_00h05m07s-00h05m16s.mp4",
+    "text_preview": "committee members, this is Jay Sullivan, the director of youth alternatives. I think I was just let in as a as a panelist. Um, can you hear me? Okay,"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 316.16,
+    "end": 317.99,
+    "hms": "00h05m16s-00h05m18s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global015_00h05m16s-00h05m18s.mp4",
+    "text_preview": "we can, sir. Go ahead, Jay."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 318.0,
+    "end": 345.75,
+    "hms": "00h05m18s-00h05m46s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn01_global016_00h05m18s-00h05m46s.mp4",
+    "text_preview": "Awesome. Thank you, Amber. Thank you for uh filling in. Um the item before the uh the committee is a a standing contract that we've had with the council uh to provide uh crisis center uh counseling services uh to youth b"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_11_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 345.76,
+    "end": 349.75,
+    "hms": "00h05m46s-00h05m50s",
+    "file_name": "Speaker_11_Voice_Cluster_07_turn01_global017_00h05m46s-00h05m50s.mp4",
+    "text_preview": "Any questions or comments for Mr. Sullivan? Dr. Emmens."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 349.76,
+    "end": 372.39,
+    "hms": "00h05m50s-00h06m12s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn02_global018_00h05m50s-00h06m12s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. I don't have a question, but I do have a comment. Um, I work uh real close with Youth Alternatives through the Juvenile Justice Joint Powers Board, and this is a critical um asset to our communit"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 372.4,
+    "end": 389.03,
+    "hms": "00h06m12s-00h06m29s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn04_global019_00h06m12s-00h06m29s.mp4",
+    "text_preview": "Thank you, Dr. Emmens. Anyone else? Hearing none, let's go out to the public for public comment. All right. Do I have a motion from the committee?"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 389.04,
+    "end": 397.51,
+    "hms": "00h06m29s-00h06m38s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn03_global020_00h06m29s-00h06m38s.mp4",
+    "text_preview": "Mr. Chairman, I move to accept the bid in the amount not to exceed the ma the amount of $95,799."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 398.24,
+    "end": 419.51,
+    "hms": "00h06m38s-00h07m00s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global021_00h06m38s-00h07m00s.mp4",
+    "text_preview": "It's been moved and seconded. Comments from the committee hearing. None. I just want to echo what my colleague said. Uh Mr. Sullivan, we're very lucky to have youth alternatives in our community and you all have been mak"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 419.52,
+    "end": 425.67,
+    "hms": "00h07m00s-00h07m06s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn02_global022_00h07m00s-00h07m06s.mp4",
+    "text_preview": "Um, chairman, committee members, thank you so much for your your continued support. So,"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 425.68,
+    "end": 431.27,
+    "hms": "00h07m06s-00h07m11s",
+    "file_name": "Speaker_04_Meeting_Chair_turn04_global023_00h07m06s-00h07m11s.mp4",
+    "text_preview": "with that, uh, all those in favor of the contract, please signify by saying I."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 431.28,
+    "end": 434.07,
+    "hms": "00h07m11s-00h07m14s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn05_global024_00h07m11s-00h07m14s.mp4",
+    "text_preview": "I. I."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 5,
+    "start": 434.08,
+    "end": 438.55,
+    "hms": "00h07m14s-00h07m19s",
+    "file_name": "Speaker_04_Meeting_Chair_turn05_global025_00h07m14s-00h07m19s.mp4",
+    "text_preview": "No one's opposed. That item moves forward. Next item, please."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 438.56,
+    "end": 452.79,
+    "hms": "00h07m19s-00h07m33s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn02_global026_00h07m19s-00h07m33s.mp4",
+    "text_preview": "Number 9 C. Contract between the city of Cheyenne, Office of Youth Alternatives, and Larmy County to provide probation diversion services to youth appearing in both the Laramie County Circuit Court and the Municipal Cour"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 452.8,
+    "end": 454.15,
+    "hms": "00h07m33s-00h07m34s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn02_global027_00h07m33s-00h07m34s.mp4",
+    "text_preview": "Staff report."
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 454.16,
+    "end": 478.79,
+    "hms": "00h07m34s-00h07m59s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn03_global028_00h07m34s-00h07m59s.mp4",
+    "text_preview": "Mr. Chairman, committee members, Jay Sullivan, director of youth alternatives. Once again, uh this uh is a long-standing contract that we've had with the county to provide uh diversion and probation services to our youth"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 478.8,
+    "end": 494.07,
+    "hms": "00h07m59s-00h08m14s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn06_global029_00h07m59s-00h08m14s.mp4",
+    "text_preview": "Any comments or questions for Mr. Sullivan? Hearing none, let's go out to the public. Any comments by members of the public from the committee?"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 494.08,
+    "end": 503.67,
+    "hms": "00h08m14s-00h08m24s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn02_global030_00h08m14s-00h08m24s.mp4",
+    "text_preview": "Uh, Mr. Chairman, I move to accept the bid in the amount not to exceed the amount of $86,34."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 504.4,
+    "end": 508.79,
+    "hms": "00h08m24s-00h08m29s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn07_global031_00h08m24s-00h08m29s.mp4",
+    "text_preview": "It's been moved and seconded. Any comments from the committee?"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 6,
+    "start": 508.8,
+    "end": 520.15,
+    "hms": "00h08m29s-00h08m40s",
+    "file_name": "Speaker_04_Meeting_Chair_turn06_global032_00h08m29s-00h08m40s.mp4",
+    "text_preview": "Hearing none. All those in favor of this contract, please signify by saying I. I. No one's opposed. That item moves forward. Next item, please."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 520.16,
+    "end": 671.83,
+    "hms": "00h08m40s-00h11m12s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn03_global033_00h08m40s-00h11m12s.mp4",
+    "text_preview": "Number 9 F, professional services agreement between the city of Cheyenne and Houseel Lavine Associates LLC for the Cheyenne next comprehensive plan update. Staff report. Planning and Development Director. Um, this is a m"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_11_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 671.84,
+    "end": 674.31,
+    "hms": "00h11m12s-00h11m14s",
+    "file_name": "Speaker_11_Voice_Cluster_07_turn02_global034_00h11m12s-00h11m14s.mp4",
+    "text_preview": "Comments from the committee. Dr. Emmens."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 674.32,
+    "end": 681.27,
+    "hms": "00h11m14s-00h11m21s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn04_global035_00h11m14s-00h11m21s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. I just have a question. Can they do it quicker than 14 months?"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 681.28,
+    "end": 848.23,
+    "hms": "00h11m21s-00h14m08s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn03_global036_00h11m21s-00h14m08s.mp4",
+    "text_preview": "Chair through you two, Dr. Emmens. That's a great question. The initial proposal was to have it complete in 18 months. Um in working with them uh we negotiated a 14month uh review. So we moved it up by 4 months. Um that "
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 848.24,
+    "end": 855.99,
+    "hms": "00h14m08s-00h14m16s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn08_global037_00h14m08s-00h14m16s.mp4",
+    "text_preview": "Thank you, Mr. Wolf. Any other comments or questions for Mr. Bloom? I do have one."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 856.88,
+    "end": 915.83,
+    "hms": "00h14m17s-00h15m16s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn04_global038_00h14m17s-00h15m16s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. Um, will the consultant coordinate all the public input processes or will your office have to do that? Um, I'll let the consultant correct me if I'm incorrect, but I know I know that as part of t"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 915.84,
+    "end": 919.75,
+    "hms": "00h15m16s-00h15m20s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn04_global039_00h15m16s-00h15m20s.mp4",
+    "text_preview": "Yeah, [Mr. Davis.] Oh, sorry. Can you hear me? Just want to make sure"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 919.76,
+    "end": 920.95,
+    "hms": "00h15m20s-00h15m21s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global040_00h15m20s-00h15m21s.mp4",
+    "text_preview": "we can, sir. Go ahead."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 920.96,
+    "end": 993.43,
+    "hms": "00h15m21s-00h16m33s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn05_global041_00h15m21s-00h16m33s.mp4",
+    "text_preview": "All right. Well, first of all, thank you so much for giving us an opportunity to u meet with your your finance committee this morning. Um the or this afternoon, I suppose. Uh the engagement side is a fairly robust approa"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 993.44,
+    "end": 1009.59,
+    "hms": "00h16m33s-00h16m50s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn09_global042_00h16m33s-00h16m50s.mp4",
+    "text_preview": "Hold on, Mr. Bloom. Uh with hearing none, we'll go out to the public. Comments or questions from members of the public? the committee?"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 1009.6,
+    "end": 1018.55,
+    "hms": "00h16m50s-00h16m59s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn05_global043_00h16m50s-00h16m59s.mp4",
+    "text_preview": "Mr. Chairman, I move to approve in the the contract in the amount not to exceed the amount of $351,790."
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 7,
+    "start": 1019.28,
+    "end": 1033.11,
+    "hms": "00h16m59s-00h17m13s",
+    "file_name": "Speaker_04_Meeting_Chair_turn07_global044_00h16m59s-00h17m13s.mp4",
+    "text_preview": "It's been moved and seconded. Comments from the committee hearing none. All those in favor, please signify by saying I. [I.] No one's opposed. That item will move forward. Next item, please."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 4,
+    "start": 1033.12,
+    "end": 1043.59,
+    "hms": "00h17m13s-00h17m24s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn04_global045_00h17m13s-00h17m24s.mp4",
+    "text_preview": "Number 9G, grant award agreement between the city of Cheyenne and the Wyoming Office of Homeland Security for the fiscal year 2025 state homeland security program."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 1043.6,
+    "end": 1045.19,
+    "hms": "00h17m24s-00h17m25s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global046_00h17m24s-00h17m25s.mp4",
+    "text_preview": "Welcome, Captain James."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 1045.2,
+    "end": 1078.55,
+    "hms": "00h17m25s-00h17m59s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn05_global047_00h17m25s-00h17m59s.mp4",
+    "text_preview": "Chair, members of the committee, Captain James, Shy Police Department, what you have before you is a grant award agreement for approval. This is from the State Homeland Security Program or SHSP um program that we are um "
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 1078.56,
+    "end": 1101.67,
+    "hms": "00h17m59s-00h18m22s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn10_global048_00h17m59s-00h18m22s.mp4",
+    "text_preview": "Thank you, Captain. Comments or questions for Captain James? Hearing none, do I have comments or questions from the public? Hearing none. Do I have a motion from the committee? to exceed $142,800. Second."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 8,
+    "start": 1101.68,
+    "end": 1131.67,
+    "hms": "00h18m22s-00h18m52s",
+    "file_name": "Speaker_04_Meeting_Chair_turn08_global049_00h18m22s-00h18m52s.mp4",
+    "text_preview": "It's been moved and seconded. Comments or questions from the committee hearing? None. All those in favor, please signify by saying I. I. No one's opposed. That item will move forward. Next item, please. Number 11B, consi"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_12_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 1131.68,
+    "end": 1168.79,
+    "hms": "00h18m52s-00h19m29s",
+    "file_name": "Speaker_12_Voice_Cluster_04_turn01_global050_00h18m52s-00h19m29s.mp4",
+    "text_preview": "Mr. Sanchez, Mr. Chair, Jason Sanchez, Community Wreck and Events. Before you and for your consideration is the bid between the city and STC for the pavement um improvements at Cahill and Lions Park. Uh the funding for t"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 1168.8,
+    "end": 1188.07,
+    "hms": "00h19m29s-00h19m48s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn11_global051_00h19m29s-00h19m48s.mp4",
+    "text_preview": "Mr. Chair, that's correct. Wow, that's really good news. Thank you. Um, there are no comments or questions for Mr. Sanchez. We'll go out to the public. Uh, questions or comments from members of the public. the committee?"
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 9,
+    "start": 1188.08,
+    "end": 1211.11,
+    "hms": "00h19m48s-00h20m11s",
+    "file_name": "Speaker_04_Meeting_Chair_turn09_global052_00h19m48s-00h20m11s.mp4",
+    "text_preview": "Mr. Chairman, I move to accept the bid in the amount not to exceed $647,15410. or questions from the committee? Hearing none. All those in favor of this big consideration, please signify by saying I."
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 1212.4,
+    "end": 1215.91,
+    "hms": "00h20m12s-00h20m16s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global053_00h20m12s-00h20m16s.mp4",
+    "text_preview": "No one's opposed. That item will move forward. Next item."
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 5,
+    "start": 1215.92,
+    "end": 1232.63,
+    "hms": "00h20m16s-00h20m33s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn05_global054_00h20m16s-00h20m33s.mp4",
+    "text_preview": "Number 11 C. Consideration to purchase between the city of Cheyenne and Motorola Solutions Absolute Solutions Incorporated for the purchase of Motorola portable mobile and base station radios for the animal control divis"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 1232.64,
+    "end": 1262.87,
+    "hms": "00h20m33s-00h21m03s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn06_global055_00h20m33s-00h21m03s.mp4",
+    "text_preview": "Good afternoon, Mr. Chairman, committee members. What you have before you today is a request. Um, we have radios that have failed, that have aged out of the system, which we were unaware of, otherwise we'd have placed th"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 1262.88,
+    "end": 1265.91,
+    "hms": "00h21m03s-00h21m06s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn12_global056_00h21m03s-00h21m06s.mp4",
+    "text_preview": "Questions for Mr. Fountain."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 1265.92,
+    "end": 1270.87,
+    "hms": "00h21m06s-00h21m11s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn08_global057_00h21m06s-00h21m11s.mp4",
+    "text_preview": "Eric, I have a question. How old are those current radios that are no longer working?"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 1270.88,
+    "end": 1296.47,
+    "hms": "00h21m11s-00h21m36s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn07_global058_00h21m11s-00h21m36s.mp4",
+    "text_preview": "Mr. Chairman, I think they're they're from the animal shelter when they had the services. So, they're at least 5 years old. Um, I think they're way older than that, though, because Motorola was very clear with us. We too"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 1296.48,
+    "end": 1304.87,
+    "hms": "00h21m36s-00h21m45s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn09_global059_00h21m36s-00h21m45s.mp4",
+    "text_preview": "Great. Well, thank you for that. Uh we appreciate all the hard work you and your staff do. Um any questions or Dr. Emmens?"
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 1304.88,
+    "end": 1311.19,
+    "hms": "00h21m45s-00h21m51s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn06_global060_00h21m45s-00h21m51s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. Eric, does that include the installation or is that just the purchase of the radios?"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 1311.2,
+    "end": 1326.07,
+    "hms": "00h21m51s-00h22m06s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn08_global061_00h21m51s-00h22m06s.mp4",
+    "text_preview": "Mr. Chairman, through you it uh it does all of it. So, Mr. Bottlebort helped us out with that and uh without him, I probably would have had a bigger mess and been back here again, but TJ did a fantastic job and helping u"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 1326.08,
+    "end": 1374.31,
+    "hms": "00h22m06s-00h22m54s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn13_global062_00h22m06s-00h22m54s.mp4",
+    "text_preview": "Thank you. Uh any comments or questions from the public? make the motions on these, these should be to approve. I know that the report says accept the purchase, but the motion would be to approve in the amount. Thank you"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 10,
+    "start": 1375.92,
+    "end": 1387.19,
+    "hms": "00h22m56s-00h23m07s",
+    "file_name": "Speaker_04_Meeting_Chair_turn10_global063_00h22m56s-00h23m07s.mp4",
+    "text_preview": "Okay. It's been moved and seconded. Comments from the committee. Hearing none. All those in favor of this consideration to purchase, please signify by saying I."
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 1387.2,
+    "end": 1389.75,
+    "hms": "00h23m07s-00h23m10s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn14_global064_00h23m07s-00h23m10s.mp4",
+    "text_preview": "I. I."
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 11,
+    "start": 1389.76,
+    "end": 1393.59,
+    "hms": "00h23m10s-00h23m14s",
+    "file_name": "Speaker_04_Meeting_Chair_turn11_global065_00h23m10s-00h23m14s.mp4",
+    "text_preview": "No one's opposed. That item will move forward. Next item, please."
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 6,
+    "start": 1393.6,
+    "end": 1405.11,
+    "hms": "00h23m14s-00h23m25s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn06_global066_00h23m14s-00h23m25s.mp4",
+    "text_preview": "Number 11D. consideration to purchase between the city of Cheyenne and Motorola Solutions Bearcom for the purchase of Motorola mobile radios for the Cheyenne Police Department."
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_05_Voice_Cluster_06",
+    "speaker_turn": 9,
+    "start": 1406.24,
+    "end": 1434.71,
+    "hms": "00h23m26s-00h23m55s",
+    "file_name": "Speaker_05_Voice_Cluster_06_turn09_global067_00h23m26s-00h23m55s.mp4",
+    "text_preview": "Mr. Chair, members of the committee, Captain David James, Cheyenne Police Department. Uh what you have before you is a consideration of purchase for 10 mobile radios for our 10 new squad cars that we've recently ordered."
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 1434.72,
+    "end": 1456.71,
+    "hms": "00h23m55s-00h24m17s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn10_global068_00h23m55s-00h24m17s.mp4",
+    "text_preview": "I will always think of uh, former Councilman Royel whenever I see cents uh, after an amount. Um, any comments or questions for Captain James? questions from members of the public? Hearing none. Do I have a motion from th"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 7,
+    "start": 1456.72,
+    "end": 1468.31,
+    "hms": "00h24m17s-00h24m28s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn07_global069_00h24m17s-00h24m28s.mp4",
+    "text_preview": "Mr. Chairman, I move to accept the purchase. Accept the purchase. Approve the purchase in an amount not to exceed $82,2080."
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 12,
+    "start": 1469.76,
+    "end": 1493.96,
+    "hms": "00h24m30s-00h24m54s",
+    "file_name": "Speaker_04_Meeting_Chair_turn12_global070_00h24m30s-00h24m54s.mp4",
+    "text_preview": "It's been moved and seconded. Comments from the committee hearing none. All those in favor of this uh purch uh purchase consideration, please signify by saying I. [I.] No one's opposed. That I moves forward and that comp"
+  }
+]
