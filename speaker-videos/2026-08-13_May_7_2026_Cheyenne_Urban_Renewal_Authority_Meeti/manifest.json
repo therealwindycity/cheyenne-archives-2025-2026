@@ -1,0 +1,622 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 13.0,
+    "end": 31.31,
+    "hms": "00h00m13s-00h00m31s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn01_global001_00h00m13s-00h00m31s.mp4",
+    "text_preview": "Mr. Bloom, can we do a roll call, please? Chad Halverson. Present. [Rob Graham.] Present."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 32.04,
+    "end": 40.35,
+    "hms": "00h00m32s-00h00m40s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn02_global002_00h00m32s-00h00m40s.mp4",
+    "text_preview": "Present. Present. Present."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 40.36,
+    "end": 41.51,
+    "hms": "00h00m40s-00h00m42s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn01_global003_00h00m40s-00h00m42s.mp4",
+    "text_preview": "Chair, we have a quorum."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 41.52,
+    "end": 76.87,
+    "hms": "00h00m42s-00h01m17s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn01_global004_00h00m42s-00h01m17s.mp4",
+    "text_preview": "Thank you. The first item on the agenda is disclosures. Do we have any disclosures? minutes. Has everybody had an opportunity to review the minutes from September 4th, 2025 and February 5th, 2026? Okay. Any comment or uh"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 76.88,
+    "end": 77.87,
+    "hms": "00h01m17s-00h01m18s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn01_global005_00h01m17s-00h01m18s.mp4",
+    "text_preview": "I'll make a motion."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 77.88,
+    "end": 80.39,
+    "hms": "00h01m18s-00h01m20s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn03_global006_00h01m18s-00h01m20s.mp4",
+    "text_preview": "Thank you. Do you have a second?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_07_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 81.36,
+    "end": 84.51,
+    "hms": "00h01m21s-00h01m25s",
+    "file_name": "Speaker_07_Meeting_Chair_turn01_global007_00h01m21s-00h01m25s.mp4",
+    "text_preview": "Okay. All those in favor of approval of the minutes, say aye."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 85.12,
+    "end": 87.31,
+    "hms": "00h01m25s-00h01m27s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn04_global008_00h01m25s-00h01m27s.mp4",
+    "text_preview": "Aye. Those opposed, Aye."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 87.32,
+    "end": 97.51,
+    "hms": "00h01m27s-00h01m38s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn02_global009_00h01m27s-00h01m38s.mp4",
+    "text_preview": "Motion carries. Okay. The next item is the citywide blight designation to resend and consider. Mr. Bloom."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 97.52,
+    "end": 607.15,
+    "hms": "00h01m38s-00h10m07s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn01_global010_00h01m38s-00h10m07s.mp4",
+    "text_preview": "Um chair, members of the of the board. Um I got the right agenda up now. I had the wrong one up on accident. Apologies for that. Um so, what this is is this item is pretty straightforward. Essentially, it's revisiting th"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 607.16,
+    "end": 609.11,
+    "hms": "00h10m07s-00h10m09s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn02_global011_00h10m07s-00h10m09s.mp4",
+    "text_preview": "Thank you. That answers my question."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 609.12,
+    "end": 630.91,
+    "hms": "00h10m09s-00h10m31s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn03_global012_00h10m09s-00h10m31s.mp4",
+    "text_preview": "Any other questions or comments before we move to motions? Okay. Hearing none, do I have a motion? the recommendation made on February 5th, 2026, recommending approval of an updated blight study to apply to the entirety "
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_07_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 630.92,
+    "end": 646.03,
+    "hms": "00h10m31s-00h10m46s",
+    "file_name": "Speaker_07_Meeting_Chair_turn02_global013_00h10m31s-00h10m46s.mp4",
+    "text_preview": "I'll second. discussion on the motions? My procedure's getting rusty, guys. Hearing none, we will vote on the motion. All those in favor, say aye."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_09_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 646.04,
+    "end": 647.83,
+    "hms": "00h10m46s-00h10m48s",
+    "file_name": "Speaker_09_Voice_Cluster_09_turn01_global014_00h10m46s-00h10m48s.mp4",
+    "text_preview": "Aye."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 647.84,
+    "end": 653.63,
+    "hms": "00h10m48s-00h10m54s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn04_global015_00h10m48s-00h10m54s.mp4",
+    "text_preview": "Motion passes. If any we There's a second motion, right? Okay."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 653.64,
+    "end": 697.83,
+    "hms": "00h10m54s-00h11m38s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn02_global016_00h10m54s-00h11m38s.mp4",
+    "text_preview": "And chair, if I may elaborate a little bit on the second motion why it's a lot longer than before. If we recall, um, at the last meeting in February, there was some discussion on making sure we were very clear in tying i"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 697.84,
+    "end": 762.87,
+    "hms": "00h11m38s-00h12m43s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn05_global017_00h11m38s-00h12m43s.mp4",
+    "text_preview": "Who wants to read a paragraph? own motions. Yeah, we have we no more miss meetings. Okay. I will move to recommend the governing body approve the blight study expansion noting the blight study highlights the following co"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 763.76,
+    "end": 781.27,
+    "hms": "00h12m44s-00h13m01s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn05_global018_00h12m44s-00h13m01s.mp4",
+    "text_preview": "Thank you. Any further discussion on the motion? [Say aye.] Aye. Motion carries. and board."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 781.28,
+    "end": 782.55,
+    "hms": "00h13m01s-00h13m03s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn02_global019_00h13m01s-00h13m03s.mp4",
+    "text_preview": "I like the poor platting part."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 782.56,
+    "end": 784.27,
+    "hms": "00h13m03s-00h13m04s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn03_global020_00h13m03s-00h13m04s.mp4",
+    "text_preview": "Yeah. [laughter]"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 784.28,
+    "end": 786.39,
+    "hms": "00h13m04s-00h13m06s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn06_global021_00h13m04s-00h13m06s.mp4",
+    "text_preview": "That's Don't get me started."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 787.64,
+    "end": 789.27,
+    "hms": "00h13m08s-00h13m09s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn04_global022_00h13m08s-00h13m09s.mp4",
+    "text_preview": "It doesn't objective."
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_09_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 789.28,
+    "end": 790.63,
+    "hms": "00h13m09s-00h13m11s",
+    "file_name": "Speaker_09_Voice_Cluster_09_turn02_global023_00h13m09s-00h13m11s.mp4",
+    "text_preview": "[laughter]"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 790.64,
+    "end": 932.03,
+    "hms": "00h13m11s-00h15m32s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn03_global024_00h13m11s-00h15m32s.mp4",
+    "text_preview": "Well, it's it's objective and it's a headache in some a lot of areas, so. Yes. Okay. Um the next item on the agenda is the annual report. um this is intended to uh be enough to meet the statutory and the municipal code r"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 932.04,
+    "end": 942.47,
+    "hms": "00h15m32s-00h15m42s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn01_global025_00h15m32s-00h15m42s.mp4",
+    "text_preview": "Chair, through you, uh Charles, might that be the note that you made at the bottom of page four of the annual report?"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 944.16,
+    "end": 945.67,
+    "hms": "00h15m44s-00h15m46s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn05_global026_00h15m44s-00h15m46s.mp4",
+    "text_preview": "amount is included in my"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 945.68,
+    "end": 947.51,
+    "hms": "00h15m46s-00h15m48s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn06_global027_00h15m46s-00h15m48s.mp4",
+    "text_preview": "Back with the amount in there?"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 947.52,
+    "end": 951.19,
+    "hms": "00h15m48s-00h15m51s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn07_global028_00h15m48s-00h15m51s.mp4",
+    "text_preview": "$60,951, does that sound right?"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 951.2,
+    "end": 1164.71,
+    "hms": "00h15m51s-00h19m25s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn04_global029_00h15m51s-00h19m25s.mp4",
+    "text_preview": "Chair, that is correct, yes. I forgot to put that note in there. It's been a blur lately. So, that is that there's a note in there that that's not reflected. That will be reflected in the 2026 report. But, as you can see"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 1164.72,
+    "end": 1171.79,
+    "hms": "00h19m25s-00h19m32s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn02_global030_00h19m25s-00h19m32s.mp4",
+    "text_preview": "I'm I'm just concerned if any loss will be incurred by them."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 1171.8,
+    "end": 1223.83,
+    "hms": "00h19m32s-00h20m24s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn05_global031_00h19m32s-00h20m24s.mp4",
+    "text_preview": "Chair members of the board, I'm in looking at the numbers and ultimately looking at what development is going to look at in that area. I do not anticipate that in the long term that Banner Capital will have a a loss. I'm"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 1223.84,
+    "end": 1226.11,
+    "hms": "00h20m24s-00h20m26s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn03_global032_00h20m24s-00h20m26s.mp4",
+    "text_preview": "Thank you. I think that's important."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 1226.12,
+    "end": 1240.31,
+    "hms": "00h20m26s-00h20m40s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn08_global033_00h20m26s-00h20m40s.mp4",
+    "text_preview": "Mr. Bloom, sorry I have a question too. So with the funds how are they held? Are they held in like savings account? Does the city hold it? Do you invest those funds or do they just sit in the savings account? Like what d"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 1240.32,
+    "end": 1354.79,
+    "hms": "00h20m40s-00h22m35s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn06_global034_00h20m40s-00h22m35s.mp4",
+    "text_preview": "Chair members of the board, at least we're not holding it in like a little suitcase or something tucked under a chair. No, actually we as you know as you see on this we have interest that is paid. We don't have interest "
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 1354.8,
+    "end": 1358.55,
+    "hms": "00h22m35s-00h22m39s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn09_global035_00h22m35s-00h22m39s.mp4",
+    "text_preview": "Chair, through you I move to acknowledge receipt of the annual report."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_07_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 1359.64,
+    "end": 1362.35,
+    "hms": "00h22m40s-00h22m42s",
+    "file_name": "Speaker_07_Meeting_Chair_turn03_global036_00h22m40s-00h22m42s.mp4",
+    "text_preview": "Okay. All those in favor say I."
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 1363.64,
+    "end": 1373.79,
+    "hms": "00h22m44s-00h22m54s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn07_global037_00h22m44s-00h22m54s.mp4",
+    "text_preview": "I. you're done with the annual report? Okay."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 1374.64,
+    "end": 1381.39,
+    "hms": "00h22m55s-00h23m01s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn10_global038_00h22m55s-00h23m01s.mp4",
+    "text_preview": "The next item on our agenda is other business. Do you have any other business?"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 1381.4,
+    "end": 1420.19,
+    "hms": "00h23m01s-00h23m40s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn07_global039_00h23m01s-00h23m40s.mp4",
+    "text_preview": "Yes, Chair, members of the board. We do have a reappointments um that are occurring for all of our different boards every few years. And presently whose term will be expiring on the urban renewal authority. it would have"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 1420.2,
+    "end": 1431.91,
+    "hms": "00h23m40s-00h23m52s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn08_global040_00h23m40s-00h23m52s.mp4",
+    "text_preview": "No idea. Okay."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 1432.64,
+    "end": 1468.71,
+    "hms": "00h23m53s-00h24m29s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn08_global041_00h23m53s-00h24m29s.mp4",
+    "text_preview": "Oh. I'm out of here. You guys are on your own. the one who's expiring on in June of 2026. Um I have to update the website. Um I do believe that uh board member Whitehead and Graham have both been reappointed already. So,"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_08_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 1468.72,
+    "end": 1469.79,
+    "hms": "00h24m29s-00h24m30s",
+    "file_name": "Speaker_08_Voice_Cluster_10_turn01_global042_00h24m29s-00h24m30s.mp4",
+    "text_preview": "I have to stay."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 1470.28,
+    "end": 1471.79,
+    "hms": "00h24m30s-00h24m32s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn03_global043_00h24m30s-00h24m32s.mp4",
+    "text_preview": "My favorite board."
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 1472.8,
+    "end": 1475.95,
+    "hms": "00h24m33s-00h24m36s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn04_global044_00h24m33s-00h24m36s.mp4",
+    "text_preview": "We just saying something. A lot of boards."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 1475.96,
+    "end": 1635.87,
+    "hms": "00h24m36s-00h27m16s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn09_global045_00h24m36s-00h27m16s.mp4",
+    "text_preview": "All right. The only other item for or two other items I have for other business is uh we are going through our annual budget. Um you'll see a lot of work sessions that are in front of the governing body. They started yes"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 1635.88,
+    "end": 1637.63,
+    "hms": "00h27m16s-00h27m18s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn05_global046_00h27m16s-00h27m18s.mp4",
+    "text_preview": "Uh you mentioned data centers."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 1637.64,
+    "end": 1639.87,
+    "hms": "00h27m18s-00h27m20s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn09_global047_00h27m18s-00h27m20s.mp4",
+    "text_preview": "Mhm."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 1639.88,
+    "end": 1646.91,
+    "hms": "00h27m20s-00h27m27s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn06_global048_00h27m20s-00h27m27s.mp4",
+    "text_preview": "How how does how how does that dynamic work regarding uh TIF?"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 1646.92,
+    "end": 1745.39,
+    "hms": "00h27m27s-00h29m05s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn10_global049_00h27m27s-00h29m05s.mp4",
+    "text_preview": "Great question. And chair members of the board, to board member Dugas, I've had uh several inquiries from data centers specifically um not the mainstream ones that we've seen like Microsoft and and Meta and a couple of o"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 1745.4,
+    "end": 1780.75,
+    "hms": "00h29m05s-00h29m41s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn11_global050_00h29m05s-00h29m41s.mp4",
+    "text_preview": "Although, and I agree with that, and you know, the purpose of of TIF financing, but if they were asking for and I guess I just don't know the math on it. Like if the what their property taxes would be every year. Like if"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 1780.76,
+    "end": 1912.87,
+    "hms": "00h29m41s-00h31m53s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn11_global051_00h29m41s-00h31m53s.mp4",
+    "text_preview": "Chair, three of you, that is correct. Um I've looked at I've compared the Walmart to a Microsoft data center hall. They're almost the exact same square footage. Their assessment values differ substantially um because you"
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 1912.88,
+    "end": 1945.67,
+    "hms": "00h31m53s-00h32m26s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn07_global052_00h31m53s-00h32m26s.mp4",
+    "text_preview": "I've got a follow-up question maybe on still on data centers. One of the things there's a lot about data centers I don't know. Well, one of the things I've heard recently are kind of like the buffers between the data cen"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 1945.68,
+    "end": 2409.39,
+    "hms": "00h32m26s-00h40m09s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn12_global053_00h32m26s-00h40m09s.mp4",
+    "text_preview": "Sure, that's good. We're hearing a lot about the data centers right now. Um it's is definitely a evolving dynamic that is not a dynamic that's changing here in Cheyenne, Wyoming only. It's happening nationally. I've been"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_06_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 2409.4,
+    "end": 2424.31,
+    "hms": "00h40m09s-00h40m24s",
+    "file_name": "Speaker_06_Voice_Cluster_06_turn08_global054_00h40m09s-00h40m24s.mp4",
+    "text_preview": "So, even if they let's put in that example, they changed, but what if it's something that's already been funded? I guess if a if the developer's already completed the project and and then is there a time frame to miss th"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 2424.32,
+    "end": 2482.51,
+    "hms": "00h40m24s-00h41m23s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn13_global055_00h40m24s-00h41m23s.mp4",
+    "text_preview": "I'm chair members of the board, there isn't a time frame for that. I'd have to work with our city attorney to see how that would would work. Um basically what you're saying is let's say a developer, let's use Stencil for"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 2482.52,
+    "end": 2495.07,
+    "hms": "00h41m23s-00h41m35s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn12_global056_00h41m23s-00h41m35s.mp4",
+    "text_preview": "And I think part of the hardship, too, at least when I think about it that way under like that circumstances, if they tried to come back later, the baseline for the increment would be much higher. At that point they've a"
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 2495.76,
+    "end": 2497.19,
+    "hms": "00h41m36s-00h41m37s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn04_global057_00h41m36s-00h41m37s.mp4",
+    "text_preview": "anything to recover."
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 2497.2,
+    "end": 2677.15,
+    "hms": "00h41m37s-00h44m37s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn14_global058_00h41m37s-00h44m37s.mp4",
+    "text_preview": "Interim and board, it necessarily wouldn't change the base or the baseline or the beginning because of the development agreement is the final piece of the puzzle that just identifies after the the base has been set, it i"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 13,
+    "start": 2679.12,
+    "end": 2685.83,
+    "hms": "00h44m39s-00h44m46s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn13_global059_00h44m39s-00h44m46s.mp4",
+    "text_preview": "Okay. Anyone else? Any other business? Yeah. I will make a motion to adjourn."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_07_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 2686.68,
+    "end": 2687.87,
+    "hms": "00h44m47s-00h44m48s",
+    "file_name": "Speaker_07_Meeting_Chair_turn04_global060_00h44m47s-00h44m48s.mp4",
+    "text_preview": "All those in favor?"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_07_Meeting_Chair",
+    "speaker_turn": 5,
+    "start": 2688.88,
+    "end": 2689.91,
+    "hms": "00h44m49s-00h44m50s",
+    "file_name": "Speaker_07_Meeting_Chair_turn05_global061_00h44m49s-00h44m50s.mp4",
+    "text_preview": "Meeting is adjourned."
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 10,
+    "start": 2689.92,
+    "end": 2692.68,
+    "hms": "00h44m50s-00h44m53s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn10_global062_00h44m50s-00h44m53s.mp4",
+    "text_preview": "All right. Thank you."
+  }
+]
