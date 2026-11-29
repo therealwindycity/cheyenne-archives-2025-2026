@@ -1,0 +1,582 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 204.24,
+    "end": 213.03,
+    "hms": "00h03m24s-00h03m33s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn01_global001_00h03m24s-00h03m33s.mp4",
+    "text_preview": "meeting of April 16, 2026 is now in session. Would you please do the roll call?"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 213.04,
+    "end": 215.27,
+    "hms": "00h03m33s-00h03m35s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn01_global002_00h03m33s-00h03m35s.mp4",
+    "text_preview": "Dustin Brown."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 215.28,
+    "end": 224.39,
+    "hms": "00h03m35s-00h03m44s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn01_global003_00h03m35s-00h03m44s.mp4",
+    "text_preview": "Charity Campfield here. Curtis Claybaw here. Michael O'Donnell [here.] Erin Leblink here. Linda Burke"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 224.4,
+    "end": 227.35,
+    "hms": "00h03m44s-00h03m47s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn02_global004_00h03m44s-00h03m47s.mp4",
+    "text_preview": "here. Chair, you have a quorum."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 227.36,
+    "end": 240.15,
+    "hms": "00h03m47s-00h04m00s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn02_global005_00h03m47s-00h04m00s.mp4",
+    "text_preview": "And I think we have a quorum. So I will go ahead and um ask if everyone's had a chance to read the minutes from the our last meeting which was February 19th."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 240.16,
+    "end": 242.15,
+    "hms": "00h04m00s-00h04m02s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn03_global006_00h04m00s-00h04m02s.mp4",
+    "text_preview": "Move to approve."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 242.16,
+    "end": 243.19,
+    "hms": "00h04m02s-00h04m03s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn01_global007_00h04m02s-00h04m03s.mp4",
+    "text_preview": "Is there a second?"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_05_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 243.2,
+    "end": 258.31,
+    "hms": "00h04m03s-00h04m18s",
+    "file_name": "Speaker_05_Meeting_Chair_turn01_global008_00h04m03s-00h04m18s.mp4",
+    "text_preview": "I'll second. It's been moved and seconded that the meetings be uh the meeting minutes be approved. Um is there a vote please? All those all those in favor please signify by saying I."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 259.36,
+    "end": 456.87,
+    "hms": "00h04m19s-00h07m37s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn02_global009_00h04m19s-00h07m37s.mp4",
+    "text_preview": "Thank you. Um we have one request. Would you like to read that request please? Item A, request PUDC-26-56, conditional use request to allow multif family within the MR zone located at 3115 Dylan Avenue. The agent is Bran"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 456.88,
+    "end": 464.47,
+    "hms": "00h07m37s-00h07m44s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn01_global010_00h07m37s-00h07m44s.mp4",
+    "text_preview": "Morgan, can you help me with the the picture? The existing structure is a duplex already. Is that right?"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 464.48,
+    "end": 490.63,
+    "hms": "00h07m44s-00h08m11s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn03_global011_00h07m44s-00h08m11s.mp4",
+    "text_preview": "The existing u madam chair through you. Um the existing structure is a technically a single family uh dwelling. That is what the Larry County assessor has um classified it as, but they have gone through the administrativ"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 490.64,
+    "end": 497.35,
+    "hms": "00h08m11s-00h08m17s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn02_global012_00h08m11s-00h08m17s.mp4",
+    "text_preview": "And then the third structure is going to go somewhere in the backyard there. Is that right?"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 497.36,
+    "end": 505.43,
+    "hms": "00h08m17s-00h08m25s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn04_global013_00h08m17s-00h08m25s.mp4",
+    "text_preview": "Um staff is unaware of that plan. that exact plan. Um, I would leave that to the applicant to explain."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 505.44,
+    "end": 507.83,
+    "hms": "00h08m25s-00h08m28s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn01_global014_00h08m25s-00h08m28s.mp4",
+    "text_preview": "I'll talk to the applicant. Thanks a lot."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 4,
+    "start": 507.84,
+    "end": 511.35,
+    "hms": "00h08m28s-00h08m31s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn04_global015_00h08m28s-00h08m31s.mp4",
+    "text_preview": "Are there any other questions?"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 511.36,
+    "end": 529.03,
+    "hms": "00h08m31s-00h08m49s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn03_global016_00h08m31s-00h08m49s.mp4",
+    "text_preview": "All right. Thank you. Um, is there anyone here for from the applicant to uh talk about this testify on this particular application? address, please?"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 529.04,
+    "end": 546.47,
+    "hms": "00h08m49s-00h09m06s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn05_global017_00h08m49s-00h09m06s.mp4",
+    "text_preview": "Yes. Uh, Madam Chair, uh, members of the board of adjustment, good evening. Brandon Swain, agent for the applicant, um, 3201 Cheyenne Street. Uh, and would you raise your right hand, please? [Yes.] And do you swear to te"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 546.96,
+    "end": 549.11,
+    "hms": "00h09m07s-00h09m09s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn02_global018_00h09m07s-00h09m09s.mp4",
+    "text_preview": "Thank you. Go ahead, please."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 549.12,
+    "end": 700.79,
+    "hms": "00h09m09s-00h11m41s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn06_global019_00h09m09s-00h11m41s.mp4",
+    "text_preview": "Great. Um, so first off, Morgan, thank you. That was a great presentation. Um, just to be mindful of your time. I don't have much more to add, just a few clarifications. Uh the applicant is agreeable to all the condition"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 5,
+    "start": 700.8,
+    "end": 708.71,
+    "hms": "00h11m41s-00h11m49s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn05_global020_00h11m41s-00h11m49s.mp4",
+    "text_preview": "All right. Thank you. You're welcome. Are there other questions? Please."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 708.72,
+    "end": 896.31,
+    "hms": "00h11m49s-00h14m56s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn07_global021_00h11m49s-00h14m56s.mp4",
+    "text_preview": "So my question is you have one existing structure you're turning to a duplex. You're wanting to add a second structure on the lot. Is the plan to eventually subdivide the plat to separate the two buildings? Uh, no. And i"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 896.32,
+    "end": 897.91,
+    "hms": "00h14m56s-00h14m58s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn03_global022_00h14m56s-00h14m58s.mp4",
+    "text_preview": "in support?"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 898.4,
+    "end": 921.03,
+    "hms": "00h14m58s-00h15m21s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn08_global023_00h14m58s-00h15m21s.mp4",
+    "text_preview": "Of the application? Um I suspect not. Um, I guess I'm cautiously optimistic that there's others in the audience. Um, I will clarify that if this motion passes tonight, uh, and able to make this legal and conforming to th"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 6,
+    "start": 921.04,
+    "end": 946.39,
+    "hms": "00h15m21s-00h15m46s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn06_global024_00h15m21s-00h15m46s.mp4",
+    "text_preview": "Madam Chair. Thank you. comment. If there are individuals that would from the public, would would you please come up? address, sir?"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 948.4,
+    "end": 1025.35,
+    "hms": "00h15m48s-00h17m05s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn09_global025_00h15m48s-00h17m05s.mp4",
+    "text_preview": "My name is Edward. My name is Edward Henson and I live at 3121 Dylan Avenue. U looking at the U. Before you go ahead, would you please raise your right hand? And do you swear to tell the truth and only the truth in this "
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 1025.76,
+    "end": 1092.15,
+    "hms": "00h17m06s-00h18m12s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn10_global026_00h17m06s-00h18m12s.mp4",
+    "text_preview": "And so there's an upstairs, a downstairs, and then that's out back. All right. And the parking situation just gets worse every year because more and more of these places are be being converted into these multif family th"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 1092.16,
+    "end": 1097.67,
+    "hms": "00h18m12s-00h18m18s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn04_global027_00h18m12s-00h18m18s.mp4",
+    "text_preview": "Um, thank you, sir. Um, are there other questions of this gentleman?"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 7,
+    "start": 1098.24,
+    "end": 1108.07,
+    "hms": "00h18m18s-00h18m28s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn07_global028_00h18m18s-00h18m28s.mp4",
+    "text_preview": "Thank you. Thank you for your testimony. Come on up."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 11,
+    "start": 1110.0,
+    "end": 1121.11,
+    "hms": "00h18m30s-00h18m41s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn11_global029_00h18m30s-00h18m41s.mp4",
+    "text_preview": "My name is Patrick Elvis. I live at 3213 Dylan Avenue. And would you raise your right hand? Uh, do you swear to tell the truth and only the truth in this matter under consideration by the board?"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 1121.76,
+    "end": 1123.83,
+    "hms": "00h18m42s-00h18m44s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn03_global030_00h18m42s-00h18m44s.mp4",
+    "text_preview": "Thank you. Go ahead."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 12,
+    "start": 1123.84,
+    "end": 1272.95,
+    "hms": "00h18m44s-00h21m13s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn12_global031_00h18m44s-00h21m13s.mp4",
+    "text_preview": "Um, I live at 3213. Um my number one con concern is just the the overall condition of the neighborhood. Um there is no less than 12 to 14 multif family units on that block of Dylan Avenue as it is. Um it creates a very d"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 13,
+    "start": 1274.72,
+    "end": 1352.95,
+    "hms": "00h21m15s-00h22m33s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn13_global032_00h21m15s-00h22m33s.mp4",
+    "text_preview": "I just wanted to let you guys know that I understand both positions and I understand the housing seriousness of it. Um the parking is really, really bad and during Frontier Days, it's an absolute nightmare for everyone. "
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 1352.96,
+    "end": 1368.63,
+    "hms": "00h22m33s-00h22m49s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn05_global033_00h22m33s-00h22m49s.mp4",
+    "text_preview": "Any questions? Thank you for your testimony. Are there any other comments? close the testimony. Um, comments from the board."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 1368.64,
+    "end": 1391.59,
+    "hms": "00h22m49s-00h23m12s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn04_global034_00h22m49s-00h23m12s.mp4",
+    "text_preview": "You know, m Madam Chair, if I might, uh, sort of as a point of order, what I would propose doing is I'll make the motion that's recommended by the staff. [Okay.] And hopefully get a second and then we can have a conversa"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_09_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 1391.6,
+    "end": 1393.03,
+    "hms": "00h23m12s-00h23m13s",
+    "file_name": "Speaker_09_Voice_Cluster_07_turn01_global035_00h23m12s-00h23m13s.mp4",
+    "text_preview": "Yes. Thank Thank you."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 1393.04,
+    "end": 1394.47,
+    "hms": "00h23m13s-00h23m14s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn01_global036_00h23m13s-00h23m14s.mp4",
+    "text_preview": "So if that if that's"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 14,
+    "start": 1394.48,
+    "end": 1395.83,
+    "hms": "00h23m14s-00h23m16s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn14_global037_00h23m14s-00h23m16s.mp4",
+    "text_preview": "absolutely appropriate. Sure."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 1395.84,
+    "end": 1402.87,
+    "hms": "00h23m16s-00h23m23s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn05_global038_00h23m16s-00h23m23s.mp4",
+    "text_preview": "I will move to approve the project subject to staff's recommended conditions."
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 8,
+    "start": 1402.88,
+    "end": 1404.47,
+    "hms": "00h23m23s-00h23m24s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn08_global039_00h23m23s-00h23m24s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 15,
+    "start": 1404.48,
+    "end": 1408.95,
+    "hms": "00h23m24s-00h23m29s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn15_global040_00h23m24s-00h23m29s.mp4",
+    "text_preview": "All right. Thank you. Now we can have some discussion. All right. If I may on the motion, please."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 9,
+    "start": 1408.96,
+    "end": 1411.35,
+    "hms": "00h23m29s-00h23m31s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn09_global041_00h23m29s-00h23m31s.mp4",
+    "text_preview": "Um"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 1411.36,
+    "end": 1436.63,
+    "hms": "00h23m31s-00h23m57s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn06_global042_00h23m31s-00h23m57s.mp4",
+    "text_preview": "good comments from everybody. Thank you very much. Uh uh don't forget members of the board that all we're doing at this stage is approving a conditional use. It must go through the site plan process and all of the concer"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 16,
+    "start": 1436.64,
+    "end": 1484.79,
+    "hms": "00h23m57s-00h24m45s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn16_global043_00h23m57s-00h24m45s.mp4",
+    "text_preview": "Thank you. That's an excellent point. Other comments, please. Basically, I was going to make the same comment because I will be supporting the staff recommendation for approval, but I believe that through the site proces"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 1484.8,
+    "end": 1490.55,
+    "hms": "00h24m45s-00h24m51s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn06_global044_00h24m45s-00h24m51s.mp4",
+    "text_preview": "Thank you. Other comments? Are we ready for a vote?"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 10,
+    "start": 1490.56,
+    "end": 1493.19,
+    "hms": "00h24m51s-00h24m53s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn10_global045_00h24m51s-00h24m53s.mp4",
+    "text_preview": "Call for the question."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 1493.2,
+    "end": 1495.99,
+    "hms": "00h24m53s-00h24m56s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn04_global046_00h24m53s-00h24m56s.mp4",
+    "text_preview": "If you'd go ahead with the roll call."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 1496.0,
+    "end": 1500.71,
+    "hms": "00h24m56s-00h25m01s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn02_global047_00h24m56s-00h25m01s.mp4",
+    "text_preview": "Charity Campfield. [Yes.] Curtis Claybour."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 11,
+    "start": 1500.72,
+    "end": 1505.67,
+    "hms": "00h25m01s-00h25m06s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn11_global048_00h25m01s-00h25m06s.mp4",
+    "text_preview": "Yes. [Michael O'Donnell.] Hi."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1505.68,
+    "end": 1509.19,
+    "hms": "00h25m06s-00h25m09s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn03_global049_00h25m06s-00h25m09s.mp4",
+    "text_preview": "Aaron Leink. [Yes.] Wend."
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 12,
+    "start": 1509.2,
+    "end": 1510.55,
+    "hms": "00h25m09s-00h25m11s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn12_global050_00h25m09s-00h25m11s.mp4",
+    "text_preview": "Yes."
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 1510.56,
+    "end": 1512.55,
+    "hms": "00h25m11s-00h25m13s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn02_global051_00h25m11s-00h25m13s.mp4",
+    "text_preview": "Chair. The motion passes."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 17,
+    "start": 1512.56,
+    "end": 1544.15,
+    "hms": "00h25m13s-00h25m44s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn17_global052_00h25m13s-00h25m44s.mp4",
+    "text_preview": "Thank you. And I think we are now on to any other business or any announcements. I just wanted to also add with that last um item. Currently the city does not regulate Airbnbs at all. And so um we don't have any regulati"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 1544.16,
+    "end": 1547.03,
+    "hms": "00h25m44s-00h25m47s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn07_global053_00h25m44s-00h25m47s.mp4",
+    "text_preview": "Madam Chair. [Yes.] May I ask Erin a question?"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 1547.76,
+    "end": 1556.63,
+    "hms": "00h25m48s-00h25m57s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn08_global054_00h25m48s-00h25m57s.mp4",
+    "text_preview": "In the annual review that city council conducts of the code, are there Airbnb provisions that are under consideration?"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 1556.64,
+    "end": 1558.23,
+    "hms": "00h25m57s-00h25m58s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn04_global055_00h25m57s-00h25m58s.mp4",
+    "text_preview": "We don't have any at this time."
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 13,
+    "start": 1558.24,
+    "end": 1560.15,
+    "hms": "00h25m58s-00h26m00s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn13_global056_00h25m58s-00h26m00s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 18,
+    "start": 1560.16,
+    "end": 1710.39,
+    "hms": "00h26m00s-00h28m30s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn18_global057_00h26m00s-00h28m30s.mp4",
+    "text_preview": "Thank you. I think that's a very good point for people to remember. You might want to talk to your your your city council member about the Airbnb issue because I don't think it's going to go away. Um, other business or a"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 14,
+    "start": 1710.4,
+    "end": 1719.8,
+    "hms": "00h28m30s-00h28m40s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn14_global058_00h28m30s-00h28m40s.mp4",
+    "text_preview": "Thank you. Is there a motion for adjournment? We do. Thank you. We are adjourned."
+  }
+]
