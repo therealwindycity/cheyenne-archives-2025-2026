@@ -1,0 +1,342 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 138.56,
+    "end": 141.27,
+    "hms": "00h02m19s-00h02m21s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h02m19s-00h02m21s.mp4",
+    "text_preview": "of adjustment meeting to order. Please call roll."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 141.28,
+    "end": 144.39,
+    "hms": "00h02m21s-00h02m24s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn01_global002_00h02m21s-00h02m24s.mp4",
+    "text_preview": "Aaron Leblanc here."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 146.72,
+    "end": 154.63,
+    "hms": "00h02m27s-00h02m35s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn02_global003_00h02m27s-00h02m35s.mp4",
+    "text_preview": "Gavin Bier."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_05_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 155.92,
+    "end": 160.79,
+    "hms": "00h02m36s-00h02m41s",
+    "file_name": "Speaker_05_Voice_Cluster_07_turn01_global004_00h02m36s-00h02m41s.mp4",
+    "text_preview": "here. [Michael O'Donnell] here. Curtis Clayball"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 163.04,
+    "end": 165.27,
+    "hms": "00h02m43s-00h02m45s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn03_global005_00h02m43s-00h02m45s.mp4",
+    "text_preview": "Chair, you have a quorum."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 165.28,
+    "end": 197.75,
+    "hms": "00h02m45s-00h03m18s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global006_00h02m45s-00h03m18s.mp4",
+    "text_preview": "Thank you. Uh, our next item up is new member introduction. Great. Thanks for being here and thanks for joining the board of adjustments. Okay, with that, the next item we have is the approval of minutes July 16th, 2026."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_06_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 197.76,
+    "end": 199.43,
+    "hms": "00h03m18s-00h03m19s",
+    "file_name": "Speaker_06_Meeting_Chair_turn01_global007_00h03m18s-00h03m19s.mp4",
+    "text_preview": "Okay, the chair will entertain a motion."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 199.44,
+    "end": 204.63,
+    "hms": "00h03m19s-00h03m25s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn01_global008_00h03m19s-00h03m25s.mp4",
+    "text_preview": "So moved. Second. All right. All in favor say I."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 206.0,
+    "end": 218.87,
+    "hms": "00h03m26s-00h03m39s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global009_00h03m26s-00h03m39s.mp4",
+    "text_preview": "All oppose. Same side. All right. With that, the um minutes are approved. Please go ahead and read into the record. It"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 218.88,
+    "end": 235.59,
+    "hms": "00h03m39s-00h03m56s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn01_global010_00h03m39s-00h03m56s.mp4",
+    "text_preview": "item A, request PUDC-26-171 conditional use request for multi-dwelling buildings within the CB zone located at lot one block one Maverick subdivision. Agent is Jason B and case planner is Morgan Dennis."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 235.6,
+    "end": 238.63,
+    "hms": "00h03m56s-00h03m59s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn04_global011_00h03m56s-00h03m59s.mp4",
+    "text_preview": "Okay. Uh please go ahead and describe the item."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 238.64,
+    "end": 351.11,
+    "hms": "00h03m59s-00h05m51s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn01_global012_00h03m59s-00h05m51s.mp4",
+    "text_preview": "Uh Morgan Dennis, Planning and Development. This is a conditional use request for multi-dwelling buildings at lot one block one Maverick subdivision. This parcel is located in the community business zone district. Surrou"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_06_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 351.12,
+    "end": 363.11,
+    "hms": "00h05m51s-00h06m03s",
+    "file_name": "Speaker_06_Meeting_Chair_turn02_global013_00h05m51s-00h06m03s.mp4",
+    "text_preview": "Thank you Morgan. Uh, do we have any questions for staff? Okay, thank you. With that, is there uh a representative from the applicant here to uh to testify tonight?"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 363.12,
+    "end": 375.99,
+    "hms": "00h06m03s-00h06m16s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn05_global014_00h06m03s-00h06m16s.mp4",
+    "text_preview": "All right. Uh, sir, please state your name and your address and I'll swear you in. Canyon Drive, Missoula, Montana."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 376.48,
+    "end": 381.75,
+    "hms": "00h06m16s-00h06m22s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn02_global015_00h06m16s-00h06m22s.mp4",
+    "text_preview": "okay. Uh, quickly, do you swear to tell the truth and nothing but the truth in the matter before the board of adjustments tonight? I do."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 381.76,
+    "end": 383.11,
+    "hms": "00h06m22s-00h06m23s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn06_global016_00h06m22s-00h06m23s.mp4",
+    "text_preview": "All right, please proceed."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_10_Jason_Bowl",
+    "speaker_turn": 1,
+    "start": 383.12,
+    "end": 475.27,
+    "hms": "00h06m23s-00h07m55s",
+    "file_name": "Speaker_10_Jason_Bowl_turn01_global017_00h06m23s-00h07m55s.mp4",
+    "text_preview": "Um, my name is Jason Bowl with Blue Line Development. We're the developer of the um, we're calling it Highland Flats. Um, we are a multif family development company based out of Missoula, Montana. Um, we've been uh, deve"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 475.28,
+    "end": 497.35,
+    "hms": "00h07m55s-00h08m17s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn07_global018_00h07m55s-00h08m17s.mp4",
+    "text_preview": "Thank you. With that, any questions from the board? Um Mr. Chair, I have just one question, Mr. B. Um what did you say the vacancy rate was? Let me give you the accurate number here. WCDA vacancy survey."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 498.16,
+    "end": 500.31,
+    "hms": "00h08m18s-00h08m20s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn02_global019_00h08m18s-00h08m20s.mp4",
+    "text_preview": "Welcome. Uh please go ahead."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 500.32,
+    "end": 503.83,
+    "hms": "00h08m20s-00h08m24s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn03_global020_00h08m20s-00h08m24s.mp4",
+    "text_preview": "Um what how many um what is the capacity?"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 503.84,
+    "end": 515.91,
+    "hms": "00h08m24s-00h08m36s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn08_global021_00h08m24s-00h08m36s.mp4",
+    "text_preview": "It's 48 units a mix of one two and threebedroom units. Um 16 one beds 22 two beds and 10 three beds."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 516.64,
+    "end": 523.75,
+    "hms": "00h08m37s-00h08m44s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn03_global022_00h08m37s-00h08m44s.mp4",
+    "text_preview": "Okay. Any other questions for the applicant? Thank you."
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_06_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 523.76,
+    "end": 542.15,
+    "hms": "00h08m44s-00h09m02s",
+    "file_name": "Speaker_06_Meeting_Chair_turn03_global023_00h08m44s-00h09m02s.mp4",
+    "text_preview": "Okay. Is there is there anyone else that would like to testify on this item? public comment. Uh board, is there any um any further comment before we we entertain a motion?"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 542.16,
+    "end": 581.35,
+    "hms": "00h09m02s-00h09m41s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn04_global024_00h09m02s-00h09m41s.mp4",
+    "text_preview": "Sorry. Can I ask staff again? Yes, please. Did you say they were going to do a a um traffic study [the area?] Um Mr. Chair, through you. Um due to this being due to the access coming off of North College Drive, WOT is re"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_06_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 582.88,
+    "end": 646.39,
+    "hms": "00h09m43s-00h10m46s",
+    "file_name": "Speaker_06_Meeting_Chair_turn04_global025_00h09m43s-00h10m46s.mp4",
+    "text_preview": "Okay. With that, the chair will entertain a motion. I move to approve conditional use request for the use of multi- dwelling building at lot one block one Maverick subdivision as presented by the applicant finding that t"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 646.4,
+    "end": 659.83,
+    "hms": "00h10m46s-00h11m00s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn04_global026_00h10m46s-00h11m00s.mp4",
+    "text_preview": "Thank you. Do we have a second? Second. Okay. Any further discussion? Okay. Please call roll. [Dustin Brown.] Yes."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 661.04,
+    "end": 663.35,
+    "hms": "00h11m01s-00h11m03s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn04_global027_00h11m01s-00h11m03s.mp4",
+    "text_preview": "Yes. Michael O'Donnell."
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 663.36,
+    "end": 666.95,
+    "hms": "00h11m03s-00h11m07s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn05_global028_00h11m03s-00h11m07s.mp4",
+    "text_preview": "Hi. [Linda Burke,] yes."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 666.96,
+    "end": 670.71,
+    "hms": "00h11m07s-00h11m11s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn05_global029_00h11m07s-00h11m11s.mp4",
+    "text_preview": "Gavin Loer, [hi.] Charity Campfield,"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 670.72,
+    "end": 673.51,
+    "hms": "00h11m11s-00h11m14s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn06_global030_00h11m11s-00h11m14s.mp4",
+    "text_preview": "yes. [Aaron Leank,] yes."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 673.52,
+    "end": 674.95,
+    "hms": "00h11m14s-00h11m15s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn05_global031_00h11m14s-00h11m15s.mp4",
+    "text_preview": "The motion passes."
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 674.96,
+    "end": 680.63,
+    "hms": "00h11m15s-00h11m21s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn09_global032_00h11m15s-00h11m21s.mp4",
+    "text_preview": "Thank you. With that, we'll move into other business and staff announcements."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 680.64,
+    "end": 685.35,
+    "hms": "00h11m21s-00h11m25s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn06_global033_00h11m21s-00h11m25s.mp4",
+    "text_preview": "The only staff announcement I don't have a meeting on this in September."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 685.36,
+    "end": 694.68,
+    "hms": "00h11m25s-00h11m35s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn10_global034_00h11m25s-00h11m35s.mp4",
+    "text_preview": "Okay. All right. With that, we will adjour adjourn the August 20th, 2026 board of adjustments meeting. Thank you everyone."
+  }
+]
