@@ -1,0 +1,632 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 26.4,
+    "end": 56.79,
+    "hms": "00h00m26s-00h00m57s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn01_global001_00h00m26s-00h00m57s.mp4",
+    "text_preview": "the meeting of the finance committee to order for August 18th. Um if you're in the room, please turn off your cell phones or vibrator. making public comment. Clearly identify yourself in making public comment online. Use"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 56.8,
+    "end": 66.63,
+    "hms": "00h00m57s-00h01m07s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn01_global002_00h00m57s-00h01m07s.mp4",
+    "text_preview": "number 8 C, memorandum of understanding between the city of Cheyenne, Cheyenne Police Department and Laramie County School District number one for the school resource officers program"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 66.64,
+    "end": 70.15,
+    "hms": "00h01m07s-00h01m10s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn01_global003_00h01m07s-00h01m10s.mp4",
+    "text_preview": "staff report."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 71.92,
+    "end": 108.95,
+    "hms": "00h01m12s-00h01m49s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn01_global004_00h01m12s-00h01m49s.mp4",
+    "text_preview": "Thank you uh Mr. Chair through you to the committee. You have before you a um contract between the Cheyenne Police Department and Laramie County School District number one to provide seven school resource officers and on"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 108.96,
+    "end": 117.99,
+    "hms": "00h01m49s-00h01m58s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn02_global005_00h01m49s-00h01m58s.mp4",
+    "text_preview": "Thank you. Uh questions from the committee for our um Lieutenant Is it [Malesta?] Malesta. Did you say Lieutenant?"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 118.4,
+    "end": 121.67,
+    "hms": "00h01m58s-00h02m02s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn03_global006_00h01m58s-00h02m02s.mp4",
+    "text_preview": "Oh, you got a promotion from the last time I saw you?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 121.68,
+    "end": 126.07,
+    "hms": "00h02m02s-00h02m06s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn02_global007_00h02m02s-00h02m06s.mp4",
+    "text_preview": "Yep. [Congratulations.] Thank you."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 126.08,
+    "end": 132.63,
+    "hms": "00h02m06s-00h02m13s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn04_global008_00h02m06s-00h02m13s.mp4",
+    "text_preview": "So, any uh comments from or questions from the committee for officer Sir Malleta?"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 132.64,
+    "end": 164.31,
+    "hms": "00h02m13s-00h02m44s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn02_global009_00h02m13s-00h02m44s.mp4",
+    "text_preview": "Um Mr. Chair, just for the record, this is a continuation of this annual agreement that we've had with the Cheyenne Police Department and School District for as long as I've been on council and probably far beyond that. "
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 175.52,
+    "end": 177.27,
+    "hms": "00h02m56s-00h02m57s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn03_global010_00h02m56s-00h02m57s.mp4",
+    "text_preview": "Yes, we can."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 177.28,
+    "end": 321.11,
+    "hms": "00h02m57s-00h05m21s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn03_global011_00h02m57s-00h05m21s.mp4",
+    "text_preview": "Uh, Mr. Mr. Chairman, members of the finance committee, Charles Miller for the record. We are sitting here today on the precipice of another multi00,000 rubber stamp session and the paperwork on item 8 C proves that this"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 321.12,
+    "end": 330.15,
+    "hms": "00h05m21s-00h05m30s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn04_global012_00h05m21s-00h05m30s.mp4",
+    "text_preview": "Thank you. Any other public comment online? the committee. What's your pleasure?"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 330.16,
+    "end": 332.23,
+    "hms": "00h05m30s-00h05m32s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn01_global013_00h05m30s-00h05m32s.mp4",
+    "text_preview": "Mr. Chairman, I move to approve."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 332.24,
+    "end": 334.07,
+    "hms": "00h05m32s-00h05m34s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn01_global014_00h05m32s-00h05m34s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 334.08,
+    "end": 339.59,
+    "hms": "00h05m34s-00h05m40s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn05_global015_00h05m34s-00h05m40s.mp4",
+    "text_preview": "Been moved by Councilman Moody, second by Councilman White. Any other discussion? Councilman."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 339.6,
+    "end": 356.79,
+    "hms": "00h05m40s-00h05m57s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn04_global016_00h05m40s-00h05m57s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. for you. Just clarification for the public. Again, this is a standard agreement there. Cameras in the schools are not the flock cameras. They've been there like 20 years and are closed circuit, n"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 356.8,
+    "end": 360.31,
+    "hms": "00h05m57s-00h06m00s",
+    "file_name": "Speaker_09_Meeting_Chair_turn01_global017_00h05m57s-00h06m00s.mp4",
+    "text_preview": "Okay. All those in favor signify by saying I."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 360.32,
+    "end": 372.55,
+    "hms": "00h06m00s-00h06m13s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn06_global018_00h06m00s-00h06m13s.mp4",
+    "text_preview": "I. And seeing that there's no opposed, the recommendation of the finance committee at the next meeting of the governing body will be to approve. Next item"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 372.56,
+    "end": 385.43,
+    "hms": "00h06m13s-00h06m25s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn02_global019_00h06m13s-00h06m25s.mp4",
+    "text_preview": "number 8D, professional service agreement between the city of Cheyenne and Adura Group Incorporated for operational modification at the Persian Converse Persian Converse and 19th Street roundabout."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 385.44,
+    "end": 386.95,
+    "hms": "00h06m25s-00h06m27s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn05_global020_00h06m25s-00h06m27s.mp4",
+    "text_preview": "Staff report."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 386.96,
+    "end": 527.75,
+    "hms": "00h06m27s-00h08m48s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn05_global021_00h06m27s-00h08m48s.mp4",
+    "text_preview": "Uh Mr. Chair, through you Aaron Gates, city staff engineer. Uh this item is a professional services agreement with our dura group to look at the roundabout uh at the intersection of Persian Converse and 19th to make some"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 527.76,
+    "end": 552.39,
+    "hms": "00h08m48s-00h09m12s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn06_global022_00h08m48s-00h09m12s.mp4",
+    "text_preview": "All right. Thank you. Any questions from Councilman White? No, sir. Okay, we'll close that part and move on to public comment in the room on this item. Any public comment in the room? Any public comment online?"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 554.56,
+    "end": 556.15,
+    "hms": "00h09m15s-00h09m16s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn02_global023_00h09m15s-00h09m16s.mp4",
+    "text_preview": "Can you hear me?"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 556.16,
+    "end": 571.75,
+    "hms": "00h09m16s-00h09m32s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn06_global024_00h09m16s-00h09m32s.mp4",
+    "text_preview": "Yes, we can. Mr. Chairman, members of the finance committee, Charles Miller for the record. I'm uh before you today to demand that you immediately pull item 8 from the cons, uh consent agenda. Oh, it's not on the consent"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 572.72,
+    "end": 579.75,
+    "hms": "00h09m33s-00h09m40s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn02_global025_00h09m33s-00h09m40s.mp4",
+    "text_preview": "Uh so, uh this is for $186,500. Is that correct?"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 579.76,
+    "end": 581.19,
+    "hms": "00h09m40s-00h09m41s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn07_global026_00h09m40s-00h09m41s.mp4",
+    "text_preview": "Correct."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 581.2,
+    "end": 734.47,
+    "hms": "00h09m41s-00h12m14s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn07_global027_00h09m41s-00h12m14s.mp4",
+    "text_preview": "Um and it's an outsourced engineering contract. Um it it's uh this is one of the most embarrassing infrastructure boondoggles in the modern history of the city of Cheyenne. Under this agreement, you are preparing to hand"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 734.48,
+    "end": 769.59,
+    "hms": "00h12m14s-00h12m50s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn08_global028_00h12m14s-00h12m50s.mp4",
+    "text_preview": "Thank you, Mr. Miller. Your time is up. Any other public comment online? back to the committee. Any comments or questions? signify with I committee. I have some."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 770.56,
+    "end": 845.59,
+    "hms": "00h12m51s-00h14m06s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn08_global029_00h12m51s-00h14m06s.mp4",
+    "text_preview": "Uh thank you, Mr. Chairman, through you. I thank everybody for the comments. Uh one thing about roundabouts, they actually do reduce severe collisions. I've actually looked at um all videos and studies. One was done in a"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 845.6,
+    "end": 849.35,
+    "hms": "00h14m06s-00h14m09s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn09_global030_00h14m06s-00h14m09s.mp4",
+    "text_preview": "Any comments or questions from Councilman White?"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 9,
+    "start": 849.36,
+    "end": 974.39,
+    "hms": "00h14m09s-00h16m14s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn09_global031_00h14m09s-00h16m14s.mp4",
+    "text_preview": "Uh yes, Mr. Chairman. I really appreciate my colleagues uh from W 3's comments regarding this. Um I was on council when um the major redesign was done. Um and while our community already had a roundabout that's been very"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 974.4,
+    "end": 1009.35,
+    "hms": "00h16m14s-00h16m49s",
+    "file_name": "Speaker_09_Meeting_Chair_turn02_global032_00h16m14s-00h16m49s.mp4",
+    "text_preview": "I post no. The chair will not vote on this one. I think it's best that we take this to uh the full committee next Monday to discuss it. So the recommendation, there will be no recommendation from the committee at the nex"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 1009.36,
+    "end": 1012.07,
+    "hms": "00h16m49s-00h16m52s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn10_global033_00h16m49s-00h16m52s.mp4",
+    "text_preview": "Staff report."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 10,
+    "start": 1012.08,
+    "end": 1160.79,
+    "hms": "00h16m52s-00h19m21s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn10_global034_00h16m52s-00h19m21s.mp4",
+    "text_preview": "Good afternoon, chair and members of the committee. My name is Sophia Maize. I'm the Downtown Development Authority Executive Director. Before you today is a proposed amendment to the fiscal year 2027 memorandum of under"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 11,
+    "start": 1160.8,
+    "end": 1166.23,
+    "hms": "00h19m21s-00h19m26s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn11_global035_00h19m21s-00h19m26s.mp4",
+    "text_preview": "Any comments or questions for the director from the committee?"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 11,
+    "start": 1166.24,
+    "end": 1219.19,
+    "hms": "00h19m26s-00h20m19s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn11_global036_00h19m26s-00h20m19s.mp4",
+    "text_preview": "U Mr. Chair, uh Councilman White here. I would just like to make a quick comment. Um, as Sophia noted, this uh change inou is was uh unanimously reducted re uh recommended uh by a task force within uh the DDA board. It w"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 12,
+    "start": 1219.2,
+    "end": 1236.07,
+    "hms": "00h20m19s-00h20m36s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn12_global037_00h20m19s-00h20m36s.mp4",
+    "text_preview": "Thank you, Councilman White. Uh any further comments or questions from the committee? Seeing none, we'll go to public comment in the room. Any public comment in the room? I see none. Go to public comment online."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 12,
+    "start": 1239.12,
+    "end": 1264.63,
+    "hms": "00h20m39s-00h21m05s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn12_global038_00h20m39s-00h21m05s.mp4",
+    "text_preview": "Thank you. This is Wendy Vulk. I'm the vice chair of the Downtown Development Authority. Um, we are excited and delighted about this opportunity to align uh the Downtown Development Authority mission. We appreciate all t"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 13,
+    "start": 1264.64,
+    "end": 1278.95,
+    "hms": "00h21m05s-00h21m19s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn13_global039_00h21m05s-00h21m19s.mp4",
+    "text_preview": "Thank you, Miss V. Any other further comments online? [Can you hear me?] Yes, we can."
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 13,
+    "start": 1278.96,
+    "end": 1318.87,
+    "hms": "00h21m19s-00h21m59s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn13_global040_00h21m19s-00h21m59s.mp4",
+    "text_preview": "Mr. Mr. Chairman, members of the finance committee, Charles Miller, for the record, um I'm before you to demand the immediate rejection of the downtown development authorities uh fiscal year 27 work program. Under this a"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 14,
+    "start": 1322.16,
+    "end": 1325.75,
+    "hms": "00h22m02s-00h22m06s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn14_global041_00h22m02s-00h22m06s.mp4",
+    "text_preview": "We're getting you an answer,"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 14,
+    "start": 1325.76,
+    "end": 1456.31,
+    "hms": "00h22m06s-00h24m16s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn14_global042_00h22m06s-00h24m16s.mp4",
+    "text_preview": "Mr. Chair through you. Yes, that is correct. Oh, okay. Um well, let's look at the absolute absurdity, the historical failures, and the fiduciary black hole that thisou represents. Um the Downtown Development Authority is"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 15,
+    "start": 1456.32,
+    "end": 1468.23,
+    "hms": "00h24m16s-00h24m28s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn15_global043_00h24m16s-00h24m28s.mp4",
+    "text_preview": "Mr. Miller, your time is up. Any further public comment online? Further comment online. Okay, we'll come back to the committee. What's your pleasure?"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_10_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 1468.24,
+    "end": 1471.59,
+    "hms": "00h24m28s-00h24m32s",
+    "file_name": "Speaker_10_Voice_Cluster_07_turn01_global044_00h24m28s-00h24m32s.mp4",
+    "text_preview": "Uh, Mr. Chairman, I move to adopt."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 1471.6,
+    "end": 1473.59,
+    "hms": "00h24m32s-00h24m34s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn03_global045_00h24m32s-00h24m34s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 1473.6,
+    "end": 1478.39,
+    "hms": "00h24m34s-00h24m38s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn07_global046_00h24m34s-00h24m38s.mp4",
+    "text_preview": "It's been moved and seconded. Uh, any further comments from the committee? Councilman Moody."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 15,
+    "start": 1478.4,
+    "end": 1511.99,
+    "hms": "00h24m38s-00h25m12s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn15_global047_00h24m38s-00h25m12s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. Through you. Uh, just for the public to know, it's really just changing the agreement. I originally was opposed, but after doing research, it makes sense it's in community recreation because agai"
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 1512.0,
+    "end": 1514.95,
+    "hms": "00h25m12s-00h25m15s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn08_global048_00h25m12s-00h25m15s.mp4",
+    "text_preview": "Any further public any further comments from the committee?"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 16,
+    "start": 1514.96,
+    "end": 1552.47,
+    "hms": "00h25m15s-00h25m52s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn16_global049_00h25m15s-00h25m52s.mp4",
+    "text_preview": "Yes, Mr. Chair. M Mr. uh Councilman Moody absolutely nailed it. Um you know, I was initially reluctant uh when I this move was suggested, but to what he said, I did some research. It's actually quite common for other DDA"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 1552.48,
+    "end": 1555.11,
+    "hms": "00h25m52s-00h25m55s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn09_global050_00h25m52s-00h25m55s.mp4",
+    "text_preview": "Thank you. All in favor signify by saying I."
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 1556.72,
+    "end": 1564.79,
+    "hms": "00h25m57s-00h26m05s",
+    "file_name": "Speaker_09_Meeting_Chair_turn03_global051_00h25m57s-00h26m05s.mp4",
+    "text_preview": "Okay. Seeing that that vote is unanimous, the recommendation at the next meeting of the governing body will be to adopt. Next item, please."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 1564.8,
+    "end": 1577.11,
+    "hms": "00h26m05s-00h26m17s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn03_global052_00h26m05s-00h26m17s.mp4",
+    "text_preview": "Number 10 A, consideration of bid number S-22-26 for a contract between the city of Cheyenne and Legacy Construction Group for the Christensen Road Detention erosion mitigation project."
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 17,
+    "start": 1577.12,
+    "end": 1627.99,
+    "hms": "00h26m17s-00h27m08s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn17_global053_00h26m17s-00h27m08s.mp4",
+    "text_preview": "Staff report. members of the finance committee. Tom Cobb, city engineer. um before you and your for your consideration obviously is the bid between uh city of Cheyenne and Legacy Construction for the um Christensen Road "
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 1628.0,
+    "end": 1629.11,
+    "hms": "00h27m08s-00h27m09s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn10_global054_00h27m08s-00h27m09s.mp4",
+    "text_preview": "Okay. Councilman Moody."
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 18,
+    "start": 1629.36,
+    "end": 1651.59,
+    "hms": "00h27m09s-00h27m32s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn18_global055_00h27m09s-00h27m32s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Thank you, Mr. Cobb. I know it's been a lot of work with this. Um, with the railroad, they you said they want steel. I mean, obviously, this is public infrastructure and the public and it's vital fo"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_12_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 1651.6,
+    "end": 1662.71,
+    "hms": "00h27m32s-00h27m43s",
+    "file_name": "Speaker_12_Voice_Cluster_08_turn01_global056_00h27m32s-00h27m43s.mp4",
+    "text_preview": "Chairman, Esco to Council Moody, uh approximately $280,000 if we have to go steal. Hey, thank you. I have no more questions."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 1662.72,
+    "end": 1664.55,
+    "hms": "00h27m43s-00h27m45s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn11_global057_00h27m43s-00h27m45s.mp4",
+    "text_preview": "You have any questions, Councilman White?"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 1664.56,
+    "end": 1666.87,
+    "hms": "00h27m45s-00h27m47s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn04_global058_00h27m45s-00h27m47s.mp4",
+    "text_preview": "I do not."
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 16,
+    "start": 1666.88,
+    "end": 1683.11,
+    "hms": "00h27m47s-00h28m03s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn16_global059_00h27m47s-00h28m03s.mp4",
+    "text_preview": "Okay, that we'll go to public comment in the room. Any public comment in the room? Public comment online. [Can you hear me?] We can."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 19,
+    "start": 1683.12,
+    "end": 1784.23,
+    "hms": "00h28m03s-00h29m44s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn19_global060_00h28m03s-00h29m44s.mp4",
+    "text_preview": "Mr. Chairman, members of the finance committee, Charles Miller. For the record, I want to formally thank our city engineer, Tom Cobb, for finally exercising the basic fiduciary sobriety that this administration has lacke"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 17,
+    "start": 1784.24,
+    "end": 1805.67,
+    "hms": "00h29m44s-00h30m06s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn17_global061_00h29m44s-00h30m06s.mp4",
+    "text_preview": "Thank you. Any further public comment online? committee. What's your pleasure? Seeing that there's no motion, the there will be no recommendation from the finance committee. Did you want to make a comment on that?"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 20,
+    "start": 1805.68,
+    "end": 1819.91,
+    "hms": "00h30m06s-00h30m20s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn20_global062_00h30m06s-00h30m20s.mp4",
+    "text_preview": "Uh, thanks, Chair and Fred Pul. No, the reason we didn't make a motion is because it was requested by the city engineer to cancel it. So, this will just not be recommended. So just for just parlitary procedure. Thank you"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 1819.92,
+    "end": 1829.56,
+    "hms": "00h30m20s-00h30m30s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn12_global063_00h30m20s-00h30m30s.mp4",
+    "text_preview": "Correct. And there will be no recommendation from the finance committee at the next meeting of the governing body. Seeing that that's the end of our agenda, we are adjourned."
+  }
+]
