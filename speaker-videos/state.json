@@ -491,6 +491,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Cox_Ranch_Annexation_Updates_-_08-28-26": {
+      "identifier": "cochwy-Work_Session_-_Cox_Ranch_Annexation_Updates_-_08-28-26",
+      "date": "2026-08-29",
+      "title": "Work Session - Cox Ranch Annexation Updates - 08-28-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-08-29-_-_08-28-26",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-08-29-_-_08-28-26",
+      "index_path": "speaker-videos/2026-08-29_Work_Session_-_Cox_Ranch_Annexation_Updates_-_08-/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-08-29_Work_Session_-_Cox_Ranch_Annexation_Updates_-_08-/episode.json",
+      "speakers": 10,
+      "clips": 63,
+      "status": "published"
     }
   }
 }
