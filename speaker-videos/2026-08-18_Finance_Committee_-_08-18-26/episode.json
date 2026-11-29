@@ -1,0 +1,85 @@
+{
+  "identifier": "cochwy-Finance_Committee_-_08-18-26",
+  "title": "Finance Committee - 08-18-26",
+  "date": "2026-08-18",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-08-18-_-_08-18-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-08-18-_-_08-18-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Finance_Committee_-_08-18-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Finance_Committee_-_08-18-26/Finance_Committee_-_08-18-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_03",
+      "clips_count": 12,
+      "size_bytes": 15942869,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_01_Voice_Cluster_03_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Meeting_Clerk",
+      "clips_count": 3,
+      "size_bytes": 5817966,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_02_Meeting_Clerk_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_02",
+      "clips_count": 17,
+      "size_bytes": 23659154,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_03_Voice_Cluster_02_17_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_06",
+      "clips_count": 20,
+      "size_bytes": 102764675,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_04_Voice_Cluster_06_20_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_05",
+      "clips_count": 2,
+      "size_bytes": 1156302,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_07_Voice_Cluster_05_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_01",
+      "clips_count": 4,
+      "size_bytes": 2614071,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_08_Voice_Cluster_01_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Meeting_Chair",
+      "clips_count": 3,
+      "size_bytes": 6058689,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_09_Meeting_Chair_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_07",
+      "clips_count": 1,
+      "size_bytes": 475247,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_10_Voice_Cluster_07_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_12_Voice_Cluster_08",
+      "clips_count": 1,
+      "size_bytes": 1640927,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-18-_-_08-18-26/Speaker_12_Voice_Cluster_08_01_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 56.8,
+      "hms": "00h00m57s",
+      "summary": "number 8 C, memorandum of understanding between the city of Cheyenne, Cheyenne Police Department and Laramie County School District number one for the school resource officers program"
+    },
+    {
+      "start": 372.56,
+      "hms": "00h06m13s",
+      "summary": "number 8D, professional service agreement between the city of Cheyenne and Adura Group Incorporated for operational modification at the Persian Converse Persian Converse and 19th Street roundabout."
+    },
+    {
+      "start": 1564.799,
+      "hms": "00h26m05s",
+      "summary": "Number 10 A, consideration of bid number S-22-26 for a contract between the city of Cheyenne and Legacy Construction Group for the Christensen Road Detention erosion mitigation project."
+    }
+  ],
+  "turns_count": 63
+}
