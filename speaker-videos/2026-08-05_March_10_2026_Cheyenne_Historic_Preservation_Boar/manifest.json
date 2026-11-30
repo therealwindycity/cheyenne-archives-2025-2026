@@ -1,0 +1,1682 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 21.6,
+    "end": 35.91,
+    "hms": "00h00m22s-00h00m36s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h00m22s-00h00m36s.mp4",
+    "text_preview": "ahead and get started. Um, roll call. Uh, Mill. Oh, wait. Sorry. Gary has excused himself, so we know he's going to be absent. David"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 35.92,
+    "end": 47.03,
+    "hms": "00h00m36s-00h00m47s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn01_global002_00h00m36s-00h00m47s.mp4",
+    "text_preview": "here. And Don is also Josh here. Elizabeth."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 48.48,
+    "end": 52.15,
+    "hms": "00h00m48s-00h00m52s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global003_00h00m48s-00h00m52s.mp4",
+    "text_preview": "Here."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 53.92,
+    "end": 105.75,
+    "hms": "00h00m54s-00h01m46s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn02_global004_00h00m54s-00h01m46s.mp4",
+    "text_preview": "here. [Kelly] here. Chuck here. Patrick Bon uh Bon is excused as well. Um a motion to approve or have any comments on the minutes from the February meeting? Second."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 105.76,
+    "end": 166.63,
+    "hms": "00h01m46s-00h02m47s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn01_global005_00h01m46s-00h02m47s.mp4",
+    "text_preview": "Okay. Uh comments. I have just one. Um my name is spelled incorrectly. Um under roll call. This is Amber Cromwell. That's okay. Okay. Uh, all any other comments? All in favor? I I All right. disclosures, conflicts of int"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 166.64,
+    "end": 383.27,
+    "hms": "00h02m47s-00h06m23s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn01_global006_00h02m47s-00h06m23s.mp4",
+    "text_preview": "Me already. Okay. Uh well, first off, sorry I wasn't here for our meeting last month. Uh we had an event where the PRCA came and gave a presentation to the legislature and the city council leaders and uh CFD. And then la"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 383.28,
+    "end": 385.51,
+    "hms": "00h06m23s-00h06m26s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn03_global007_00h06m23s-00h06m26s.mp4",
+    "text_preview": "Is exactly how it is."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 385.52,
+    "end": 586.79,
+    "hms": "00h06m26s-00h09m47s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn02_global008_00h06m26s-00h09m47s.mp4",
+    "text_preview": "Yeah. And you know, that's how they want to keep it. Well, uh hopefully over the next 8 months the county will, you know, let them know about some of the things that they need to straighten out over there. Uh and really "
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 586.8,
+    "end": 602.15,
+    "hms": "00h09m47s-00h10m02s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global009_00h09m47s-00h10m02s.mp4",
+    "text_preview": "Gotcha. I just have one question on and maybe Charles and Aaron will have a better answer, but I haven't looked at for the urban farm. Do we have a zoning in the city that covers urban farm?"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 602.16,
+    "end": 607.11,
+    "hms": "00h10m02s-00h10m07s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn04_global010_00h10m02s-00h10m07s.mp4",
+    "text_preview": "There ain't no one"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 610.48,
+    "end": 615.03,
+    "hms": "00h10m10s-00h10m15s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn04_global011_00h10m10s-00h10m15s.mp4",
+    "text_preview": "Well, that's you just kind of keep seeing. So, I didn't know if"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 615.04,
+    "end": 857.43,
+    "hms": "00h10m15s-00h14m17s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn01_global012_00h10m15s-00h14m17s.mp4",
+    "text_preview": "the quick 101 on on the farm um is we have an agricultural zone district and a agricultural residential zone district. In those two zone districts, they allow limited agricultural operations. The a zone district allows a"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 857.44,
+    "end": 860.87,
+    "hms": "00h14m17s-00h14m21s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn05_global013_00h14m17s-00h14m21s.mp4",
+    "text_preview": "Actually, I think it's three the way the interpretation goes."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 860.88,
+    "end": 862.63,
+    "hms": "00h14m21s-00h14m23s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn05_global014_00h14m21s-00h14m23s.mp4",
+    "text_preview": "Okay. Interesting."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 862.64,
+    "end": 917.91,
+    "hms": "00h14m23s-00h15m18s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn03_global015_00h14m23s-00h15m18s.mp4",
+    "text_preview": "We spent a lot of time on this. Uh they met with them yesterday for two and a half hours at the mayor and six of our directors. Uh they submitted 147 questions. Um, I think they they had to even work through the weekend "
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 917.92,
+    "end": 922.31,
+    "hms": "00h15m18s-00h15m22s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn06_global016_00h15m18s-00h15m22s.mp4",
+    "text_preview": "that's about all I got to We'll see where we go."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 922.32,
+    "end": 1088.87,
+    "hms": "00h15m22s-00h18m09s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn02_global017_00h15m22s-00h18m09s.mp4",
+    "text_preview": "Um just a quick question about the pump house. I know there's um plans to do some work there. Um and I don't know if this is a question for you uh Ken or you Charles. Are there any stipulations in the work or should we b"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 1090.72,
+    "end": 1108.95,
+    "hms": "00h18m11s-00h18m29s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn01_global018_00h18m11s-00h18m29s.mp4",
+    "text_preview": "I heard a couple things. I just want a little clarification. So, Charles, are you recommending that we be this board be part of that process or just have some input into it? Um, do we write a letter? Do we ask or do we j"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 1108.96,
+    "end": 1140.71,
+    "hms": "00h18m29s-00h19m01s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn03_global019_00h18m29s-00h19m01s.mp4",
+    "text_preview": "chair three to board member BTO. So, what I'm recommending is that our project manager uh make sure they include either certain people from the um historic preservation board or just they provide the opportunity to comme"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 1142.16,
+    "end": 1181.35,
+    "hms": "00h19m02s-00h19m41s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn01_global020_00h19m02s-00h19m41s.mp4",
+    "text_preview": "Um yeah, I think Patrick had great comments because it would be it would be a bummer to uh go through all that and save the building but lose some of those um parts of the historic integrity of the building. Um a differe"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 1181.36,
+    "end": 1192.39,
+    "hms": "00h19m41s-00h19m52s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn04_global021_00h19m41s-00h19m52s.mp4",
+    "text_preview": "Yeah. we heard from Cheyen Bleeds is they're going to be putting out uh their feelers for, you know, like Stenson hats,"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 1192.4,
+    "end": 1198.47,
+    "hms": "00h19m52s-00h19m58s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn07_global022_00h19m52s-00h19m58s.mp4",
+    "text_preview": "Tony Llama boots, places like that that uh might have"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 1198.48,
+    "end": 1201.19,
+    "hms": "00h19m58s-00h20m01s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn02_global023_00h19m58s-00h20m01s.mp4",
+    "text_preview": "like a retail. [Yeah.] Yeah. Yeah. Okay."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 1201.2,
+    "end": 1217.11,
+    "hms": "00h20m01s-00h20m17s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn08_global024_00h20m01s-00h20m17s.mp4",
+    "text_preview": "Or maybe even one of their factories here or something like that. But they do want to keep the western theme in that Hitchin Post district. Thank you, Madam Chair. That's all I have."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 1217.12,
+    "end": 1225.59,
+    "hms": "00h20m17s-00h20m26s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn06_global025_00h20m17s-00h20m26s.mp4",
+    "text_preview": "Okay. And you said you had to leave for Okay. Well, thank you for coming and for writing the report."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 1225.6,
+    "end": 1239.91,
+    "hms": "00h20m26s-00h20m40s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn09_global026_00h20m26s-00h20m40s.mp4",
+    "text_preview": "Thank you. and development."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 1239.92,
+    "end": 1655.67,
+    "hms": "00h20m40s-00h27m36s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn04_global027_00h20m40s-00h27m36s.mp4",
+    "text_preview": "And chair, members of the board, you have seen the concept design for the Hitching Post District, correct? Or have you not? Um the way it is uh shown right now is it is um basically an extension of Clear Creek Parkway no"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 1655.68,
+    "end": 1673.51,
+    "hms": "00h27m36s-00h27m54s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn07_global028_00h27m36s-00h27m54s.mp4",
+    "text_preview": "That's what I was going to ask on Powder House. There's also a retirement or or is it a life care center that's going in between like the existing one and Coyote Ridge? That's this that's not a retirement facility, but t"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 1673.52,
+    "end": 2019.27,
+    "hms": "00h27m54s-00h33m39s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn05_global029_00h27m54s-00h33m39s.mp4",
+    "text_preview": "it's called the village cooperative. It'll be like a fourstory building, a three-story building with a parking in the lower level basement. They have an indoor car wash for the residents and active storage lockers for th"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 2019.28,
+    "end": 2021.51,
+    "hms": "00h33m39s-00h33m42s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn08_global030_00h33m39s-00h33m42s.mp4",
+    "text_preview": "So, sorry. Does that mean that Oh, it's coming."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 2021.52,
+    "end": 2072.39,
+    "hms": "00h33m42s-00h34m32s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn06_global031_00h33m42s-00h34m32s.mp4",
+    "text_preview": "It's coming. It will be there. It's going to be in the pipeline officially on Wednesday, tomorrow. It was supposed to be in the pipeline on Friday. Um but then uh all hell broke loose for some reason on Friday and then i"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 2072.4,
+    "end": 2073.91,
+    "hms": "00h34m32s-00h34m34s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn09_global032_00h34m32s-00h34m34s.mp4",
+    "text_preview": "with no beer. All right."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 2073.92,
+    "end": 2075.99,
+    "hms": "00h34m34s-00h34m36s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn10_global033_00h34m34s-00h34m36s.mp4",
+    "text_preview": "No beer."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 2076.0,
+    "end": 2113.03,
+    "hms": "00h34m36s-00h35m13s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn10_global034_00h34m36s-00h35m13s.mp4",
+    "text_preview": "Well, that is good news. Never mind. We're at 500. Seth and Connor got smoked. Got Morgan back there. She's going to the second round. with me and we go live at 9ine tomorrow. It'll be on ESPN the Oat Show live. and Aaro"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 2113.04,
+    "end": 2131.83,
+    "hms": "00h35m13s-00h35m32s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn03_global035_00h35m13s-00h35m32s.mp4",
+    "text_preview": "Well, I mean, it sounds like, uh, Charles has got the payments finally moving forward. So, Elizabeth, I would just say keep, uh, letting us know if you're if you don't receive them even after this. But, um, I don't know "
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 2131.84,
+    "end": 2359.67,
+    "hms": "00h35m32s-00h39m20s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn11_global036_00h35m32s-00h39m20s.mp4",
+    "text_preview": "Yeah, I have a couple. Am I talking into this tonight? Hello. Okay. Um, so for the airport terminal, still doing continued research on that, of course. Um, did give a update for the arts and aviation committee that was, "
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 2359.68,
+    "end": 2399.51,
+    "hms": "00h39m20s-00h40m00s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn07_global037_00h39m20s-00h40m00s.mp4",
+    "text_preview": "No, but the answer is that's correct. There's no tax benefit for it. Um, if anything, we could actually record our own facade um, agreement or easement or a covenant on the building if we really wanted to to preserve it."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 2399.52,
+    "end": 2411.43,
+    "hms": "00h40m00s-00h40m11s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn04_global038_00h40m00s-00h40m11s.mp4",
+    "text_preview": "Um I don't have any updates on this since the uh strategic um planning meeting other than that it's still going to be an ongoing effort"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 2413.68,
+    "end": 2462.71,
+    "hms": "00h40m14s-00h41m03s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn02_global039_00h40m14s-00h41m03s.mp4",
+    "text_preview": "Yep. Well, if we're going to get the D or the excuse me, the the L clerk Jones award out by May, we're going to have to decide on the nominations tonight, vote on it in April because the next meeting isn't until April 14"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 2462.72,
+    "end": 2484.31,
+    "hms": "00h41m03s-00h41m24s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn02_global040_00h41m03s-00h41m24s.mp4",
+    "text_preview": "Um, yep. I don't have that on me at the moment. Um some other people brought a few other suggestions up the Albany. Um, why can't I think of"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 2484.32,
+    "end": 2492.23,
+    "hms": "00h41m24s-00h41m32s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn03_global041_00h41m24s-00h41m32s.mp4",
+    "text_preview": "I had mentioned uh the audio Nova hearing on was it 20th and Warren"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 2492.24,
+    "end": 2524.15,
+    "hms": "00h41m32s-00h42m04s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn11_global042_00h41m32s-00h42m04s.mp4",
+    "text_preview": "and uh there was one other one I can't rem there was one other one I can't remember what it was. We talked about the Alexis Drake building year talked on and off about that the the horse barn um on I think it's on Randal"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 2526.08,
+    "end": 2594.55,
+    "hms": "00h42m06s-00h43m15s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn04_global043_00h42m06s-00h43m15s.mp4",
+    "text_preview": "so we can email that list out here this you know get the addresses out and get it because with Gary not being here he'll need to get that uh as soon as he can and uh and but like I said if we want to do that in uh award "
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 2594.56,
+    "end": 2598.39,
+    "hms": "00h43m15s-00h43m18s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn12_global044_00h43m15s-00h43m18s.mp4",
+    "text_preview": "Basically just send out a public uh"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 2598.4,
+    "end": 2614.95,
+    "hms": "00h43m18s-00h43m35s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn05_global045_00h43m18s-00h43m35s.mp4",
+    "text_preview": "what do they call it? Public service announcement saying we're taking nominations from the public. I did. Oh, go ahead. and then uh make a uh reference to our website that shows the list of the the criteria and the uh li"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 2614.96,
+    "end": 2656.87,
+    "hms": "00h43m35s-00h44m17s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn12_global046_00h43m35s-00h44m17s.mp4",
+    "text_preview": "I did see on our website that we still had the link to um do the application, but it looks like it it's no longer active was obviously it was for last year, but I don't know how easy it is to reactivate that and then we "
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 2656.88,
+    "end": 2666.15,
+    "hms": "00h44m17s-00h44m26s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn06_global047_00h44m17s-00h44m26s.mp4",
+    "text_preview": "Okay. because I think that'll give us something else to do for Historic Preservation Month. That'll get the community involved in it."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 2666.16,
+    "end": 2667.75,
+    "hms": "00h44m26s-00h44m28s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn13_global048_00h44m26s-00h44m28s.mp4",
+    "text_preview": "Chair,"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 2667.76,
+    "end": 2711.99,
+    "hms": "00h44m28s-00h45m12s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn05_global049_00h44m28s-00h45m12s.mp4",
+    "text_preview": "um yeah, David, I think that um that's a good idea of the Dub Boy award using the nomination process as a historic preservation month activity. Um because we're already sort of, you know, behind the timeline for to do mu"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 7,
+    "start": 2712.0,
+    "end": 2783.43,
+    "hms": "00h45m12s-00h46m23s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn07_global050_00h45m12s-00h46m23s.mp4",
+    "text_preview": "Yeah. Yeah. Historically, we everybody everybody on the board gets to vote. You know, uh since we're not having the public uh send in nominations, we don't are the the the uh pres the committee for the month uh uh thing "
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 2783.44,
+    "end": 2809.59,
+    "hms": "00h46m23s-00h46m50s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn06_global051_00h46m23s-00h46m50s.mp4",
+    "text_preview": "Yeah. just because I don't it'll be difficult to you know come vote on something when we don't not everybody has you know seen pictures or been inside of it or something. I mean I think like Patrick could go back to the "
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 2809.6,
+    "end": 2817.75,
+    "hms": "00h46m50s-00h46m58s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn13_global052_00h46m50s-00h46m58s.mp4",
+    "text_preview": "We we need probably buyin from the owner too. I don't know if we can just say, \"Hey, we want to give you this award.\" And then go, \"Well, we're not interested.\" I mean, that'd be kind of awkward."
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 8,
+    "start": 2817.76,
+    "end": 2950.63,
+    "hms": "00h46m58s-00h49m11s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn08_global053_00h46m58s-00h49m11s.mp4",
+    "text_preview": "It It is that would be to go ahead. We We will have to contact the owners cuz I don't know. So, sometimes the buildings are leased to the people that are in the building and they the owner itself could be a shell company"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 2950.64,
+    "end": 2959.91,
+    "hms": "00h49m11s-00h49m20s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn14_global054_00h49m11s-00h49m20s.mp4",
+    "text_preview": "I think the issue with the horse barn and why we didn't award it is we had trouble contacting the owner. I don't think Millward was ever successful in contacting them."
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 2959.92,
+    "end": 2963.43,
+    "hms": "00h49m20s-00h49m23s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn14_global055_00h49m20s-00h49m23s.mp4",
+    "text_preview": "No. But in general,"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 2964.08,
+    "end": 2981.59,
+    "hms": "00h49m24s-00h49m42s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn07_global056_00h49m24s-00h49m42s.mp4",
+    "text_preview": "the process that Patrick is describing, I think um makes a lot of sense to me that we should have one representative from the board go maybe with the with that um form, try to get that information and then come back and "
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 9,
+    "start": 2981.6,
+    "end": 2989.27,
+    "hms": "00h49m42s-00h49m49s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn09_global057_00h49m42s-00h49m49s.mp4",
+    "text_preview": "and then we can all take a look at the same information and and then cast a vote and off we go."
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 15,
+    "start": 2989.28,
+    "end": 2992.63,
+    "hms": "00h49m49s-00h49m53s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn15_global058_00h49m49s-00h49m53s.mp4",
+    "text_preview": "Agreed. Mhm."
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 15,
+    "start": 2992.64,
+    "end": 3011.43,
+    "hms": "00h49m53s-00h50m11s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn15_global059_00h49m53s-00h50m11s.mp4",
+    "text_preview": "Well, again, I'm I'm happy to look at the Alexis Drake building um since I when they were doing the facade improvement before, I had some contact with them. Um I'm not really familiar with the other two. Um and I I I don"
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 10,
+    "start": 3011.44,
+    "end": 3068.71,
+    "hms": "00h50m11s-00h51m09s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn10_global060_00h50m11s-00h51m09s.mp4",
+    "text_preview": "yeah. Yeah. Don and Milward and I went to the Albany last year and uh we and then we tried to find out that uh was it Black Tooth Brewing thing which it turns out that has three different people leasing that building and"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 16,
+    "start": 3068.72,
+    "end": 3071.35,
+    "hms": "00h51m09s-00h51m11s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn16_global061_00h51m09s-00h51m11s.mp4",
+    "text_preview": "Yes, I I'll look into Alexis Drake."
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 11,
+    "start": 3071.36,
+    "end": 3095.99,
+    "hms": "00h51m11s-00h51m36s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn11_global062_00h51m11s-00h51m36s.mp4",
+    "text_preview": "And I'll look into uh Audio Nova or Nova Audio, whatever it is. Check with the uh Albany owner. [Okay.] I'm pretty sure that they're, you know, it changed hands. The calluses don't own it anymore, but I'm pretty sure it'"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 3096.0,
+    "end": 3105.99,
+    "hms": "00h51m36s-00h51m46s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn03_global063_00h51m36s-00h51m46s.mp4",
+    "text_preview": "I have the Albany contact information. He's Northern Colorado local."
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 3107.76,
+    "end": 3115.19,
+    "hms": "00h51m48s-00h51m55s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn08_global064_00h51m48s-00h51m55s.mp4",
+    "text_preview": "He's also on the DDA board. He is a member of the DDA board. He owns this. He owns a village and he owns a bunch of other villagents."
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 3115.2,
+    "end": 3119.59,
+    "hms": "00h51m55s-00h52m00s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn04_global065_00h51m55s-00h52m00s.mp4",
+    "text_preview": "Who? Okay. What's his name? Ryan Ba. B A. Oh,"
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 3119.6,
+    "end": 3129.35,
+    "hms": "00h52m00s-00h52m09s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn09_global066_00h52m00s-00h52m09s.mp4",
+    "text_preview": "so you can you can get Brian Bow's information immed like right off the DDA website easily, but I'll send you his phone number so you can just spectrum."
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 16,
+    "start": 3129.36,
+    "end": 3131.35,
+    "hms": "00h52m09s-00h52m11s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn16_global067_00h52m09s-00h52m11s.mp4",
+    "text_preview": "Wait, who gets it?"
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 3131.36,
+    "end": 3182.79,
+    "hms": "00h52m11s-00h53m03s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn05_global068_00h52m11s-00h53m03s.mp4",
+    "text_preview": "Oh, cool. to go off of. It sounds like the barn last year, Milro was never able to contact the owner. So I think that's this is a good um truncated process for us to go with open application um I guess once we get that u"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 12,
+    "start": 3182.8,
+    "end": 3192.79,
+    "hms": "00h53m03s-00h53m13s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn12_global069_00h53m03s-00h53m13s.mp4",
+    "text_preview": "the board always has the option in addition to what the public submits that we can uh anybody on the board can also nominate additional things. So,"
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 17,
+    "start": 3192.8,
+    "end": 3239.19,
+    "hms": "00h53m13s-00h53m59s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn17_global070_00h53m13s-00h53m59s.mp4",
+    "text_preview": "yep. Chair, do you want that as soon as possible? So, [yes, please.] Okay. working on planning uh for that pump house tour. Um, I don't have any new information on that. Um, but they they're going to be doing it in May. "
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 17,
+    "start": 3239.2,
+    "end": 3265.75,
+    "hms": "00h53m59s-00h54m26s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn17_global071_00h53m59s-00h54m26s.mp4",
+    "text_preview": "And then I imagine we could just use the similar proclamation from last year and just update the dates basically. Unless Do you think there's a better way to do that? too. Yep. Yep. He usually does. Um I'm sure we'll fig"
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 3265.76,
+    "end": 3272.47,
+    "hms": "00h54m26s-00h54m32s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn10_global072_00h54m26s-00h54m32s.mp4",
+    "text_preview": "has the capital ever been recognized for an award just because of its renovation? Just throwing it out there."
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 18,
+    "start": 3272.48,
+    "end": 3281.51,
+    "hms": "00h54m32s-00h54m42s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn18_global073_00h54m32s-00h54m42s.mp4",
+    "text_preview": "Talked in the strategic planning meeting that it might be a little odd giving an award to a government building, but I guess there's nothing that restricts it. I don't know."
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 3281.52,
+    "end": 3295.67,
+    "hms": "00h54m42s-00h54m56s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn08_global074_00h54m42s-00h54m56s.mp4",
+    "text_preview": "Well, that one's different. I said it'd be weird for the city to give the city an award, but the city could give a state a Okay. and it wouldn't be quite as weird. But that is true. I don't Has it got the uh I guess it w"
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 19,
+    "start": 3295.68,
+    "end": 3302.79,
+    "hms": "00h54m56s-00h55m03s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn19_global075_00h54m56s-00h55m03s.mp4",
+    "text_preview": "I mean it it received national awards but I Yeah, not not from us. So"
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 9,
+    "start": 3302.8,
+    "end": 3307.03,
+    "hms": "00h55m03s-00h55m07s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn09_global076_00h55m03s-00h55m07s.mp4",
+    "text_preview": "is it too late now though? That was like seven years ago."
+  },
+  {
+    "global_idx": 77,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 20,
+    "start": 3307.04,
+    "end": 3313.91,
+    "hms": "00h55m07s-00h55m14s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn20_global077_00h55m07s-00h55m14s.mp4",
+    "text_preview": "Yeah. Now they're working on renovating it again. No, just kidding. That's a joke. Um"
+  },
+  {
+    "global_idx": 78,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 3313.92,
+    "end": 3331.99,
+    "hms": "00h55m14s-00h55m32s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn11_global078_00h55m14s-00h55m32s.mp4",
+    "text_preview": "well, there's a lot more to the Capitol Square project as well. That was just that first of many other elements. There's a whole plan out there to continue to expand it. So, the entire conversion is not done yet. Yeah, w"
+  },
+  {
+    "global_idx": 79,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 13,
+    "start": 3332.0,
+    "end": 3358.55,
+    "hms": "00h55m32s-00h55m59s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn13_global079_00h55m32s-00h55m59s.mp4",
+    "text_preview": "Several years ago, we had kind of asked about there was a lot of monuments and statues that were around there that disappeared. And I did see that somebody is trying to get the uh Spanish war thing that was on the corner"
+  },
+  {
+    "global_idx": 80,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 21,
+    "start": 3358.56,
+    "end": 3401.11,
+    "hms": "00h55m59s-00h56m41s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn21_global080_00h55m59s-00h56m41s.mp4",
+    "text_preview": "um yeah, that's actually owned by the museum, but it's undergoing conservation right now. So it's not like in a basement somewhere. It's actually getting There was a lot of Yeah. Yeah. We had heard there was a lot of the"
+  },
+  {
+    "global_idx": 81,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 14,
+    "start": 3401.12,
+    "end": 3438.55,
+    "hms": "00h56m41s-00h57m19s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn14_global081_00h56m41s-00h57m19s.mp4",
+    "text_preview": "Yeah. Well, I just heard that somebody said that they had been that's where they ended up and then right after that there was announcement that the city or the state was going to sell that building and then it's kind of "
+  },
+  {
+    "global_idx": 82,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 22,
+    "start": 3438.56,
+    "end": 3527.27,
+    "hms": "00h57m19s-00h58m47s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn22_global082_00h57m19s-00h58m47s.mp4",
+    "text_preview": "Go ahead. And not to like get in the weeds on it, but all of the art in the capital complex is in the museum's permanent collection. So even if a warehouse where it's being stored is sold, it still belongs to the museum "
+  },
+  {
+    "global_idx": 83,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 10,
+    "start": 3527.28,
+    "end": 3543.75,
+    "hms": "00h58m47s-00h59m04s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn10_global083_00h58m47s-00h59m04s.mp4",
+    "text_preview": "I I can get you access um I don't know for friends on Facebook but I can um I can uh get you access to it. [Yeah, I'll give you my] or at least figure out how to I have access to it. So I think I should have the ability "
+  },
+  {
+    "global_idx": 84,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 23,
+    "start": 3543.76,
+    "end": 3592.23,
+    "hms": "00h59m04s-00h59m52s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn23_global084_00h59m04s-00h59m52s.mp4",
+    "text_preview": "Thank you Josh. Um and then I was also wondering especially for the Dubo Ward if that's something we want to post on. on social media. Um, if we were to spend money on the board's behalf, I haven't done that yet, uh, in "
+  },
+  {
+    "global_idx": 85,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 3592.24,
+    "end": 3663.91,
+    "hms": "00h59m52s-01h01m04s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn12_global085_00h59m52s-01h01m04s.mp4",
+    "text_preview": "Um we under our city purchasing policy amounts of that level, which is well under, you know, $3,000. I mean, you're not going that hard. Those don't require any um special payment process sort of procurement stuff. So, i"
+  },
+  {
+    "global_idx": 86,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 24,
+    "start": 3663.92,
+    "end": 3704.31,
+    "hms": "01h01m04s-01h01m44s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn24_global086_01h01m04s-01h01m44s.mp4",
+    "text_preview": "Okay. So maybe that's something when we bring forward a plan of saying, \"Hey, we want to boost this one.\" Does everybody okay with 10 bucks or whatever? Well, I guess to not prohibit you from doing anything from now unti"
+  },
+  {
+    "global_idx": 87,
+    "speaker": "Speaker_11_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 3705.6,
+    "end": 3722.79,
+    "hms": "01h01m46s-01h02m03s",
+    "file_name": "Speaker_11_Meeting_Chair_turn01_global087_01h01m46s-01h02m03s.mp4",
+    "text_preview": "I chair, I'd like to entertain a motion to um allocate $250 to the uh market education and marketing committee for uh advertising purposes."
+  },
+  {
+    "global_idx": 88,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 13,
+    "start": 3726.32,
+    "end": 3754.55,
+    "hms": "01h02m06s-01h02m35s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn13_global088_01h02m06s-01h02m35s.mp4",
+    "text_preview": "Uh $250 per quarter for the first quarter. um from maybe a good motion would be from now through the second quarter or well if we're going by fiscal year it'd be for the remainder of the third quarter and the entirety of"
+  },
+  {
+    "global_idx": 89,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 18,
+    "start": 3754.8,
+    "end": 3757.27,
+    "hms": "01h02m35s-01h02m37s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn18_global089_01h02m35s-01h02m37s.mp4",
+    "text_preview": "the remainder of the fiscal year"
+  },
+  {
+    "global_idx": 90,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 14,
+    "start": 3757.28,
+    "end": 3770.63,
+    "hms": "01h02m37s-01h02m51s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn14_global090_01h02m37s-01h02m51s.mp4",
+    "text_preview": "because that's that will cover the four months that are is that right? Wow. Four. [I have no idea. What's our fiscal year?] July 1st to June 30th. Okay. So, the next four months or for the remainder of the fiscal year wi"
+  },
+  {
+    "global_idx": 91,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 15,
+    "start": 3770.64,
+    "end": 3793.27,
+    "hms": "01h02m51s-01h03m13s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn15_global091_01h02m51s-01h03m13s.mp4",
+    "text_preview": "Chair chair, I'd like to restate my motion. I I move that the uh board approve $250 to the marketed marketing and and and um education committee for advertising purposes from now until the end of the the city fiscal year"
+  },
+  {
+    "global_idx": 92,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 19,
+    "start": 3793.28,
+    "end": 3795.67,
+    "hms": "01h03m13s-01h03m16s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn19_global092_01h03m13s-01h03m16s.mp4",
+    "text_preview": "I second that."
+  },
+  {
+    "global_idx": 93,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 3795.68,
+    "end": 3818.55,
+    "hms": "01h03m16s-01h03m39s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn06_global093_01h03m16s-01h03m39s.mp4",
+    "text_preview": "Okay. Any comments? All All in favor say I. I. [I.] Any opposed? All right, motion passes. Okay. Um, sorry, where were we? I guess the marketing and education of the public. David, uh, nothing new"
+  },
+  {
+    "global_idx": 94,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 25,
+    "start": 3818.56,
+    "end": 3835.35,
+    "hms": "01h03m39s-01h03m55s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn25_global094_01h03m39s-01h03m55s.mp4",
+    "text_preview": "and ornaments. Gary is not here, so none of us can speak on that. Um, airport fountain planning. Uh, Kelly, um, I guess do you want to discuss the the budget?"
+  },
+  {
+    "global_idx": 95,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 26,
+    "start": 3836.72,
+    "end": 4453.51,
+    "hms": "01h03m57s-01h14m14s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn26_global095_01h03m57s-01h14m14s.mp4",
+    "text_preview": "So, um, a couple of updates, I guess, since our strategic planning meeting, we did receive a report and a proposal from the Pacific Coast Conservation Company that had come up and had discussed and talked with Patrick a "
+  },
+  {
+    "global_idx": 96,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 15,
+    "start": 4453.52,
+    "end": 4496.31,
+    "hms": "01h14m14s-01h14m56s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn15_global096_01h14m14s-01h14m56s.mp4",
+    "text_preview": "That was chair. I had an idea um of a potential avenue for some additional funding that can come available in November. I'm trying to see if it qualifies. It's through the medic community action grant program. Um it migh"
+  },
+  {
+    "global_idx": 97,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 20,
+    "start": 4496.32,
+    "end": 4502.71,
+    "hms": "01h14m56s-01h15m03s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn20_global097_01h14m56s-01h15m03s.mp4",
+    "text_preview": "I guess thoughts, comments."
+  },
+  {
+    "global_idx": 98,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 11,
+    "start": 4502.72,
+    "end": 4523.83,
+    "hms": "01h15m03s-01h15m24s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn11_global098_01h15m03s-01h15m24s.mp4",
+    "text_preview": "I know that was a lot. Yeah, it was just it it was a lot of information and really helpful information to get. Um I guess my first comment was that I didn't really fully realize until right now that it sounds like a lot "
+  },
+  {
+    "global_idx": 99,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 27,
+    "start": 4523.84,
+    "end": 4543.35,
+    "hms": "01h15m24s-01h15m43s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn27_global099_01h15m24s-01h15m43s.mp4",
+    "text_preview": "Yes. Because that epoxy coating um that was put on was not it was not breathable essentially. It it just caused um further internal damage to the terracotta because it trapped the moisture instead of allowing it to to br"
+  },
+  {
+    "global_idx": 100,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 21,
+    "start": 4543.84,
+    "end": 4549.35,
+    "hms": "01h15m44s-01h15m49s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn21_global100_01h15m44s-01h15m49s.mp4",
+    "text_preview": "No, there just there's straight up just no options for recourse on that."
+  },
+  {
+    "global_idx": 101,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 16,
+    "start": 4549.36,
+    "end": 4614.07,
+    "hms": "01h15m49s-01h16m54s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn16_global101_01h15m49s-01h16m54s.mp4",
+    "text_preview": "Yeah, it it's it's been too much time. It's past its warranty. Um, and I we'd have to look at exactly what what the agreement on that was, but I'm going to guess that there's probably it was probably explained of what th"
+  },
+  {
+    "global_idx": 102,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 22,
+    "start": 4614.08,
+    "end": 4615.91,
+    "hms": "01h16m54s-01h16m56s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn22_global102_01h16m54s-01h16m56s.mp4",
+    "text_preview": "Yeah."
+  },
+  {
+    "global_idx": 103,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 28,
+    "start": 4615.92,
+    "end": 4689.35,
+    "hms": "01h16m56s-01h18m09s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn28_global103_01h16m56s-01h18m09s.mp4",
+    "text_preview": "Um, and then just one one other follow-up question to make sure I understood the the first more expensive option that would include um like the pool basin repair. Is that correct? Whereas the second cheaper option would "
+  },
+  {
+    "global_idx": 104,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 12,
+    "start": 4689.36,
+    "end": 4695.43,
+    "hms": "01h18m09s-01h18m15s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn12_global104_01h18m09s-01h18m15s.mp4",
+    "text_preview": "yeah, that pool, that fountain looks like it was probably made by the same people who I guess."
+  },
+  {
+    "global_idx": 105,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 17,
+    "start": 4695.44,
+    "end": 4698.07,
+    "hms": "01h18m15s-01h18m18s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn17_global105_01h18m15s-01h18m18s.mp4",
+    "text_preview": "And chair. Is that the one on Pearl Street Mall in front of the courthouse?"
+  },
+  {
+    "global_idx": 106,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 23,
+    "start": 4698.48,
+    "end": 4704.15,
+    "hms": "01h18m18s-01h18m24s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn23_global106_01h18m18s-01h18m24s.mp4",
+    "text_preview": "Yeah. Never seen it before. It's very,"
+  },
+  {
+    "global_idx": 107,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 16,
+    "start": 4704.72,
+    "end": 4797.35,
+    "hms": "01h18m25s-01h19m57s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn16_global107_01h18m25s-01h19m57s.mp4",
+    "text_preview": "I don't even know where to start, but let me start by uh saying Cali, thank you to Cali and the committee. This is this is a a nice piece of work that that's been presented to us. I don't like either option. I mean, neit"
+  },
+  {
+    "global_idx": 108,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 29,
+    "start": 4797.36,
+    "end": 4992.39,
+    "hms": "01h19m57s-01h23m12s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn29_global108_01h19m57s-01h23m12s.mp4",
+    "text_preview": "I will say that viable that 130 right that was a ballpark and I think that if if we want to explore that option I think that Kelly and you correct me if I'm wrong there was like a a 7700 which would they would come and a"
+  },
+  {
+    "global_idx": 109,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 24,
+    "start": 4992.4,
+    "end": 4993.99,
+    "hms": "01h23m12s-01h23m14s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn24_global109_01h23m12s-01h23m14s.mp4",
+    "text_preview": "right?"
+  },
+  {
+    "global_idx": 110,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 18,
+    "start": 4994.0,
+    "end": 5088.55,
+    "hms": "01h23m14s-01h24m49s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn18_global110_01h23m14s-01h24m49s.mp4",
+    "text_preview": "Chair, members of the board, um boy, I didn't realize that that Boulder fountain was almost identical to this one and I walked past that like a lot of times because I went to school in Boulder. Um, so I'm going to send E"
+  },
+  {
+    "global_idx": 111,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 5088.56,
+    "end": 5090.55,
+    "hms": "01h24m49s-01h24m51s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn01_global111_01h24m49s-01h24m51s.mp4",
+    "text_preview": "Great. [So, be good,] David."
+  },
+  {
+    "global_idx": 112,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 17,
+    "start": 5090.56,
+    "end": 5117.19,
+    "hms": "01h24m51s-01h25m17s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn17_global112_01h24m51s-01h25m17s.mp4",
+    "text_preview": "Yeah, I was thinking that find out what the boulders done because if they went through the same problem and fixed it, then know who did it and it's holding up since that's 28 years now. 1998 you said. You know, if theirs"
+  },
+  {
+    "global_idx": 113,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 25,
+    "start": 5117.2,
+    "end": 5130.87,
+    "hms": "01h25m17s-01h25m31s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn25_global113_01h25m17s-01h25m31s.mp4",
+    "text_preview": "Yeah. So, so Amber, I guess, u you want is is your recommendation to spend seven $8,000 to get an assessment?"
+  },
+  {
+    "global_idx": 114,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 30,
+    "start": 5130.88,
+    "end": 5218.95,
+    "hms": "01h25m31s-01h26m59s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn30_global114_01h25m31s-01h26m59s.mp4",
+    "text_preview": "I Kelly, would you agree with that? I mean, I I think so. I think that we start with that step and and do the due diligence to really understand what's happening with it and and in that process we can contact because the"
+  },
+  {
+    "global_idx": 115,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 18,
+    "start": 5218.96,
+    "end": 5255.35,
+    "hms": "01h26m59s-01h27m35s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn18_global115_01h26m59s-01h27m35s.mp4",
+    "text_preview": "I think I'd like to hear from Boulder first before we say tonight we want to spend seven or $8,000 and because if if they have a different lead for us, I'd like to hear that first and then vote next month on uh which way"
+  },
+  {
+    "global_idx": 116,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 31,
+    "start": 5255.36,
+    "end": 5268.39,
+    "hms": "01h27m35s-01h27m48s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn31_global116_01h27m35s-01h27m48s.mp4",
+    "text_preview": "Yeah, I guess Pacific Coast I mean they they wouldn't be doing anything to the terracotta as far as repair. They would just be providing the testing and and and putting a couple weeles for breathing."
+  },
+  {
+    "global_idx": 117,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 19,
+    "start": 5268.4,
+    "end": 5454.39,
+    "hms": "01h27m48s-01h30m54s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn19_global117_01h27m48s-01h30m54s.mp4",
+    "text_preview": "Wonder if B if you know if we find out that's what Boulder did, then we can say yeah, let's go ahead and do it because they were successful. But uh to say let's do it, spend the 7,800 and then come they come back and say"
+  },
+  {
+    "global_idx": 118,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 26,
+    "start": 5454.4,
+    "end": 5456.07,
+    "hms": "01h30m54s-01h30m56s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn26_global118_01h30m54s-01h30m56s.mp4",
+    "text_preview": "Yeah, Elizabeth."
+  },
+  {
+    "global_idx": 119,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 32,
+    "start": 5456.08,
+    "end": 5678.47,
+    "hms": "01h30m56s-01h34m38s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn32_global119_01h30m56s-01h34m38s.mp4",
+    "text_preview": "Um, yeah, I would agree with um Patrick and Josh as well. like we have we owe it to this donation to see this through and to see it through properly. Um and to say if somebody comes and talks to us about it of like these"
+  },
+  {
+    "global_idx": 120,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 27,
+    "start": 5678.48,
+    "end": 5728.31,
+    "hms": "01h34m38s-01h35m28s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn27_global120_01h34m38s-01h35m28s.mp4",
+    "text_preview": "Yeah. clarification from Pacific Coast and see what they think is going to be best within that initial amount. [All right.] Uh I move that the board approve up to $10,000 fountain. Um pursuant to um Kelly's uh conversati"
+  },
+  {
+    "global_idx": 121,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 28,
+    "start": 5729.36,
+    "end": 5751.75,
+    "hms": "01h35m29s-01h35m52s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn28_global121_01h35m29s-01h35m52s.mp4",
+    "text_preview": "Pacific Coast. Okay. Any discussion? [I say I] I."
+  },
+  {
+    "global_idx": 122,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 7,
+    "start": 5751.76,
+    "end": 5756.63,
+    "hms": "01h35m52s-01h35m57s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn07_global122_01h35m52s-01h35m57s.mp4",
+    "text_preview": "Okay. Uh, any opposed? All right. Motion passes."
+  },
+  {
+    "global_idx": 123,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 33,
+    "start": 5756.88,
+    "end": 5774.39,
+    "hms": "01h35m57s-01h36m14s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn33_global123_01h35m57s-01h36m14s.mp4",
+    "text_preview": "I was just noting that that's the Boulder County one that's that's out there if you haven't seen it before so everyone knows what it's looking like. So, I I came across this because when we went to the historic preservat"
+  },
+  {
+    "global_idx": 124,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 19,
+    "start": 5774.4,
+    "end": 5777.99,
+    "hms": "01h36m14s-01h36m18s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn19_global124_01h36m14s-01h36m18s.mp4",
+    "text_preview": "Yeah. It doesn't have a light on top, but otherwise it's pretty"
+  },
+  {
+    "global_idx": 125,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 34,
+    "start": 5778.0,
+    "end": 5806.15,
+    "hms": "01h36m18s-01h36m46s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn34_global125_01h36m18s-01h36m46s.mp4",
+    "text_preview": "And it's missing a lot of the ornamentation, but um Yeah. Mhm. But pretty darn similar. I I one of the photos I saw I think it was uh Google said 2014 it was running. So um anyways okay um"
+  },
+  {
+    "global_idx": 126,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 13,
+    "start": 5806.16,
+    "end": 5816.87,
+    "hms": "01h36m46s-01h36m57s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn13_global126_01h36m46s-01h36m57s.mp4",
+    "text_preview": "does that give that committee sort of direction to move forward? Do you need is there more that we should be talking about right at this point or does that give you guys enough? Like"
+  },
+  {
+    "global_idx": 127,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 35,
+    "start": 5816.88,
+    "end": 5840.23,
+    "hms": "01h36m57s-01h37m20s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn35_global127_01h36m57s-01h37m20s.mp4",
+    "text_preview": "I think that's enough for us to move to talk to Pacific Coast and we'll we'll have them give us you know they've given us this proposal that kind of breaks down a lot of things. We'll specifically ask for what we've for "
+  },
+  {
+    "global_idx": 128,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 8,
+    "start": 5840.24,
+    "end": 5864.31,
+    "hms": "01h37m20s-01h37m44s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn08_global128_01h37m20s-01h37m44s.mp4",
+    "text_preview": "I'd like to know what how often Boulder runs theirs. Is it just a part-time thing or whether they uh do run it like all summer down there? You could ask that, Charles. else before we move on to the next agenda item?"
+  },
+  {
+    "global_idx": 129,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 36,
+    "start": 5864.32,
+    "end": 5866.47,
+    "hms": "01h37m44s-01h37m46s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn36_global129_01h37m44s-01h37m46s.mp4",
+    "text_preview": "I don't think so right now. Thank you."
+  },
+  {
+    "global_idx": 130,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 9,
+    "start": 5866.48,
+    "end": 5884.47,
+    "hms": "01h37m46s-01h38m04s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn09_global130_01h37m46s-01h38m04s.mp4",
+    "text_preview": "Yep. Okay. pump house if we was. I guess anything new since our strategic planning meeting on the pump house."
+  },
+  {
+    "global_idx": 131,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 29,
+    "start": 5884.48,
+    "end": 5902.63,
+    "hms": "01h38m04s-01h38m23s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn29_global131_01h38m04s-01h38m23s.mp4",
+    "text_preview": "Just what Escoel said that they're actually working on it. So, okay. there. I think they're still planning on that next uh walkth through thing as all"
+  },
+  {
+    "global_idx": 132,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 20,
+    "start": 5902.64,
+    "end": 5907.75,
+    "hms": "01h38m23s-01h38m28s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn20_global132_01h38m23s-01h38m28s.mp4",
+    "text_preview": "and the walkthrough is sometime the end of this month. [Uh May.] Oh, in May."
+  },
+  {
+    "global_idx": 133,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 30,
+    "start": 5907.76,
+    "end": 5910.23,
+    "hms": "01h38m28s-01h38m30s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn30_global133_01h38m28s-01h38m30s.mp4",
+    "text_preview": "Okay. May"
+  },
+  {
+    "global_idx": 134,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 21,
+    "start": 5910.24,
+    "end": 6359.19,
+    "hms": "01h38m30s-01h45m59s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn21_global134_01h38m30s-01h45m59s.mp4",
+    "text_preview": "it's part of the historic preservation month. That's their little bit. guidelines. Um, I have not done anything since our strategic planning board meeting, but I do think that um I'll send an email um to you guys and I I"
+  },
+  {
+    "global_idx": 135,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 37,
+    "start": 6359.2,
+    "end": 6360.95,
+    "hms": "01h45m59s-01h46m01s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn37_global135_01h45m59s-01h46m01s.mp4",
+    "text_preview": "I think it's going to be in Casper."
+  },
+  {
+    "global_idx": 136,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 22,
+    "start": 6360.96,
+    "end": 6363.67,
+    "hms": "01h46m01s-01h46m04s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn22_global136_01h46m01s-01h46m04s.mp4",
+    "text_preview": "Oh, they said it was Cheyenne, but I don't I don't know."
+  },
+  {
+    "global_idx": 137,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 14,
+    "start": 6363.68,
+    "end": 6382.15,
+    "hms": "01h46m04s-01h46m22s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn14_global137_01h46m04s-01h46m22s.mp4",
+    "text_preview": "There's There's two different things. There's [Okay.] There's the um There's going to be the one in Casper that you're talking about, but then Shipo is putting together a cultural heritage institute. It's not historic pr"
+  },
+  {
+    "global_idx": 138,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 31,
+    "start": 6382.16,
+    "end": 6392.23,
+    "hms": "01h46m22s-01h46m32s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn31_global138_01h46m22s-01h46m32s.mp4",
+    "text_preview": "It's like Okay. discussion on the conference?"
+  },
+  {
+    "global_idx": 139,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 38,
+    "start": 6392.24,
+    "end": 6400.15,
+    "hms": "01h46m32s-01h46m40s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn38_global139_01h46m32s-01h46m40s.mp4",
+    "text_preview": "Uh, well, Chuck, did you want to Oh, Kelly commented on the Did you want to say anything about that?"
+  },
+  {
+    "global_idx": 140,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 6400.16,
+    "end": 6402.31,
+    "hms": "01h46m40s-01h46m42s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn05_global140_01h46m40s-01h46m42s.mp4",
+    "text_preview": "I'll keep my comments brief."
+  },
+  {
+    "global_idx": 141,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 23,
+    "start": 6402.32,
+    "end": 6529.83,
+    "hms": "01h46m42s-01h48m50s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn23_global141_01h46m42s-01h48m50s.mp4",
+    "text_preview": "Um, three-day conference. I stayed in town Friday night for had travel plans the next morning. So, I was there till Friday at 4 pm. So I took a lot of notes, learned a lot of things. You have to pivot when you go to this"
+  },
+  {
+    "global_idx": 142,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 32,
+    "start": 6532.56,
+    "end": 6545.51,
+    "hms": "01h48m53s-01h49m06s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn32_global142_01h48m53s-01h49m06s.mp4",
+    "text_preview": "So, but they do run the museum down there with they people volunteer, but apparently that does pay for some of the electricity or something. Um,"
+  },
+  {
+    "global_idx": 143,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 20,
+    "start": 6545.52,
+    "end": 6631.59,
+    "hms": "01h49m06s-01h50m32s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn20_global143_01h49m06s-01h50m32s.mp4",
+    "text_preview": "surprise we get 130,000. real quick. Hold on. budget is. their um general fund budget in Idaho Springs looks like it's 64 million772,000 town that's a little bit bigger is $74 million [a little bit bigger] um so just say"
+  },
+  {
+    "global_idx": 144,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 15,
+    "start": 6631.6,
+    "end": 6653.11,
+    "hms": "01h50m32s-01h50m53s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn15_global144_01h50m32s-01h50m53s.mp4",
+    "text_preview": "Well, every every once in a while we'll get, you know, somebody like when they were doing when W dot was doing their roads by the fountain and they'll ask us about it or they're putting up a radio tower and ask us if we "
+  },
+  {
+    "global_idx": 145,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 21,
+    "start": 6653.12,
+    "end": 6678.95,
+    "hms": "01h50m53s-01h51m19s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn21_global145_01h50m53s-01h51m19s.mp4",
+    "text_preview": "Yeah. If the FCC came in, if someone came out with an application to add a antenna right to the top of the depot, which I'd hope it never go that far, they would want a section 106 review. The Persian Bridge, the Lincoln"
+  },
+  {
+    "global_idx": 146,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 39,
+    "start": 6678.96,
+    "end": 6723.67,
+    "hms": "01h51m19s-01h52m04s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn39_global146_01h51m19s-01h52m04s.mp4",
+    "text_preview": "Um, I mean, it was fun. Um, interesting to learn the Colorado perspective. I've learned the Oklahoma and Kentucky one, so it was nice to add this. Um, it's pretty cool to see the other projects, seeing how that's going o"
+  },
+  {
+    "global_idx": 147,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 33,
+    "start": 6723.68,
+    "end": 6728.55,
+    "hms": "01h52m04s-01h52m09s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn33_global147_01h52m04s-01h52m09s.mp4",
+    "text_preview": "it wasn't sent out to me, but um"
+  },
+  {
+    "global_idx": 148,
+    "speaker": "Speaker_09_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 6728.56,
+    "end": 6729.43,
+    "hms": "01h52m09s-01h52m09s",
+    "file_name": "Speaker_09_Voice_Cluster_10_turn01_global148_01h52m09s-01h52m09s.mp4",
+    "text_preview": "it was agenda."
+  },
+  {
+    "global_idx": 149,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 40,
+    "start": 6729.44,
+    "end": 6742.31,
+    "hms": "01h52m09s-01h52m22s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn40_global149_01h52m09s-01h52m22s.mp4",
+    "text_preview": "Oh, okay. Then I just didn't see it. But do we need to do like approve that or anything? Yes. Um, so yes, if someone wants to make a motion to approve the strategic planning goals that we"
+  },
+  {
+    "global_idx": 150,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 34,
+    "start": 6742.32,
+    "end": 6747.27,
+    "hms": "01h52m22s-01h52m27s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn34_global150_01h52m22s-01h52m27s.mp4",
+    "text_preview": "I'll move to approve. Second."
+  },
+  {
+    "global_idx": 151,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 10,
+    "start": 6747.28,
+    "end": 6751.75,
+    "hms": "01h52m27s-01h52m32s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn10_global151_01h52m27s-01h52m32s.mp4",
+    "text_preview": "Any comments? All right. All in favor say I."
+  },
+  {
+    "global_idx": 152,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 35,
+    "start": 6751.76,
+    "end": 6753.27,
+    "hms": "01h52m32s-01h52m33s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn35_global152_01h52m32s-01h52m33s.mp4",
+    "text_preview": "I. I."
+  },
+  {
+    "global_idx": 153,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 41,
+    "start": 6753.28,
+    "end": 6818.87,
+    "hms": "01h52m33s-01h53m39s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn41_global153_01h52m33s-01h53m39s.mp4",
+    "text_preview": "All right. Motion passes. Okay. Um, and the 2025 annual report, we just signed that. So, thanks to Josh and and Aaron. We got that all nailed out last week. So, that's should be posted I don't know uh shortly. Yeah, we'l"
+  },
+  {
+    "global_idx": 154,
+    "speaker": "Speaker_02_Voice_Cluster_05",
+    "speaker_turn": 36,
+    "start": 6818.88,
+    "end": 6829.43,
+    "hms": "01h53m39s-01h53m49s",
+    "file_name": "Speaker_02_Voice_Cluster_05_turn36_global154_01h53m39s-01h53m49s.mp4",
+    "text_preview": "Yes, it is. And I even had a nice chat with the parks person that was working on it. He was out there this morning."
+  },
+  {
+    "global_idx": 155,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 42,
+    "start": 6829.44,
+    "end": 6855.91,
+    "hms": "01h53m49s-01h54m16s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn42_global155_01h53m49s-01h54m16s.mp4",
+    "text_preview": "Awesome. Uh other business attendants uh contact members who have been absent. It sounds like uh do you want to share this news? Okay. Yeah. Chair. Um Don has given his resignation. Um, so he is no longer on the board an"
+  },
+  {
+    "global_idx": 156,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 24,
+    "start": 6855.92,
+    "end": 6863.83,
+    "hms": "01h54m16s-01h54m24s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn24_global156_01h54m16s-01h54m24s.mp4",
+    "text_preview": "Yeah, I saw the ad that like it's an announcement, not an ad in the paper a couple days ago. So for two positions"
+  },
+  {
+    "global_idx": 157,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 22,
+    "start": 6863.84,
+    "end": 7005.19,
+    "hms": "01h54m24s-01h56m45s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn22_global157_01h54m24s-01h56m45s.mp4",
+    "text_preview": "and just a quick question, are are those to fill out a term or full terms, Charles? How does that work? the the one for DOM would be to fill the unexpired term and the other one would be a new term. Um I would like to no"
+  },
+  {
+    "global_idx": 158,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 43,
+    "start": 7005.2,
+    "end": 7067.99,
+    "hms": "01h56m45s-01h57m48s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn43_global158_01h56m45s-01h57m48s.mp4",
+    "text_preview": "Great. Um, and I guess Patrick Bon. Um I don't know if we have an update and if he plans on attending anymore. I have not personally spoken to him. I just had information from Milward that he was going to miss um this me"
+  },
+  {
+    "global_idx": 159,
+    "speaker": "Speaker_07_Voice_Cluster_09",
+    "speaker_turn": 25,
+    "start": 7068.0,
+    "end": 7072.71,
+    "hms": "01h57m48s-01h57m53s",
+    "file_name": "Speaker_07_Voice_Cluster_09_turn25_global159_01h57m48s-01h57m53s.mp4",
+    "text_preview": "correct health problems so I think he wants to stay on but"
+  },
+  {
+    "global_idx": 160,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 23,
+    "start": 7072.72,
+    "end": 7080.31,
+    "hms": "01h57m53s-01h58m00s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn23_global160_01h57m53s-01h58m00s.mp4",
+    "text_preview": "the failure the failure to take action to remove is ex is excuse plus you noted excusal"
+  },
+  {
+    "global_idx": 161,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 7080.32,
+    "end": 7081.75,
+    "hms": "01h58m00s-01h58m02s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn06_global161_01h58m00s-01h58m02s.mp4",
+    "text_preview": "so nothing's needed"
+  },
+  {
+    "global_idx": 162,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 11,
+    "start": 7081.76,
+    "end": 7086.55,
+    "hms": "01h58m02s-01h58m07s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn11_global162_01h58m02s-01h58m07s.mp4",
+    "text_preview": "okay um I guess any oh go ahead"
+  },
+  {
+    "global_idx": 163,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 16,
+    "start": 7086.56,
+    "end": 7099.83,
+    "hms": "01h58m07s-01h58m20s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn16_global163_01h58m07s-01h58m20s.mp4",
+    "text_preview": "I I had just one follow-up question about the Louisa Swain building. Is there any movement on that or do you need anything from the board in terms of like that the conversation we had last meeting?"
+  },
+  {
+    "global_idx": 164,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 44,
+    "start": 7099.84,
+    "end": 7146.79,
+    "hms": "01h58m20s-01h59m07s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn44_global164_01h58m20s-01h59m07s.mp4",
+    "text_preview": "Um, chair, no, not at this time. We gave the template that Sheridan gave us for the covenant and we gave that to um the federal government, the contact that I have there, and they were take going to take it and go throug"
+  },
+  {
+    "global_idx": 165,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 24,
+    "start": 7147.76,
+    "end": 7150.23,
+    "hms": "01h59m08s-01h59m10s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn24_global165_01h59m08s-01h59m10s.mp4",
+    "text_preview": "photographs of that before it was gone."
+  },
+  {
+    "global_idx": 166,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 17,
+    "start": 7150.24,
+    "end": 7168.31,
+    "hms": "01h59m10s-01h59m28s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn17_global166_01h59m10s-01h59m28s.mp4",
+    "text_preview": "I I did on behalf of the board. I went over and it was probably like May or June or no, I guess it would have been after CFD, so August. Um, and I took a bunch of pictures and it's on the shared drive that they set up fo"
+  },
+  {
+    "global_idx": 167,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 25,
+    "start": 7169.28,
+    "end": 7181.43,
+    "hms": "01h59m29s-01h59m41s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn25_global167_01h59m29s-01h59m41s.mp4",
+    "text_preview": "And I believe that the when we talked about the CFD about the shoot, they did a massive inventory of that on their own. I don't know if um I wonder if we can get some information on that."
+  },
+  {
+    "global_idx": 168,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 12,
+    "start": 7181.44,
+    "end": 7205.76,
+    "hms": "01h59m41s-02h00m06s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn12_global168_01h59m41s-02h00m06s.mp4",
+    "text_preview": "By the time I ask them, they had already torn it down. So, I don't know about their own inventory. Anyone have any new business? No. All right. You ready to adjourn? Okay. Thanks. Wait. Sorry. I just wanted to do"
+  }
+]
