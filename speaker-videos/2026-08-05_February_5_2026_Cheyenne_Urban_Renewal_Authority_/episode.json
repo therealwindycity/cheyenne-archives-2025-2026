@@ -1,0 +1,51 @@
+{
+  "identifier": "cochwy-February_5_2026_Cheyenne_Urban_Renewal_Authority_Meeting",
+  "title": "February 5, 2026, Cheyenne Urban Renewal Authority Meeting",
+  "date": "2026-08-05",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-08-05-ity_Meeting",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-08-05-ity_Meeting",
+  "archive_embed_url": "https://archive.org/embed/cochwy-February_5_2026_Cheyenne_Urban_Renewal_Authority_Meeting",
+  "archive_stream_url": "https://archive.org/download/cochwy-February_5_2026_Cheyenne_Urban_Renewal_Authority_Meeting/February_5_2026_Cheyenne_Urban_Renewal_Authority_Meeting.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 7,
+      "size_bytes": 47854169,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ity_Meeting/Speaker_01_Voice_Cluster_01_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_03",
+      "clips_count": 1,
+      "size_bytes": 7087383,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ity_Meeting/Speaker_02_Voice_Cluster_03_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_02",
+      "clips_count": 7,
+      "size_bytes": 159285448,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ity_Meeting/Speaker_03_Voice_Cluster_02_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_05",
+      "clips_count": 4,
+      "size_bytes": 8304903,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ity_Meeting/Speaker_04_Voice_Cluster_05_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 2276962,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ity_Meeting/Speaker_05_Voice_Cluster_04_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Meeting_Chair",
+      "clips_count": 4,
+      "size_bytes": 13306013,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ity_Meeting/Speaker_06_Meeting_Chair_04_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 25
+}
