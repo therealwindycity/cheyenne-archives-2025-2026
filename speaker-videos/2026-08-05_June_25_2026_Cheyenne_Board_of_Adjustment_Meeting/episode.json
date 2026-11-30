@@ -1,0 +1,81 @@
+{
+  "identifier": "cochwy-June_25_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "title": "June 25, 2026, Cheyenne Board of Adjustment Meeting",
+  "date": "2026-08-05",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-08-05-ent_Meeting",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-08-05-ent_Meeting",
+  "archive_embed_url": "https://archive.org/embed/cochwy-June_25_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "archive_stream_url": "https://archive.org/download/cochwy-June_25_2026_Cheyenne_Board_of_Adjustment_Meeting/June_25_2026_Cheyenne_Board_of_Adjustment_Meeting.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 13,
+      "size_bytes": 34388555,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_01_Voice_Cluster_02_13_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_05",
+      "clips_count": 18,
+      "size_bytes": 24229975,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_03_Voice_Cluster_05_18_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_01",
+      "clips_count": 7,
+      "size_bytes": 4295267,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_04_Voice_Cluster_01_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_07",
+      "clips_count": 3,
+      "size_bytes": 1399653,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_05_Voice_Cluster_07_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_08",
+      "clips_count": 3,
+      "size_bytes": 3999054,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_06_Voice_Cluster_08_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_09",
+      "clips_count": 13,
+      "size_bytes": 22462817,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_07_Voice_Cluster_09_13_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 4346055,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_08_Voice_Cluster_04_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 1223786,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_09_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Meeting_Chair",
+      "clips_count": 3,
+      "size_bytes": 5564698,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_10_Meeting_Chair_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_06",
+      "clips_count": 1,
+      "size_bytes": 584585,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_11_Voice_Cluster_06_01_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 178.2,
+      "hms": "00h02m58s",
+      "summary": "Item A, request PUDC-26-120, conditional use request for entertainment, CB zone, located at 3307 Nationway. The agent is Amber Cornwell, and the case planner is Morgan Dennis."
+    }
+  ],
+  "turns_count": 64
+}
