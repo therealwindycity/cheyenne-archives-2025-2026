@@ -660,6 +660,19 @@
       "speakers": 2,
       "clips": 10,
       "status": "published"
+    },
+    "cochwy-February_10_2026_Cheyenne_Historic_Preservation_Board_Meeting": {
+      "identifier": "cochwy-February_10_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+      "date": "2026-08-05",
+      "title": "February 10, 2026, Cheyenne Historic Preservation Board Meeting",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-08-05-ard_Meeting",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-08-05-ard_Meeting",
+      "index_path": "speaker-videos/2026-08-05_February_10_2026_Cheyenne_Historic_Preservation_B/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-08-05_February_10_2026_Cheyenne_Historic_Preservation_B/episode.json",
+      "speakers": 8,
+      "clips": 97,
+      "status": "published"
     }
   }
 }
