@@ -621,6 +621,19 @@
       "speakers": 9,
       "clips": 113,
       "status": "published"
+    },
+    "cochwy-February_5_2026_Cheyenne_Urban_Renewal_Authority_Meeting": {
+      "identifier": "cochwy-February_5_2026_Cheyenne_Urban_Renewal_Authority_Meeting",
+      "date": "2026-08-05",
+      "title": "February 5, 2026, Cheyenne Urban Renewal Authority Meeting",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-08-05-ity_Meeting",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-08-05-ity_Meeting",
+      "index_path": "speaker-videos/2026-08-05_February_5_2026_Cheyenne_Urban_Renewal_Authority_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-08-05_February_5_2026_Cheyenne_Urban_Renewal_Authority_/episode.json",
+      "speakers": 6,
+      "clips": 25,
+      "status": "published"
     }
   }
 }
