@@ -1,0 +1,312 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 15.28,
+    "end": 21.59,
+    "hms": "00h00m15s-00h00m22s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h00m15s-00h00m22s.mp4",
+    "text_preview": "Adjustments for May 21st, 2026 to order. Please call roll."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 22.68,
+    "end": 26.47,
+    "hms": "00h00m23s-00h00m26s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn01_global002_00h00m23s-00h00m26s.mp4",
+    "text_preview": "Here. [Charity Campfield.] Here."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 26.48,
+    "end": 29.51,
+    "hms": "00h00m26s-00h00m30s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn01_global003_00h00m26s-00h00m30s.mp4",
+    "text_preview": "Curtis Clayball. [Here.] Michael O'Donnell."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 30.32,
+    "end": 33.15,
+    "hms": "00h00m30s-00h00m33s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn02_global004_00h00m30s-00h00m33s.mp4",
+    "text_preview": "Aaron LeBlanc. [Here.] Linda Burt."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 34.2,
+    "end": 35.31,
+    "hms": "00h00m34s-00h00m35s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn03_global005_00h00m34s-00h00m35s.mp4",
+    "text_preview": "Chair, you have a quorum."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_06_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 35.32,
+    "end": 45.95,
+    "hms": "00h00m35s-00h00m46s",
+    "file_name": "Speaker_06_Meeting_Chair_turn01_global006_00h00m35s-00h00m46s.mp4",
+    "text_preview": "Thank you. All right, our first order of business is the approval of minutes. Um, the chair would entertain a motion."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 47.16,
+    "end": 48.87,
+    "hms": "00h00m47s-00h00m49s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn01_global007_00h00m47s-00h00m49s.mp4",
+    "text_preview": "I second."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 48.88,
+    "end": 54.15,
+    "hms": "00h00m49s-00h00m54s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global008_00h00m49s-00h00m54s.mp4",
+    "text_preview": "Uh, any comments? All right, all in favor say I. I."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 55.32,
+    "end": 256.07,
+    "hms": "00h00m55s-00h04m16s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn01_global009_00h00m55s-00h04m16s.mp4",
+    "text_preview": "All opposed? All right, with that the motion passes. Um, and then with that we'll turn it over for um, the first order of business. sales within the LI zone. Located at lot two, block one, Overland Trails Business Park. "
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 256.08,
+    "end": 257.47,
+    "hms": "00h04m16s-00h04m17s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global010_00h04m16s-00h04m17s.mp4",
+    "text_preview": "Thank you. Do we have a second?"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 257.48,
+    "end": 265.47,
+    "hms": "00h04m17s-00h04m25s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn02_global011_00h04m17s-00h04m25s.mp4",
+    "text_preview": "I'll second. All right. Staff, please call roll."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_08_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 265.48,
+    "end": 267.67,
+    "hms": "00h04m25s-00h04m28s",
+    "file_name": "Speaker_08_Voice_Cluster_05_turn01_global012_00h04m25s-00h04m28s.mp4",
+    "text_preview": "Curtis Claybaugh."
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 267.68,
+    "end": 271.67,
+    "hms": "00h04m28s-00h04m32s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn03_global013_00h04m28s-00h04m32s.mp4",
+    "text_preview": "Yes. [Charity Campfield.] Yes."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 271.68,
+    "end": 274.99,
+    "hms": "00h04m32s-00h04m35s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn04_global014_00h04m32s-00h04m35s.mp4",
+    "text_preview": "Dustin Brown. [Yes.] Michael O'Donnell."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 275.0,
+    "end": 277.95,
+    "hms": "00h04m35s-00h04m38s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn04_global015_00h04m35s-00h04m38s.mp4",
+    "text_preview": "Hi. [Aaron LeBlanc.] Yes."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 278.72,
+    "end": 280.07,
+    "hms": "00h04m39s-00h04m40s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn05_global016_00h04m39s-00h04m40s.mp4",
+    "text_preview": "Yes."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_08_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 280.08,
+    "end": 281.91,
+    "hms": "00h04m40s-00h04m42s",
+    "file_name": "Speaker_08_Voice_Cluster_05_turn02_global017_00h04m40s-00h04m42s.mp4",
+    "text_preview": "Chair, the motion passes."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 281.92,
+    "end": 387.43,
+    "hms": "00h04m42s-00h06m27s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn02_global018_00h04m42s-00h06m27s.mp4",
+    "text_preview": "Thank you. Let's go to the next item. building setback from the north property line adjacent to a street within the LI zone located at 2420 East 7th Street. The agent is Tim Gentleman and the case planner is Morgan Denni"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_06_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 387.44,
+    "end": 404.19,
+    "hms": "00h06m27s-00h06m44s",
+    "file_name": "Speaker_06_Meeting_Chair_turn02_global019_00h06m27s-00h06m44s.mp4",
+    "text_preview": "Thank you. Any questions for staff? the applicant here that would like to speak on this item? Anyone online by chance?"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_09_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 407.08,
+    "end": 426.19,
+    "hms": "00h06m47s-00h07m06s",
+    "file_name": "Speaker_09_Voice_Cluster_01_turn01_global020_00h06m47s-00h07m06s.mp4",
+    "text_preview": "Yes. Can you hear me? [Yes, we can hear you.] Okay. Can I swear you in? Would you like to provide public comment? Sure, I would. Um I would just like to add that um Well, um hang on just 1 second. Let me swear you in rea"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_10_Tim_Gentleman",
+    "speaker_turn": 1,
+    "start": 426.2,
+    "end": 433.91,
+    "hms": "00h07m06s-00h07m14s",
+    "file_name": "Speaker_10_Tim_Gentleman_turn01_global021_00h07m06s-00h07m14s.mp4",
+    "text_preview": "Uh my name is Tim Gentleman. I reside at 1005 Murray Hill Drive, Cheyenne, Wyoming. Representing"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_09_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 433.92,
+    "end": 481.95,
+    "hms": "00h07m14s-00h08m02s",
+    "file_name": "Speaker_09_Voice_Cluster_01_turn02_global022_00h07m14s-00h08m02s.mp4",
+    "text_preview": "Do you swear to tell the truth and only the truth in the matter before the Board of Adjustments? I do. All right, please proceed. Yeah, I would just like to highlight that we did have a building failure back in March of "
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_06_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 481.96,
+    "end": 520.27,
+    "hms": "00h08m02s-00h08m40s",
+    "file_name": "Speaker_06_Meeting_Chair_turn03_global023_00h08m02s-00h08m40s.mp4",
+    "text_preview": "Thank you. Does anyone have any uh questions for the applicant? All right. Is there anyone else online that may want to testify? All right. With that, we'll close public comment, and the chair will entertain a motion. re"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 520.28,
+    "end": 522.15,
+    "hms": "00h08m40s-00h08m42s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global024_00h08m40s-00h08m42s.mp4",
+    "text_preview": "Thank you. Do we have a second?"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 522.16,
+    "end": 531.19,
+    "hms": "00h08m42s-00h08m51s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn06_global025_00h08m42s-00h08m51s.mp4",
+    "text_preview": "I second. I second. Um [Chair, this Clayball.] Yes."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 532.4,
+    "end": 535.91,
+    "hms": "00h08m52s-00h08m56s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn07_global026_00h08m52s-00h08m56s.mp4",
+    "text_preview": "Yes. [Dustin Brown.] Yes."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 535.92,
+    "end": 538.79,
+    "hms": "00h08m56s-00h08m59s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn05_global027_00h08m56s-00h08m59s.mp4",
+    "text_preview": "Michael O'Donnell. [Aye.] Aaron LeBlanc."
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_02_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 538.8,
+    "end": 541.59,
+    "hms": "00h08m59s-00h09m02s",
+    "file_name": "Speaker_02_Voice_Cluster_06_turn08_global028_00h08m59s-00h09m02s.mp4",
+    "text_preview": "Yes. [Linda Burke.] Yes."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_08_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 541.6,
+    "end": 543.23,
+    "hms": "00h09m02s-00h09m03s",
+    "file_name": "Speaker_08_Voice_Cluster_05_turn03_global029_00h09m02s-00h09m03s.mp4",
+    "text_preview": "Chair, the motion passes."
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 543.24,
+    "end": 630.83,
+    "hms": "00h09m03s-00h10m31s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn03_global030_00h09m03s-00h10m31s.mp4",
+    "text_preview": "Thank you. On to other business. is that uh we will have a board meeting next month on June 18th. will Oh, yeah. Go ahead, sir. And chair, members of the board, Charles Bloom, Planning and Development Director. The only "
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 630.84,
+    "end": 634.36,
+    "hms": "00h10m31s-00h10m34s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global031_00h10m31s-00h10m34s.mp4",
+    "text_preview": "All right, with that, we are adjourned."
+  }
+]
