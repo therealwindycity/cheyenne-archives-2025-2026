@@ -1,0 +1,312 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 17.44,
+    "end": 21.31,
+    "hms": "00h00m17s-00h00m21s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h00m17s-00h00m21s.mp4",
+    "text_preview": "Adjustments for July to order and please call roll."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 21.32,
+    "end": 25.63,
+    "hms": "00h00m21s-00h00m26s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn01_global002_00h00m21s-00h00m26s.mp4",
+    "text_preview": "Curtis Claybaugh. [Here.] Jared Campfield."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 25.64,
+    "end": 28.51,
+    "hms": "00h00m26s-00h00m29s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn01_global003_00h00m26s-00h00m29s.mp4",
+    "text_preview": "Here. [Linda Burke.] Here."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 28.52,
+    "end": 31.39,
+    "hms": "00h00m29s-00h00m31s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn02_global004_00h00m29s-00h00m31s.mp4",
+    "text_preview": "Michael O'Donnell. [Here.] Aaron LeBlanc."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 32.16,
+    "end": 34.91,
+    "hms": "00h00m32s-00h00m35s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn03_global005_00h00m32s-00h00m35s.mp4",
+    "text_preview": "Justin Brown. [Here.] Chair, you have a quorum."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 34.92,
+    "end": 54.47,
+    "hms": "00h00m35s-00h00m54s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global006_00h00m35s-00h00m54s.mp4",
+    "text_preview": "Thank you. All right, our first item of business is the approval of minutes. Now, we have three items of minutes. We're going to start with May 21st, 2026 and then press forward with that. I would open it up for any ques"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 54.48,
+    "end": 59.07,
+    "hms": "00h00m54s-00h00m59s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn01_global007_00h00m54s-00h00m59s.mp4",
+    "text_preview": "So moved. I'll second. [All in favor?] I."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_07_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 60.08,
+    "end": 75.35,
+    "hms": "00h01m00s-00h01m15s",
+    "file_name": "Speaker_07_Meeting_Chair_turn01_global008_00h01m00s-00h01m15s.mp4",
+    "text_preview": "All opposed? All right, with that the May 21st, 2026 Board of Adjustments minutes are approved. Next, we'll move to June 18th, 2026. Same items if any if anyone has any comments or corrections or the chair will entertain"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 75.36,
+    "end": 78.39,
+    "hms": "00h01m15s-00h01m18s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn02_global009_00h01m15s-00h01m18s.mp4",
+    "text_preview": "So moved. I second."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 78.4,
+    "end": 79.75,
+    "hms": "00h01m18s-00h01m20s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global010_00h01m18s-00h01m20s.mp4",
+    "text_preview": "All right, all in favor?"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 81.16,
+    "end": 95.03,
+    "hms": "00h01m21s-00h01m35s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global011_00h01m21s-00h01m35s.mp4",
+    "text_preview": "All opposed? All right, with that the June 18th, 2026 meeting minutes are approved and lastly June 25th, 2026. The chair will open the floor for comment or another motion."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 95.04,
+    "end": 99.99,
+    "hms": "00h01m35s-00h01m40s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn03_global012_00h01m35s-00h01m40s.mp4",
+    "text_preview": "So moved. Second. [All right, all in favor?] I."
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 100.72,
+    "end": 113.47,
+    "hms": "00h01m41s-00h01m53s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global013_00h01m41s-00h01m53s.mp4",
+    "text_preview": "All opposed? All right, with that the June 25th, 2026 Board of Adjustments meeting minutes are approved. Staff, can we please read item A into the record?"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 113.48,
+    "end": 129.43,
+    "hms": "00h01m53s-00h02m09s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn01_global014_00h01m53s-00h02m09s.mp4",
+    "text_preview": "Item A, request PUDC-26-154, entertainment, amusement, recreation other within the CB zone. It's located at 1734 Meadow Lane Drive. Agent is John Haynes and the case planner is Morgan Dennis."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 129.44,
+    "end": 131.03,
+    "hms": "00h02m09s-00h02m11s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn01_global015_00h02m09s-00h02m11s.mp4",
+    "text_preview": "Thank you. Please proceed."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_10_Morgan_Dennis",
+    "speaker_turn": 1,
+    "start": 131.04,
+    "end": 196.67,
+    "hms": "00h02m11s-00h03m17s",
+    "file_name": "Speaker_10_Morgan_Dennis_turn01_global016_00h02m11s-00h03m17s.mp4",
+    "text_preview": "Morgan Dennis, planning and development. This is a conditional use request for entertainment, amusement, and recreation other at 1734 Meadow Lane Drive. This parcel is located in these community business zone district. S"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_07_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 196.68,
+    "end": 229.67,
+    "hms": "00h03m17s-00h03m50s",
+    "file_name": "Speaker_07_Meeting_Chair_turn02_global017_00h03m17s-00h03m50s.mp4",
+    "text_preview": "Thank you. With that, the chair will open up for any questions for staff. representative from the applicant is here to speak on this this item. What I'm going to do is swear you in. Um name and your address."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 229.68,
+    "end": 241.99,
+    "hms": "00h03m50s-00h04m02s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global018_00h03m50s-00h04m02s.mp4",
+    "text_preview": "Hi, Uh, Mark Schlaegel uh, with uh, Bally's Corporation. Uh, address is 5995 River Road in uh, Lake Charles, Louisiana. Okay. And do you swear to tell the truth and the whole truth in the matter before the Board of Adjus"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 242.56,
+    "end": 243.99,
+    "hms": "00h04m03s-00h04m04s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn02_global019_00h04m03s-00h04m04s.mp4",
+    "text_preview": "All right, please proceed."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 244.0,
+    "end": 285.99,
+    "hms": "00h04m04s-00h04m46s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global020_00h04m04s-00h04m46s.mp4",
+    "text_preview": "Uh, thank you for uh, this opportunity. Uh, uh, you have our application. Uh, really here to answer any questions you might have. It's a uh, uh, uh, uh, very excited uh, to be here and and uh, uh, promote this project fo"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 287.6,
+    "end": 289.31,
+    "hms": "00h04m48s-00h04m49s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn03_global021_00h04m48s-00h04m49s.mp4",
+    "text_preview": "Welcome. Thank you."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_11_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 289.32,
+    "end": 303.31,
+    "hms": "00h04m49s-00h05m03s",
+    "file_name": "Speaker_11_Voice_Cluster_06_turn01_global022_00h04m49s-00h05m03s.mp4",
+    "text_preview": "All right. And with that, is there anyone else um, here to speak on this item? at 1917 Rustic Court in Casper, Wyoming."
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 303.32,
+    "end": 309.27,
+    "hms": "00h05m03s-00h05m09s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn08_global023_00h05m03s-00h05m09s.mp4",
+    "text_preview": "Okay. And can I I'll swear you in. Uh, do you swear to tell the truth and the whole truth in the matter before the Board of Adjustments this evening?"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 309.84,
+    "end": 311.27,
+    "hms": "00h05m10s-00h05m11s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn04_global024_00h05m10s-00h05m11s.mp4",
+    "text_preview": "All right, please proceed."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 311.28,
+    "end": 675.75,
+    "hms": "00h05m11s-00h11m16s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn09_global025_00h05m11s-00h11m16s.mp4",
+    "text_preview": "So, anyway, I'm the building owner, one of the building owners. Uh, we owned we were at 1734 Partners, uh, our properties. And so, I just would hope you that you would find this a favorable use. We put the old Chicago in"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 675.76,
+    "end": 682.79,
+    "hms": "00h11m16s-00h11m23s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn04_global026_00h11m16s-00h11m23s.mp4",
+    "text_preview": "Michael O'Donnell. Aye. [Dustin Brown.] Yes."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 683.56,
+    "end": 691.15,
+    "hms": "00h11m24s-00h11m31s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn05_global027_00h11m24s-00h11m31s.mp4",
+    "text_preview": "Yes. Aaron LeBlanc. Yes. [Sherry Campfield.] Yes."
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 691.16,
+    "end": 696.35,
+    "hms": "00h11m31s-00h11m36s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn04_global028_00h11m31s-00h11m36s.mp4",
+    "text_preview": "Curtis Claybaugh. [Yes.] Chair, the motion passes."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_08_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 696.36,
+    "end": 714.11,
+    "hms": "00h11m36s-00h11m54s",
+    "file_name": "Speaker_08_Voice_Cluster_08_turn01_global029_00h11m36s-00h11m54s.mp4",
+    "text_preview": "Okay, thank you. All right, with that we will move to other business and staff announcements. is that we do have we do have um a meeting next August."
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 714.36,
+    "end": 759.8,
+    "hms": "00h11m54s-00h12m40s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn06_global030_00h11m54s-00h12m40s.mp4",
+    "text_preview": "August 20th. presentation. No presentation, no substantive presentation was made. That that's something you should have addressed earlier, sooner. And public comment, including your comments, were closed. And the board u"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 759.81,
+    "end": 775.08,
+    "hms": "00h12m40s-00h12m55s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn05_global031_00h12m40s-00h12m55s.mp4",
+    "text_preview": "[snorts] confirming we have a meeting in August, correct? Okay, with that we will uh adjourn the Board of Adjustments meeting."
+  }
+]
