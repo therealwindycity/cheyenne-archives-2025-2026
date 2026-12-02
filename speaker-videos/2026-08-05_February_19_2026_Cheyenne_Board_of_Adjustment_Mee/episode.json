@@ -1,0 +1,69 @@
+{
+  "identifier": "cochwy-February_19_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "title": "February 19, 2026, Cheyenne Board of Adjustment Meeting",
+  "date": "2026-08-05",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-08-05-ent_Meeting",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-08-05-ent_Meeting",
+  "archive_embed_url": "https://archive.org/embed/cochwy-February_19_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "archive_stream_url": "https://archive.org/download/cochwy-February_19_2026_Cheyenne_Board_of_Adjustment_Meeting/February_19_2026_Cheyenne_Board_of_Adjustment_Meeting.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 6,
+      "size_bytes": 11850016,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_01_Voice_Cluster_01_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_05",
+      "clips_count": 6,
+      "size_bytes": 7817172,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_02_Voice_Cluster_05_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_03",
+      "clips_count": 3,
+      "size_bytes": 1390890,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_03_Voice_Cluster_03_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_06",
+      "clips_count": 7,
+      "size_bytes": 30031184,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_04_Voice_Cluster_06_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_02",
+      "clips_count": 6,
+      "size_bytes": 27754879,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_05_Voice_Cluster_02_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Meeting_Chair",
+      "clips_count": 2,
+      "size_bytes": 124748740,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_06_Meeting_Chair_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 1881656,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_07_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_04",
+      "clips_count": 1,
+      "size_bytes": 454056,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-08-05-ent_Meeting/Speaker_08_Voice_Cluster_04_01_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 152.07999999999998,
+      "hms": "00h02m32s",
+      "summary": "Item A, request PUDC-25-282 care/cl clinic and office within the MUR zone district located at 502 East 19th Street. And the agent is Megan Bade and the case planner is Morg Morgan Dennis."
+    }
+  ],
+  "turns_count": 32
+}
