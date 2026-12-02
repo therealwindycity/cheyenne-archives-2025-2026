@@ -1,0 +1,502 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 234.36,
+    "end": 240.99,
+    "hms": "00h03m54s-00h04m01s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn01_global001_00h03m54s-00h04m01s.mp4",
+    "text_preview": "January 15th, 2026 Board of Adjustments meeting. Uh clerk, can you please call roll?"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 241.0,
+    "end": 244.55,
+    "hms": "00h04m01s-00h04m05s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn01_global002_00h04m01s-00h04m05s.mp4",
+    "text_preview": "Curtis Claybaugh. Charity Campfield."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 244.56,
+    "end": 254.75,
+    "hms": "00h04m05s-00h04m15s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn01_global003_00h04m05s-00h04m15s.mp4",
+    "text_preview": "Here. Linda Burt. [Here.] Michael O'Donnell. Here."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 255.72,
+    "end": 257.31,
+    "hms": "00h04m16s-00h04m17s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn02_global004_00h04m16s-00h04m17s.mp4",
+    "text_preview": "Here."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_05_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 257.32,
+    "end": 258.59,
+    "hms": "00h04m17s-00h04m19s",
+    "file_name": "Speaker_05_Voice_Cluster_08_turn01_global005_00h04m17s-00h04m19s.mp4",
+    "text_preview": "Chair, you have a quorum."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 258.6,
+    "end": 275.07,
+    "hms": "00h04m19s-00h04m35s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn02_global006_00h04m19s-00h04m35s.mp4",
+    "text_preview": "Thank you. All right, our first order of business is election of officers for 2026 term. start with introductions. Um we can start Are you all right if we start here on my left?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 275.08,
+    "end": 283.67,
+    "hms": "00h04m35s-00h04m44s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn01_global007_00h04m35s-00h04m44s.mp4",
+    "text_preview": "Uh good evening. My name is Mike O'Donnell. I'm a retired city attorney among other things and happy to serve on the board."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 283.68,
+    "end": 291.71,
+    "hms": "00h04m44s-00h04m52s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn03_global008_00h04m44s-00h04m52s.mp4",
+    "text_preview": "Uh good evening. I'm Dustin Brown. I've been with the Board of Adjustments here for a few years and um glad to be here."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_05_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 291.72,
+    "end": 328.31,
+    "hms": "00h04m52s-00h05m28s",
+    "file_name": "Speaker_05_Voice_Cluster_08_turn02_global009_00h04m52s-00h05m28s.mp4",
+    "text_preview": "My name is Jeffrey Bolt. I am a contract attorney for the board. I'm an attorney in private practice. Um I'm not a city employee. board I don't know, three, four years um and I work at the Laramie County Senior Center. I"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 329.16,
+    "end": 348.39,
+    "hms": "00h05m29s-00h05m48s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn02_global010_00h05m29s-00h05m48s.mp4",
+    "text_preview": "Yeah, welcome. introduce as well or we can just All right. Planning and Development Office and I um help organize the Board of Adjustment."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 348.4,
+    "end": 380.15,
+    "hms": "00h05m48s-00h06m20s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn04_global011_00h05m48s-00h06m20s.mp4",
+    "text_preview": "Charles Blue, Planning and Development Director. I've been here for just over 7 years. Uh wear multiple hats. I sometimes feel like I have nine different uh directions I go in any given day. Planning Department. right. A"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 380.16,
+    "end": 387.63,
+    "hms": "00h06m20s-00h06m28s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn02_global012_00h06m20s-00h06m28s.mp4",
+    "text_preview": "Mr. Chairman, I have a question. Would you accept a nominated slate as opposed to doing the elections individually?"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 387.64,
+    "end": 407.15,
+    "hms": "00h06m28s-00h06m47s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn05_global013_00h06m28s-00h06m47s.mp4",
+    "text_preview": "Uh we did that last year. Is there any concern if we do that again this year? Chair, members of of the board, no, there isn't a concern. The only item is it's technically my secret ballot, so we'll just pass a piece of p"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 407.16,
+    "end": 409.31,
+    "hms": "00h06m47s-00h06m49s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn03_global014_00h06m47s-00h06m49s.mp4",
+    "text_preview": "But the nominations are public."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 409.32,
+    "end": 412.63,
+    "hms": "00h06m49s-00h06m53s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn06_global015_00h06m49s-00h06m53s.mp4",
+    "text_preview": "Correct. Nominations are public. The slate for the vote will be is private."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 412.64,
+    "end": 430.79,
+    "hms": "00h06m53s-00h07m11s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn01_global016_00h06m53s-00h07m11s.mp4",
+    "text_preview": "Private. Got it. Well, then if you're ready, [Mhm.] Mr. Chairman, I have a slate of officers to propose by way of a motion. Uh I nominate yourself, Dustin Brown, for chair, Linda Burt for the vice chair, and Charity Camp"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 430.8,
+    "end": 444.31,
+    "hms": "00h07m11s-00h07m24s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn03_global017_00h07m11s-00h07m24s.mp4",
+    "text_preview": "Thank you, sir. [Do you need a second on that motion?] Charles, yeah. I'll second. ballots. Is that correct?"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 444.32,
+    "end": 462.23,
+    "hms": "00h07m24s-00h07m42s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn03_global018_00h07m24s-00h07m42s.mp4",
+    "text_preview": "Chair, for you, yes, you'll um mark those on write the names on your ballot, and then mark who you would like to vote for. Is there any other nominations?"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 463.76,
+    "end": 521.35,
+    "hms": "00h07m44s-00h08m41s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn04_global019_00h07m44s-00h08m41s.mp4",
+    "text_preview": "Easy enough. around, I just got a text from my wife that the Zoom is getting the circle of death. That it's not accessible. her when I get home. and the slate has been approved."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_08_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 521.36,
+    "end": 549.31,
+    "hms": "00h08m41s-00h09m09s",
+    "file_name": "Speaker_08_Meeting_Chair_turn01_global020_00h08m41s-00h09m09s.mp4",
+    "text_preview": "Thank you. Okay. Moving into our next item of business is the approval of minutes for December 18th, 2025. Um the chair will entertain a motion. Unless somebody else wants to go ahead, Aaron. No. Okay. Uh oh, wait. Do we"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 7,
+    "start": 549.32,
+    "end": 552.55,
+    "hms": "00h09m09s-00h09m13s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn07_global021_00h09m09s-00h09m13s.mp4",
+    "text_preview": "So, um we're at the approval of the minutes from December."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 552.56,
+    "end": 553.63,
+    "hms": "00h09m13s-00h09m14s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn04_global022_00h09m13s-00h09m14s.mp4",
+    "text_preview": "You said that and I didn't hear it. I'm"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 553.64,
+    "end": 555.39,
+    "hms": "00h09m14s-00h09m15s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn01_global023_00h09m14s-00h09m15s.mp4",
+    "text_preview": "No, you're great."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 555.4,
+    "end": 559.31,
+    "hms": "00h09m15s-00h09m19s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn05_global024_00h09m15s-00h09m19s.mp4",
+    "text_preview": "Move to approve the minutes. I'll second."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 559.32,
+    "end": 565.95,
+    "hms": "00h09m19s-00h09m26s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn02_global025_00h09m19s-00h09m26s.mp4",
+    "text_preview": "Any discussion? minutes, say aye."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 565.96,
+    "end": 567.47,
+    "hms": "00h09m26s-00h09m27s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn06_global026_00h09m26s-00h09m27s.mp4",
+    "text_preview": "Aye. Aye."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 8,
+    "start": 567.48,
+    "end": 578.63,
+    "hms": "00h09m27s-00h09m39s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn08_global027_00h09m27s-00h09m39s.mp4",
+    "text_preview": "All opposed, say aye. All right. With that, the minutes are minutes are approved. And staff, can you please read in the item A, the first order of business for us tonight?"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 578.64,
+    "end": 599.71,
+    "hms": "00h09m39s-00h10m00s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn01_global028_00h09m39s-00h10m00s.mp4",
+    "text_preview": "Item A, a request PUDC-25-270 conditional use request to allow general industrial within the LI zone. Located at lot 14, block two, Swan Ranch Rail Park, 11th filing, um Clear Creek way. The agent is Troy Spreker, and th"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 599.72,
+    "end": 721.91,
+    "hms": "00h10m00s-00h12m02s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn04_global029_00h10m00s-00h12m02s.mp4",
+    "text_preview": "Thank you. And uh can we have the staff report on the item as well? Mr. Chair, board, um Morgan Dennis, planning and development. This is a conditional use to allow general industrial within an LI zone district. The prop"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 9,
+    "start": 721.92,
+    "end": 756.35,
+    "hms": "00h12m02s-00h12m36s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn09_global030_00h12m02s-00h12m36s.mp4",
+    "text_preview": "Thank you. Any questions for our staff member? project that would like to speak? Please come forward. State your name and your address for the board, please. Uh my uh I'm with Lamp Rynearson. Our address is 4715 Innovati"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 756.88,
+    "end": 758.31,
+    "hms": "00h12m37s-00h12m38s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn03_global031_00h12m37s-00h12m38s.mp4",
+    "text_preview": "All right, please proceed."
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 10,
+    "start": 758.32,
+    "end": 834.91,
+    "hms": "00h12m38s-00h13m55s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn10_global032_00h12m38s-00h13m55s.mp4",
+    "text_preview": "Okay. Um So, yeah, I think uh Morgan covered the project pretty well. Um I know there's really not a lot more that I could say other than it's going to be a a nice facility. There's not a lot going on out there. Traffic "
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 834.92,
+    "end": 839.55,
+    "hms": "00h13m55s-00h14m00s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn05_global033_00h13m55s-00h14m00s.mp4",
+    "text_preview": "Mr. Chairman, I think there's one important question. Who is your companion tonight?"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 11,
+    "start": 839.56,
+    "end": 850.75,
+    "hms": "00h14m00s-00h14m11s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn11_global034_00h14m00s-00h14m11s.mp4",
+    "text_preview": "Oh, this is my lovely daughter. So, [[laughter]] I have brought her to several of these meetings and um she is here hanging out learning about uh how all of this works."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 850.76,
+    "end": 852.67,
+    "hms": "00h14m11s-00h14m13s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn06_global035_00h14m11s-00h14m13s.mp4",
+    "text_preview": "Think we ought to just welcome her."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 852.68,
+    "end": 856.47,
+    "hms": "00h14m13s-00h14m16s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn07_global036_00h14m13s-00h14m16s.mp4",
+    "text_preview": "Yeah. It's awesome to have her."
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_08_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 856.48,
+    "end": 906.31,
+    "hms": "00h14m16s-00h15m06s",
+    "file_name": "Speaker_08_Meeting_Chair_turn02_global037_00h14m16s-00h15m06s.mp4",
+    "text_preview": "All right. That's great. All right. Um with no further questions, we'll open up uh public comment as well on this item. Is there anyone here to speak for the public? Maybe online? All right. With that, we'll go ahead and"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 906.32,
+    "end": 907.79,
+    "hms": "00h15m06s-00h15m08s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn08_global038_00h15m06s-00h15m08s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_04_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 907.8,
+    "end": 911.51,
+    "hms": "00h15m08s-00h15m12s",
+    "file_name": "Speaker_04_Voice_Cluster_03_turn04_global039_00h15m08s-00h15m12s.mp4",
+    "text_preview": "Thank you. And uh please call roll."
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 911.52,
+    "end": 916.83,
+    "hms": "00h15m12s-00h15m17s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn05_global040_00h15m12s-00h15m17s.mp4",
+    "text_preview": "Charity Campfield? Dustin Brown? [Yes.] Michael O'Donnell?"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 916.84,
+    "end": 919.91,
+    "hms": "00h15m17s-00h15m20s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn09_global041_00h15m17s-00h15m20s.mp4",
+    "text_preview": "Aye. [Aaron LeBlanc?] Yes."
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 919.92,
+    "end": 921.23,
+    "hms": "00h15m20s-00h15m21s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn06_global042_00h15m20s-00h15m21s.mp4",
+    "text_preview": "Chair the action passes."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 12,
+    "start": 921.24,
+    "end": 1037.99,
+    "hms": "00h15m21s-00h17m18s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn12_global043_00h15m21s-00h17m18s.mp4",
+    "text_preview": "All right, thank you. business and staff announcements. Um with that, I'll turn it over to um our staff. it'll be the middle of the legislative session, so that'll be be fun. We'll all be exhausted. So, it should be good"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 1038.0,
+    "end": 1039.15,
+    "hms": "00h17m18s-00h17m19s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn02_global044_00h17m18s-00h17m19s.mp4",
+    "text_preview": "Thank you, sir."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 1039.16,
+    "end": 1041.15,
+    "hms": "00h17m19s-00h17m21s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn07_global045_00h17m19s-00h17m21s.mp4",
+    "text_preview": "Yeah, great. Uh please go ahead, sir."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_11_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 1041.16,
+    "end": 1048.35,
+    "hms": "00h17m21s-00h17m28s",
+    "file_name": "Speaker_11_Voice_Cluster_05_turn01_global046_00h17m21s-00h17m28s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. Generals, how long should we plan on the meeting next month? Do you have a sense?"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 13,
+    "start": 1048.36,
+    "end": 1137.74,
+    "hms": "00h17m28s-00h18m58s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn13_global047_00h17m28s-00h18m58s.mp4",
+    "text_preview": "Mr. Chairman of the board, um we only have one item that's proposed, and I've pledged to really reduce the time of the 101s. The preservation board one was about 6 minutes uh last time. I've really just I've just deleted"
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_08_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 1137.75,
+    "end": 1153.75,
+    "hms": "00h18m58s-00h19m14s",
+    "file_name": "Speaker_08_Meeting_Chair_turn03_global048_00h18m58s-00h19m14s.mp4",
+    "text_preview": "[laughter] And all you got to do is say the meeting is adjourned and hit the gavel. Meeting is adjourned."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_01_Voice_Cluster_09",
+    "speaker_turn": 14,
+    "start": 1153.76,
+    "end": 1158.04,
+    "hms": "00h19m14s-00h19m18s",
+    "file_name": "Speaker_01_Voice_Cluster_09_turn14_global049_00h19m14s-00h19m18s.mp4",
+    "text_preview": "All right. Way to go. Thank you. Well done."
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 1158.05,
+    "end": 1160.07,
+    "hms": "00h19m18s-00h19m20s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn10_global050_00h19m18s-00h19m20s.mp4",
+    "text_preview": "[laughter]"
+  }
+]
