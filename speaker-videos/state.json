@@ -764,6 +764,19 @@
       "speakers": 10,
       "clips": 50,
       "status": "published"
+    },
+    "cochwy-The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Executive_Director_of_the_Chey-E4jzJoiB9lc": {
+      "identifier": "cochwy-The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Executive_Director_of_the_Chey-E4jzJoiB9lc",
+      "date": "2026-12-02",
+      "title": "The City at Work - Meet Brandon Unruh, the new Executive Director of the Cheyenne DDA",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-12-02-E4jzJoiB9lc",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-02-E4jzJoiB9lc",
+      "index_path": "speaker-videos/2026-12-02_The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Exe/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-12-02_The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Exe/episode.json",
+      "speakers": 2,
+      "clips": 3,
+      "status": "published"
     }
   }
 }
