@@ -1,0 +1,112 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 54.64,
+    "end": 92.19,
+    "hms": "00h00m55s-00h01m32s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h00m55s-00h01m32s.mp4",
+    "text_preview": "August 3rd meeting of the Public Services Committee. Um, we have two items on our agenda today. If you are here with us in um, chambers, if you would make sure that you silence your cell phone, and when you approach the "
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 92.2,
+    "end": 99.71,
+    "hms": "00h01m32s-00h01m40s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn01_global002_00h01m32s-00h01m40s.mp4",
+    "text_preview": "Please. Number six, ordinance third reading annexing to the city of Cheyenne, Wyoming, land west of Roundtop Road and south of Happy Jack Road."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 99.72,
+    "end": 147.99,
+    "hms": "00h01m40s-00h02m28s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global003_00h01m40s-00h02m28s.mp4",
+    "text_preview": "Thank you. And staff report, please. Uh, Madam Chair, members of the committee, Connor White, Planning and Development Department. Uh, just as a reminder with this annexation, it is on third reading. Uh, this is south of"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 148.0,
+    "end": 200.27,
+    "hms": "00h02m28s-00h03m20s",
+    "file_name": "Speaker_03_Meeting_Chair_turn01_global004_00h02m28s-00h03m20s.mp4",
+    "text_preview": "Thank you. Any questions for staff? Dr. Rinne? Is there any public comment? for the applicant and owner. And we also have Microsoft with Rachel Ewing online. So, be here to answer any questions that the committee has. Th"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 203.12,
+    "end": 209.79,
+    "hms": "00h03m23s-00h03m30s",
+    "file_name": "Speaker_03_Meeting_Chair_turn02_global005_00h03m23s-00h03m30s.mp4",
+    "text_preview": "Opposed? This item will move forward with the recommendation to approve at the next meeting of the council. Next item, please."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 209.8,
+    "end": 223.59,
+    "hms": "00h03m30s-00h03m44s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn02_global006_00h03m30s-00h03m44s.mp4",
+    "text_preview": "Number seven, ordinance third reading amending the official zoning map of the city of Cheyenne establishing the zoning classification of BP Business Park for land annexed to the city of Cheyenne located west of Round Top"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 223.6,
+    "end": 269.55,
+    "hms": "00h03m44s-00h04m30s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global007_00h03m44s-00h04m30s.mp4",
+    "text_preview": "Okay, staff report, please. Madam Chair, members of the committee, Connor Wei, Planning and Development Department. So, with any annexation, there's the assigned zoning. We look at surrounding zoning within the city as w"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 269.56,
+    "end": 286.11,
+    "hms": "00h04m30s-00h04m46s",
+    "file_name": "Speaker_03_Meeting_Chair_turn03_global008_00h04m30s-00h04m46s.mp4",
+    "text_preview": "Thank you. Is there any question for staff? Okay, public comment. Hearing none or seeing none, I would entertain a motion."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 286.12,
+    "end": 291.43,
+    "hms": "00h04m46s-00h04m51s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn04_global009_00h04m46s-00h04m51s.mp4",
+    "text_preview": "Madam Chairwoman, I move to approve on third and final reading."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 292.4,
+    "end": 297.87,
+    "hms": "00h04m52s-00h04m58s",
+    "file_name": "Speaker_03_Meeting_Chair_turn04_global010_00h04m52s-00h04m58s.mp4",
+    "text_preview": "We have a motion by Dr. Emmons and a second by Dr. Rennie. Um, all in favor say I."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 298.64,
+    "end": 331.87,
+    "hms": "00h04m59s-00h05m32s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn05_global011_00h04m59s-00h05m32s.mp4",
+    "text_preview": "Opposed? This item will be, um, moved to the council with a recommendation to approve, um, at the next meeting of the governing body. Uh, with that we finished everything on our agenda today, um, and I think we're like i"
+  }
+]
