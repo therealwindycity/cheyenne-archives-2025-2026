@@ -1,0 +1,97 @@
+{
+  "identifier": "cochwy-City_Council_-_07-27-26",
+  "title": "City Council - 07-27-26",
+  "date": "2026-07-28",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-07-28-_-_07-27-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-07-28-_-_07-27-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_-_07-27-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_-_07-27-26/City_Council_-_07-27-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 41,
+      "size_bytes": 176259009,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_01_Voice_Cluster_02_41_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_03",
+      "clips_count": 53,
+      "size_bytes": 65890904,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_02_Voice_Cluster_03_53_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_01",
+      "clips_count": 4,
+      "size_bytes": 2798787,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_04_Voice_Cluster_01_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_06",
+      "clips_count": 1,
+      "size_bytes": 746888,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_05_Voice_Cluster_06_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_10",
+      "clips_count": 1,
+      "size_bytes": 754497,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_06_Voice_Cluster_10_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_05",
+      "clips_count": 49,
+      "size_bytes": 210955111,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_07_Voice_Cluster_05_49_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Meeting_Chair",
+      "clips_count": 13,
+      "size_bytes": 17269933,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_08_Meeting_Chair_13_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Voice_Cluster_04",
+      "clips_count": 7,
+      "size_bytes": 17388489,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_09_Voice_Cluster_04_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 2296183,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_10_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_07",
+      "clips_count": 2,
+      "size_bytes": 1405707,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_11_Voice_Cluster_07_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_12_Voice_Cluster_09",
+      "clips_count": 7,
+      "size_bytes": 11040096,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-28-_-_07-27-26/Speaker_12_Voice_Cluster_09_07_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 241.28,
+      "hms": "00h04m01s",
+      "summary": "Number six, ordinance, second reading, annexing to the city of Cheyenne, Wyoming, land west around Top Road and south of HappyJack Road."
+    },
+    {
+      "start": 508.479,
+      "hms": "00h08m28s",
+      "summary": "Number seven, ordinance second reading. Amending the official zoning map of the city of Cheyenne. Establishing the zoning classification of BP Business Park for land annex to the city of Cheyenne located west of Round Top Road and south of HappyJack Road."
+    },
+    {
+      "start": 1722.48,
+      "hms": "00h28m42s",
+      "summary": "Number 10, resolution authorizing the mayor and the city clerk to sign a final plat for an&h park at Sweetg Grass, city of Cheyenne, Laramie County, Wyoming, located south of East College Drive and west of Sweetgrass Drive."
+    }
+  ],
+  "turns_count": 179
+}
