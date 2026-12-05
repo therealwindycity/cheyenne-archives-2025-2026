@@ -1,0 +1,818 @@
+# 🎬 Episode: City Council - 07-13-26 (2026-07-14)
+
+- **Internet Archive Source:** [cochwy-City_Council_-_07-13-26](https://archive.org/details/cochwy-City_Council_-_07-13-26)
+- **GitHub Release (Speaker Video ZIPs):** [`speaker-videos-2026-07-14-_-_07-13-26`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-07-14-_-_07-13-26)
+- **Cast Size (Speakers):** 17 | **Speaking Turn Clips:** 736
+
+## 📜 Featured Ordinances, Resolutions & Agenda Scenes
+
+- **`00h14m46s`** — Number 7A, public hearing for a bar and grill liquor license application filed with the city clerk's office for Cheyenne Railard LLC doing business as the Railard Cheyenne one 1115 West 15th Street, Cheyenne, Wyoming.
+- **`00h43m18s`** — Okay. That's all I got to say for right now. [Thank you, sir.] It's good to see you again. Anybody else? hearing has been met and we'll move on to the next item. Number eight, ordinance, third reading, annexing to the city of Cheyenne, Wyoming, land located south of Charles Stree
+- **`00h44m33s`** — Number nine, ordinance, third reading, amending the official zoning map of the city of Cheyenne, establishing the zoning classification of AR agricultural residential for land annex to the city of Cheyenne located south of Charles Street, east of Wanandi Avenue and west of McKinl
+- **`01h08m22s`** — Mayor Collins, [yes.] The established zone district is approved unanimously on third and final reading. Number 10, ordinance, third reading, annexing to the city of Cheyenne, Wyoming, land northwest of the intersection of Clear Creek Parkway and Ganet Peak Drive.
+- **`01h36m35s`** — Number 11. Ordinance third reading amending the official zoning map of the city of Cheyenne establishing the zoning classification of Li Light Industrial for land annex to the city of Cheyenne located northwest of the intersection of Clear Creek Parkway and Ganet Peak Drive.
+- **`01h45m56s`** — Number 12, ordinance, third reading, amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located north and south of West Wall Road and west of Interstate 25 from Light Li, Light Industrial, CB Community Business and PUD Planned Un
+- **`01h54m07s`** — Number 13. Ordinance third reading. Annexing to the city of Cheyenne, Wyoming, land east of South Gley Highway and south of the Sweetgrass subdivision.
+- **`06h34m49s`** — This ordinance is approved on third and final reading with Mrs. Moody, Wolf, and Leborn voting no.
+- **`06h44m15s`** — Number 15, ordinance, third reading, amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located east of South Kley Highway and south of the Sweetg Grass subdivision from AG Agricultural MPU planned unit development to BP Business
+- **`06h50m13s`** — Number 16, ordinance, third reading, amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located south of I80 east of College Drive from AG Agricultural to BP Business Park. All right, we have another owner requested zone change t
+- **`06h59m19s`** — Number 17, ordinance, first reading, annexing to the city of Cheyenne, Wyoming, land west of Roundtop Road and south of HappyJack Road.
+- **`07h10m52s`** — Number 22. Resolution authorizing the mayor and the city clerk to sign a final plat for Swan Ranch Rail Park 21st filing city of Cheyenne, Laramie County, Wyoming, located west of Interstate 25 and north of West Wall Road.
+- **`07h21m59s`** — Number 26B 2026 to 2027 collective labor agreement between the city of Cheyenne and Cheyenne firefighters, local union number 279, International Association of Firefighters.
+
+## 🎭 Cast of Characters & Speaker Video Archives
+
+| Cast Member / Speaker | Turns | Archive Size | Download Clips ZIP |
+|---|---:|---:|---|
+| `Speaker_01_Voice_Cluster_02` | 173 | 403.4 MB | [Download `Speaker_01_Voice_Cluster_02_173_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_01_Voice_Cluster_02_173_clips.zip) |
+| `Speaker_02_Voice_Cluster_05` | 21 | 20.5 MB | [Download `Speaker_02_Voice_Cluster_05_21_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_02_Voice_Cluster_05_21_clips.zip) |
+| `Speaker_03_Voice_Cluster_01` | 214 | 1895.1 MB | [Download `Speaker_03_Voice_Cluster_01_214_clips_part1.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_03_Voice_Cluster_01_214_clips_part1.zip) |
+| `Speaker_03_Voice_Cluster_01` | 59 | 280.7 MB | [Download `Speaker_03_Voice_Cluster_01_59_clips_part2.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_03_Voice_Cluster_01_59_clips_part2.zip) |
+| `Speaker_04_Voice_Cluster_04` | 193 | 299.0 MB | [Download `Speaker_04_Voice_Cluster_04_193_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_04_Voice_Cluster_04_193_clips.zip) |
+| `Speaker_05_Voice_Cluster_03` | 27 | 93.4 MB | [Download `Speaker_05_Voice_Cluster_03_27_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_05_Voice_Cluster_03_27_clips.zip) |
+| `Speaker_06_Meeting_Chair` | 21 | 67.9 MB | [Download `Speaker_06_Meeting_Chair_21_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_06_Meeting_Chair_21_clips.zip) |
+| `Speaker_07_Meeting_Clerk` | 9 | 17.3 MB | [Download `Speaker_07_Meeting_Clerk_09_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_07_Meeting_Clerk_09_clips.zip) |
+| `Speaker_08_Voice_Cluster_10` | 3 | 2.2 MB | [Download `Speaker_08_Voice_Cluster_10_03_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_08_Voice_Cluster_10_03_clips.zip) |
+| `Speaker_09_Voice_Cluster_09` | 2 | 1.5 MB | [Download `Speaker_09_Voice_Cluster_09_02_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_09_Voice_Cluster_09_02_clips.zip) |
+| `Speaker_10_Voice_Cluster_07` | 7 | 4.7 MB | [Download `Speaker_10_Voice_Cluster_07_07_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_10_Voice_Cluster_07_07_clips.zip) |
+| `Speaker_12_Rachel_Irwing` | 1 | 10.8 MB | [Download `Speaker_12_Rachel_Irwing_01_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_12_Rachel_Irwing_01_clips.zip) |
+| `Speaker_13_Mara_Mirbrook` | 1 | 11.4 MB | [Download `Speaker_13_Mara_Mirbrook_01_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_13_Mara_Mirbrook_01_clips.zip) |
+| `Speaker_14_Lynn_Davis` | 1 | 19.5 MB | [Download `Speaker_14_Lynn_Davis_01_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_14_Lynn_Davis_01_clips.zip) |
+| `Speaker_15_Bryce_Door` | 1 | 31.5 MB | [Download `Speaker_15_Bryce_Door_01_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_15_Bryce_Door_01_clips.zip) |
+| `Speaker_17_Seth_White` | 1 | 2.0 MB | [Download `Speaker_17_Seth_White_01_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_17_Seth_White_01_clips.zip) |
+| `Speaker_18_Dan_Reed` | 1 | 1.5 MB | [Download `Speaker_18_Dan_Reed_01_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_18_Dan_Reed_01_clips.zip) |
+| `Speaker_19_Charles_Miller` | 1 | 1.9 MB | [Download `Speaker_19_Charles_Miller_01_clips.zip`](https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-14-_-_07-13-26/Speaker_19_Charles_Miller_01_clips.zip) |
+
+## ⏱️ Verbatim Turn Timestamps
+
+### `Speaker_01_Voice_Cluster_02` (173 turns)
+- **Turn 01** (`00h02m18s-00h02m23s`) — *welcome to the July 13th meeting of the governing body. I'd ask the clerk to take role, please.*
+- **Turn 02** (`00h02m43s-00h14m07s`) — *Will you please join me in the pledge of allegiance? United States of America and to the republic for which it stands. One nation under God, indivisible, with liberty and justice for all. Cheyenne Laramie County America *
+- **Turn 03** (`00h14m37s-00h14m46s`) — *Those opposed. The consent agenda is approved with 22 and 26B removed. They'll be considered in their normal sequence on the agenda.*
+- **Turn 04** (`00h20m42s-00h20m47s`) — *And is there any plan, Mr. Mayor, through you, are there any plans for that to become part of the business park?*
+- **Turn 05** (`00h21m21s-00h21m32s`) — *Thank you, sir. All right, we'll go out to the audience. Does anybody in the audience want to speak under this public hearing uh on the annexation of these 34 acres? Hello sir.*
+- **Turn 06** (`00h23m15s-00h23m31s`) — *I think uh we approved a outside user agreement a number of months ago. I don't remember when we did that. uh and and they shared with us the plan um for this development back at that time and so [Okay.] So I I think thi*
+- **Turn 07** (`00h23m58s-00h24m25s`) — *Mr. Mayor, I I would just like to point out that the um caption for that item actually says an annexation of the area is for the protection of the health, safety, and welfare of the persons residing in that area and in t*
+- **Turn 08** (`00h24m26s-00h24m31s`) — *because they asked for it. [Correct.] And they wanted city water and sewer for that project.*
+- **Turn 09** (`00h24m56s-00h25m25s`) — *Well, first of all, it's for the person residing in the area. That's the first thing in the state statute, and then it's the city and town. So clearly, in this case anyway, that person believes it's in their benefit. And*
+- **Turn 10** (`00h25m31s-00h25m43s`) — *I'm not saying that. But I'm saying the first person named is for the persons I'm going to quote it welfare of the persons residing in the area and in the city and town. [Mhm.] So*
+- **Turn 11** (`00h25m44s-00h25m54s`) — *it is it is and I think that in this case it's the benefit of the city and town to have that area serviced by water, sewer, fire, police, planning. [Okay.] Utilities.*
+- **Turn 12** (`00h26m05s-00h26m10s`) — *I don't know what outside evidence you're looking for. Do we need an expert for that to to say that this 34 acres?*
+- **Turn 13** (`00h26m14s-00h26m34s`) — *Well, I all I can say is it's obvious to me that this area next to a business park and this is a construction layown yard and a parking lot is probably beneficial by receiving public utilities. I don't I don't know what *
+- **Turn 14** (`00h26m51s-00h26m54s`) — *I disagree. I disagree. I think the applicant*
+- **Turn 15** (`00h26m56s-00h27m04s`) — *Have there been any studies? What kind of studies are you talking about for a 34 acre annexation in a in a that's a parking lot?*
+- **Turn 16** (`00h27m21s-00h28m06s`) — *I'm I'm I guess I'm asking you what other source of information are you asking us to look at? Well, typically according to the statute, there's traffic studies, there's water draw down studies, there's all kinds of studi*
+- **Turn 17** (`00h28m49s-00h28m54s`) — *Yes, ma'am. I believe that's the followup, um, ordinance for the after the public hearing.*
+- **Turn 18** (`00h29m04s-00h29m10s`) — *It's contiguous to the North Range Business Park. Okay. and the land on number 17 is the land that we're doing the public hearing on today.*
+- **Turn 19** (`00h30m05s-00h30m13s`) — *And ma'am, I would remind you one thing, and that is it's not the city who's annexing the property. It's Well, I guess we are, but it's the owner who asked for it, not the city who asked for it. Right.*
+- **Turn 20** (`00h30m51s-00h30m52s`) — *She's not in the city.*
+- **Turn 21** (`00h31m59s-00h32m22s`) — *We're trying to uh have a public hearing on a 34.4 acre piece of land contiguous to the North Range Business Park. Anybody else want to speak to this? Yes, ma'am. Please come forward. [Welcome. Hi.] You need to push the *
+- **Turn 22** (`00h32m22s-00h32m24s`) — *And tell us your name and what word you live in.*
+- **Turn 23** (`00h33m17s-00h33m23s`) — *I think. So, everything that's either on a public hearing in process or going into the process.*
+- **Turn 24** (`00h33m38s-00h33m43s`) — *Oh, I apologize, Jennifer. You did say that. I apologize. [I'm sorry.] Go ahead. Who is it?*
+- **Turn 25** (`00h36m21s-00h36m27s`) — *Mr. Miller, we've been informed by our attorney that this is a legislative act and we're I think addressing it that way.*
+- **Turn 26** (`00h39m18s-00h39m45s`) — *I think that number is around 25%. Um was that mostly for business or was that mostly for residential? Um, it's been a little bit of both actually. You know, we've had like the big big uh residential like sweet grass tha*
+- **Turn 27** (`00h39m46s-00h40m13s`) — *Yeah. Saddle Ridge is a big one, you know, that's on the east part of town. Whitney Whitney Ranch is a big residential area that's been growing uh on that part of town. the area behind the mall that will be developed int*
+- **Turn 28** (`00h40m25s-00h40m34s`) — *I think most of the land that that I see on here is mostly going to be uh business, commercial, industrial property, mostly in business parks.*
+- **Turn 29** (`00h41m59s-00h42m27s`) — *Ma'am your time is up but just to quickly answer your question you know that is definitely the hope right that the businesses that we're bringing are going to bring above average wages. They'll they'll uh they'll pay mor*
+- **Turn 30** (`00h42m33s-00h42m35s`) — *It's good to see you again.*
+- **Turn 31** (`00h43m03s-00h43m18s`) — *Mr. White? They said earlier um that they did that. Not only did they do that to everybody that lives in the area, but also 300 ft around the area, uh, they sent a letter to everyone within that radius according to state*
+- **Turn 32** (`00h43m41s-00h44m00s`) — *All right. This is an owner initiated or owner asked for annexation of 2.69 acres that will become a residential development. Is there anybody in the audience wants to speak to this uh annexation on third reading? motion*
+- **Turn 33** (`00h44m06s-00h44m15s`) — *Been seconded by Dr. Emmens. Any questions or comments for members of the governing body? Hearing none. Madam clerk, would you take the vote?*
+- **Turn 34** (`00h44m29s-00h44m33s`) — *yes. Your annexation is approved on third and final reading.*
+- **Turn 35** (`00h44m48s-00h45m13s`) — *All right. When you annex a piece of property, you have to give it a city zone. And the way we do that to start with is we try to establish whatever the zone is that was closest to what it was in the county. And uh so in*
+- **Turn 36** (`00h49m08s-00h49m25s`) — *Ma'am, the area to the north of it looks like it's a normal I would say urban residential. [Okay. Okay.] It looks to me like on the on the east and the west of this uh across McKinley and Winandi looks to me like maybe a*
+- **Turn 37** (`00h49m28s-00h49m34s`) — *No, I they look to me like they're in the county, but um I don't have that [and] I can tell you here.*
+- **Turn 38** (`00h49m35s-00h49m54s`) — *south, east, and west are in the county. The subject site is in the county now. North is uh in the city and it's it's a medium density residential. Okay. So, I assume then the person who's getting this annexed really wan*
+- **Turn 39** (`00h55m01s-00h55m05s`) — *Miss Campy, if I could get you to pull that microphone down and talk into it so people can hear you. Thank you so much.*
+- **Turn 40** (`00h59m07s-00h59m16s`) — *Ma'am, I'll remind you this is for two 2.6 six acres to build some houses on. Are you concerned about the water and electricity for that?*
+- **Turn 41** (`01h04m17s-01h04m33s`) — *Yes, ma'am. That's the underlying zone that's already in the county. And so when we bring a property in, what we do is we give it the the the closest zone in the city that matches what it was in the county when we annexe*
+- **Turn 42** (`01h05m04s-01h05m20s`) — *Kathy, I have no idea what the future u owner of the property or future governing body would do. Right now it's agricultural. If they want to change the use from agricultural residential, they would have to come back thr*
+- **Turn 43** (`01h06m21s-01h06m26s`) — *Comments from members of the governing body on the uh establishment of this zone district.*
+- **Turn 44** (`01h07m22s-01h07m24s`) — *Thank you. Anybody else in the governing body? Mr. Mayor,*
+- **Turn 45** (`01h08m38s-01h08m52s`) — *All right, we have before us another owner initiated annexation of 26.29 acres in the Swan Ranch Business Park and we'll go out to the audience. Mr. Nicely,*
+- **Turn 46** (`01h09m19s-01h09m25s`) — *Mr. We've given you quite a bit of uude latitude today already. What were I talking about?*
+- **Turn 47** (`01h09m34s-01h09m35s`) — *Mr. It's about the*
+- **Turn 48** (`01h09m59s-01h10m11s`) — *That that's the point of order directed to me, not you, sir. Okay. And what we have before us right now is the annexation of 26.29 acres. And we're looking for comments about that annexation. We'd love to hear your comme*
+- **Turn 49** (`01h16m38s-01h16m52s`) — *Kathy, are you asking if any member of this governing body has signed an NDA? I I don't know. I don't know about any of the u the the private individuals that own the property or are talking with businesses. I can assure*
+- **Turn 50** (`01h17m28s-01h17m42s`) — *Mr. Leiano, I think the people who own the property around this are are either the same or business partners of the land that's being annexed. So, in this situation, I don't know that there is a uh a conflict of any kind*
+- **Turn 51** (`01h18m37s-01h18m52s`) — *Mr. Kamargo, I can answer that question for you. The way the city does development is the developer pays for the infrastructure and then the taxes or the fees we get from those folks help maintain that infrastructure onc*
+- **Turn 52** (`01h20m35s-01h20m39s`) — *I am, but I don't know if they signed an NDA or not, but Betsie's right here.*
+- **Turn 53** (`01h20m42s-01h20m44s`) — *You're going to take that as what, Stacy?*
+- **Turn 54** (`01h25m08s-01h25m18s`) — *Seconded by Dr. Emmens. All right. Comments from members of the governing body on the Clear Creek and Granite Peak Drive*
+- **Turn 55** (`01h25m43s-01h28m32s`) — *Mr. Crave, we're dealing with an annexation. When someone applies for an annexation, we do not necessarily know what they're going to do with that property, agricultural zone or or whatever the most equivalent is and it *
+- **Turn 56** (`01h29m05s-01h29m10s`) — *Lad ladies and gentlemen please please ladies and gentlemen please.*
+- **Turn 57** (`01h36m30s-01h36m35s`) — *This annexation is approved on third and final reading with Mr. Moody voting no.*
+- **Turn 58** (`01h36m51s-01h37m16s`) — *All right. We have again by state law we need to give uh annex properties a city zone. This one would be um for what is it LI which is the closest zone that's located um on this area in the county and we'll ask anybody h*
+- **Turn 59** (`01h37m23s-01h37m25s`) — *Mr. Miller, we can hear you.*
+- **Turn 60** (`01h41m45s-01h41m55s`) — *guys for just a second. I'll add some time back for you. Please, you guys, let's let's have some decorum. Okay, I appreciate that you guys appreciate what she's saying, but let's have some decorum. Please*
+- **Turn 61** (`01h41m58s-01h42m01s`) — *Come on, sir. Sit down. You're out of order.*
+- **Turn 62** (`01h45m22s-01h45m33s`) — *Seconded by Dr. Emmens. Comments from members of the governing body on the establishment of this zone district hearing. None. Madam clerk, would you take the vote, please?*
+- **Turn 63** (`01h45m50s-01h45m56s`) — *This established zone district is approved on third and final reading with Mr. for Moody voting. No.*
+- **Turn 64** (`01h46m14s-01h46m24s`) — *All right, we'll go out to the audience and see if anybody wants to speak to this change of zoning from LI to business park.*
+- **Turn 65** (`01h46m32s-01h46m34s`) — *Mr. Miller, we can hear you.*
+- **Turn 66** (`01h46m37s-01h46m40s`) — *Mr. Miller, can you tell us what word you live in first, please?*
+- **Turn 67** (`01h49m33s-01h49m58s`) — *Mr. Miller, that's actually not true. It could be owned business park, but unless it's identified as an industrial park, you still have to go through the industrial sighting council process, but if it's if it's identifie*
+- **Turn 68** (`01h51m30s-01h51m35s`) — *Seconded by Mr. Cagrave. Comments from members of the governing body on this zone change.*
+- **Turn 69** (`01h53m44s-01h53m46s`) — *Hearing none. Madam clerk, would you take the vote, please?*
+- **Turn 70** (`01h54m02s-01h54m07s`) — *This zone change is approved on third and final reading with Mr. Moody voting no.*
+- **Turn 71** (`01h57m38s-01h57m47s`) — *You indicated that this is this is a result of meta I don't believe that's accurate. Meta has not taken possession of the property. It was, if there was anybody involved,*
+- **Turn 72** (`01h57m56s-01h57m59s`) — *Meta did not cause this bacteria. The*
+- **Turn 73** (`01h58m01s-01h58m04s`) — *We're not going to have an argument here. Let's take turns, okay? And we'll go through me.*
+- **Turn 74** (`02h12m13s-02h12m49s`) — *I know that's a good question that you asked ma'am. We have a a process and we've been going through this process for a number of months now and this is the last meeting of that and you know I I would guess if we postpon*
+- **Turn 75** (`02h12m53s-02h13m13s`) — *You know, I think that's a really good question and uh and something that uh um I'm very supportive of and I will ask again and I see people from Microsoft here that did the last meeting and um I think we saw a lot of be*
+- **Turn 76** (`02h22m15s-02h22m21s`) — *No, ma'am. I do have an NDA with leads and it and it includes anything that I learned during a board meeting. But*
+- **Turn 77** (`02h22m25s-02h23m02s`) — *Um it does include anything that I learn while I'm there at the board meetings, but anything that I learn outside of that if uh you know if I'm talking to a data center, any other information I get uh is public and would*
+- **Turn 78** (`02h23m18s-02h23m25s`) — *Oh, that was an amendment before the city council. Yes, ma'am. That was voted that was I don't know if it was voted down or just was not presented, but*
+- **Turn 79** (`02h23m43s-02h23m46s`) — *Has has Microsoft paid us any money? Is that what you're asking?*
+- **Turn 80** (`02h23m53s-02h23m55s`) — *No, ma'am. We have not come to any final number yet.*
+- **Turn 81** (`02h24m22s-02h25m18s`) — *ma'am I think I understand your question and that is you know when you when we talk with Microsoft they don't know exactly what their plan for that property is but once that plan is done that's an opportunity for us then*
+- **Turn 82** (`02h25m52s-02h25m56s`) — *I agree. I agree. Those things should be disclosed. And uh but*
+- **Turn 83** (`02h27m54s-02h27m55s`) — *Yes, sir. It is*
+- **Turn 84** (`02h31m18s-02h31m30s`) — *Rachel, they have been asking if we're going to have any more public meetings as you guys develop your plans. Uh will you be will you be doing some of those uh like you did at LC uh as you're as you flesh out your plans,*
+- **Turn 85** (`02h31m46s-02h31m53s`) — *Good evening, Mr. Mayor, Council. My name is Donis Trio and I'm with Don. Can you bring your microphone up just a little bit? Apologies. Rachel's just not as tall as you.*
+- **Turn 86** (`02h32m21s-02h32m39s`) — *You know, what what's been given to us in testimony is that um you know, once this process is done, you're going to go into a planning process to how you're going to develop that out. And I think what I'm hearing from ev*
+- **Turn 87** (`02h32m52s-02h33m09s`) — *and and and in the future as those plans become available you'll be sharing those in u in public meetings um as you did like at LC most certainly we we think that engagement with the community having proactive conversati*
+- **Turn 88** (`02h37m38s-02h38m19s`) — *The state legislature has in the past. We've made two big changes to the industrial sighting council that I know of. In 2010, we named wind projects to be specifically part of the industrial sighting council regardless o*
+- **Turn 89** (`02h38m25s-02h38m32s`) — *What you have control over tonight is whether to proceed without the help of the industrial sighting council. That's what you have control over.*
+- **Turn 90** (`02h38m35s-02h38m40s`) — *Mr. Hanland. Don't run away. There's another question for you. You're a popular man this evening.*
+- **Turn 91** (`02h38m50s-02h39m02s`) — *I I think it's pretty clear that both Anne Lucas and I have spoken on the same side of the issue tonight and I think both Anne Lucas and I would work in the legislature together if we're both elected to uh make sure the *
+- **Turn 92** (`03h10m48s-03h10m50s`) — *Ma'am, can you identify yourself, please?*
+- **Turn 93** (`03h19m03s-03h19m46s`) — *Mr. Russian, you don't have to answer that question. You're not coercing anybody. Thank you for being here tonight. [I do have a question,] Mr. Crave. Through you, Mr. Mayor. Uh Mr. Russian. We just heard from I believe *
+- **Turn 94** (`03h20m16s-03h20m36s`) — *Mr. Mr. Mayor followup Mr. I guess my question is, is it usual or unusual for a developer to come to this point, the annexation, without having all of the details of of the the project put together?*
+- **Turn 95** (`03h25m19s-03h25m20s`) — *your your time is up. Thank you.*
+- **Turn 96** (`03h32m33s-03h32m39s`) — *Mr. Haz, I just got to tease you a little bit, sir. Your county is not shrinking. The county is still the same size.*
+- **Turn 97** (`03h45m16s-03h45m18s`) — *I love that. Thank you so much.*
+- **Turn 98** (`03h45m27s-03h47m58s`) — *There you go. Thank you. I represent the Shine Area Landown Owners Coalition. And basically what I'm here to say is two things. One is that um these data centers need to be considered as a system not as not as data cente*
+- **Turn 99** (`03h51m26s-03h51m28s`) — *There you go. Thank you. Hope that works. Okay.*
+- **Turn 100** (`04h02m21s-04h02m24s`) — *Mr. Mayor, can I respectfully ask for a recess?*
+- **Turn 101** (`04h17m00s-04h17m32s`) — *Mr. Nicely. So maybe we can answer a lot of those questions right now. Okay. The city of Cheyenne um its employees have zero NDAs with the exception of the mayor and I have one NDA and that's with leads and I've disclose*
+- **Turn 102** (`04h17m37s-04h17m40s`) — *No, I told you I've only signed one NDA in my in my life.*
+- **Turn 103** (`04h17m45s-04h18m44s`) — *Mr. Nicely. I've had I've signed two NDAs in my life, both with leads. My first term as mayor, my second term as mayor, and that's it. No member of this governing body has an NDA. No city employee has an NDA. Leadeds is *
+- **Turn 104** (`04h19m01s-04h19m03s`) — *Question nicely. We don't have any.*
+- **Turn 105** (`04h19m29s-04h20m26s`) — *Mitch, I said we will do everything we can to be transparent with you, sir, and I believe we've done that. So, what happened with respect to the contamination at Meta? Why was it 6 months or five months? it's related to *
+- **Turn 106** (`04h20m30s-04h20m37s`) — *I mean, you're here and it would be great. You're here from the board of public utilities. I would love to do that. Thank you.*
+- **Turn 107** (`04h36m50s-04h36m56s`) — *Miss Leinger, you have to do it really quickly, okay? I think it's unfair to keep us here all night with you. Keep coming back over and over again. Okay.*
+- **Turn 108** (`04h52m33s-04h52m41s`) — *All right. Comments for members of the governing body on item number 13, the annexation um of 3,459 acres.*
+- **Turn 109** (`04h55m30s-04h55m41s`) — *require that has nothing to do with what's before us today. I'm sorry. We're not looking Mr. Miller. All we're talking about is moving the effective date from immediately upon publication to January 25th.*
+- **Turn 110** (`04h56m37s-04h56m43s`) — *Anyone else? Jennifer, anyone else in the audience? Mr. Madrid, Miss Madrid,*
+- **Turn 111** (`05h00m15s-05h00m22s`) — *ma'am. As I understand it, if we vote for this, um the annexation will pass. It just won't become effective for six months.*
+- **Turn 112** (`05h02m31s-05h02m41s`) — *we won't have to have it because I believe if we if this passes and then the motion passes it'll already be annexed it's just the effective date of the annexation will be six months so we won't have to have this argument*
+- **Turn 113** (`05h12m10s-05h12m39s`) — *if we were delaying the vote for 6 months, I could see how we might do some of those things, but if we're going to vote tonight and just delay the start, [they're grandfathered.] It's over. I mean, I I don't know. We can*
+- **Turn 114** (`05h12m43s-05h12m47s`) — *Well, um m Mr. Mayor, let me respond to that.*
+- **Turn 115** (`05h16m34s-05h17m11s`) — *Mr. Broie, rules, uh the the two uh best motions before the council are a motion to postpone. Practice of council is that has been postponement is till the next meeting of the council. So that would be two weeks. If you *
+- **Turn 116** (`05h17m25s-05h17m56s`) — *Is there a point of order that we have to vote on one before we can do another one? I I think the motion was um was not an appropriate motion uh based on Robert's order. So, it was out of order. So, we have to make a new*
+- **Turn 117** (`05h20m56s-05h20m57s`) — *identify yourself. Remember,*
+- **Turn 118** (`05h21m37s-05h21m46s`) — *There you go. If it's z if it's zoned properly, um unless it doesn't meet all of the uh other requirements that we would have, traffic, those types of things.*
+- **Turn 119** (`05h29m27s-05h29m29s`) — *We'll call that a scrier's yard and I'll fix it.*
+- **Turn 120** (`05h32m38s-05h32m40s`) — *I've seen plenty of other people have that right.*
+- **Turn 121** (`05h35m54s-05h36m00s`) — *Yes, ma'am. On the motion to uh commit this back to the committee till 2027.*
+- **Turn 122** (`05h38m13s-05h38m55s`) — *Mr. Mayor, I'm going to speak in opposition um for a couple of reasons. First of all, our history with uh postponements is not all that great. Uh, second of all, although Councilman Wolf gave us a whole laundry list of t*
+- **Turn 123** (`05h45m04s-05h45m06s`) — *We're back on the main motion.*
+- **Turn 124** (`05h45m09s-05h45m28s`) — *I would like to address the five issues that are uh part of the state statute on annexation. And I I just wonder if there's anybody left from uh planning that that might be able to help answer. I see handsome Seth Lloyd.*
+- **Turn 125** (`05h45m40s-05h46m13s`) — *Yes, Mr. Mayor. If you'll give me a little latitude, I'd just like to go through these questions very quick and just I think they're pertinent. Get on the qu uh on the record. Uh, Mr. Lloyd, the first the first question *
+- **Turn 126** (`05h49m02s-05h49m13s`) — *Thank you. The second question um discusses uh does this constitute a natural, geographic, economical, and social part of the annexing city or town?*
+- **Turn 127** (`05h49m54s-05h50m08s`) — *Thank you. The next area is uh asks, is this area logical and feasible addition to the annexing city or town and the extension of basic and other services customerally available to residents?*
+- **Turn 128** (`05h51m05s-05h51m46s`) — *Thank you. Uh I think we've already addressed this, but uh is the area sought to be annexed uh contiguous? [Yes, it is.] Okay. And uh two more questions. Uh if we don't operate our own electric utility, um is one availab*
+- **Turn 129** (`05h52m00s-05h52m02s`) — *Thank you. Appreciate your help,*
+- **Turn 130** (`05h52m12s-05h52m17s`) — *Anybody else in the governing body want to talk about this on third and final reading?*
+- **Turn 131** (`05h54m53s-05h55m04s`) — *you owner that they they had finished that contract and it would happened.*
+- **Turn 132** (`06h34m27s-06h34m31s`) — *All right. Hearing none. Madam clerk, would you take the vote, please?*
+- **Turn 133** (`06h34m49s-06h34m58s`) — *This ordinance is approved on third and final reading with Mrs. Moody, Wolf, and Leborn voting no.*
+- **Turn 134** (`06h35m39s-06h35m45s`) — *Mr. Mr. Wolf, you you've had your point. It failed. Let's move on with the agenda.*
+- **Turn 135** (`06h36m25s-06h36m31s`) — *Mr. Wolf, I I understand what you're saying, but the council's made a decision. We're going to move on.*
+- **Turn 136** (`06h36m50s-06h37m07s`) — *All right, we'll go out to the audience. This is the land that was just recently annexed. This would actually um establish the zone as AG, which is what it is currently in the county. and um ask anybody if they want to s*
+- **Turn 137** (`06h40m27s-06h40m29s`) — *Would you identify yourself, please?*
+- **Turn 138** (`06h41m59s-06h42m04s`) — *I think ma'am, if you go back and listen to the record, you'll you'll hear that I said it actually had closed.*
+- **Turn 139** (`06h42m10s-06h42m19s`) — *I I knew I was told by the owner of the property that it had closed and uh I'm I'm sure if we go back and look at the record, the record will show that I said that.*
+- **Turn 140** (`06h43m28s-06h43m32s`) — *Hearing none, I'll go to Dr. Aldridge for a motion, please.*
+- **Turn 141** (`06h44m06s-06h44m15s`) — *All right. This uh established zone district is approved on third and final reading with Wolf, Lebornne, and Mr. Moody voting no.*
+- **Turn 142** (`06h44m31s-06h44m49s`) — *All right. This is the owner's requested zone uh to business park for 3,34 acres uh for mixeduse employment which as we all know would be a data center. Go out to the audience.*
+- **Turn 143** (`06h46m49s-06h46m53s`) — *3,34.7 acres.*
+- **Turn 144** (`06h50m02s-06h50m13s`) — *no. final reading with Mrs. Wolf, Lebornne, and Moody voting no.*
+- **Turn 145** (`06h51m04s-06h51m09s`) — *Mr. Evans, this is the RE property. Yep. Just for the record, I think it's almost people recognize this, right?*
+- **Turn 146** (`06h58m41s-06h58m56s`) — *Seconded by Tom Crave, Mr. Crave. Um, go back to the uh governing body. Comments from members of the governing body. I hear none. Madame clerk, would you take the role?*
+- **Turn 147** (`06h59m14s-06h59m19s`) — *This zone change is approved on third and final reading with Mr. Moody voting no.*
+- **Turn 148** (`07h00m24s-07h00m25s`) — *We can hear you.*
+- **Turn 149** (`07h03m17s-07h03m18s`) — *Can you unmute yourself?*
+- **Turn 150** (`07h05m14s-07h05m21s`) — *Seconded by Mr. Cagrave. Comments from members of the governing body on the uh resolution before us.*
+- **Turn 151** (`07h07m00s-07h07m07s`) — *And Mr. Bloom, because it failed there, it's required that if we want to move forward, we have to overrule the planning commission. Is that a rule?*
+- **Turn 152** (`07h07m56s-07h08m04s`) — *I think it was three to two. It was a We just didn't have enough positive votes to meet the four requirements. The majority of the board,*
+- **Turn 153** (`07h09m21s-07h09m27s`) — *it's been seconded by Mr. Cagrave. Uh comments from members of the governing body. U Mayor Collins.*
+- **Turn 154** (`07h09m58s-07h10m34s`) — *Mr. Bloom. here. Mayor, members, council, Conor, Planning Development Department. This is the future land use map amendment for the Highlands property. Um, it only changes the 3,000 acres that were basically approved for*
+- **Turn 155** (`07h10m45s-07h10m52s`) — *Mr. Wolf, Mr. Moody, and Mr. Labour knows. The uh resolution is adopted.*
+- **Turn 156** (`07h11m06s-07h11m20s`) — *All right, we have a final plat. I believe this is the uh plat for some land with 26 acres we annexed earlier in the in the meeting. We'll go out to the audience. Does anybody want to speak to this final plat?*
+- **Turn 157** (`07h11m28s-07h11m30s`) — *Mr. Miller, we can hear you.*
+- **Turn 158** (`07h14m16s-07h14m29s`) — *All right, we'll go out to the audience. This is the affordable housing project that is going to lease 8.37 acres from the city of Cheyenne to build 184 unit affordable housing complex. Does anybody want to speak to that*
+- **Turn 159** (`07h17m34s-07h18m01s`) — *Seconded by Mr. Crave. We'll go out to the audience. This is just a little bit of a cleanup. Uh identified who the title company would be. um corrected the notification locations or the people to be notified and correcte*
+- **Turn 160** (`07h18m09s-07h18m12s`) — *Mr. Mr. Miller, you want to identify yourself for the record?*
+- **Turn 161** (`07h18m40s-07h18m42s`) — *Would you read that, Mr. Esel?*
+- **Turn 162** (`07h21m38s-07h21m51s`) — *Those opposed. All right. The substitute is adopted and we're back on the main motion. Comments from members of the governing body. favor, please signify by saying I.*
+- **Turn 163** (`07h21m53s-07h21m59s`) — *The lease agreement is approved as amended with Mr. Moody voting no.*
+- **Turn 164** (`07h22m11s-07h22m30s`) — *All right. We have before us the uh collective labor agreement uh with our local fire union. We'll go out to the audience and see if anybody wants to speak to that. Jennifer. yourself. Can you hear me? Okay,*
+- **Turn 165** (`07h24m40s-07h24m46s`) — *Mr. Miller, you're way off topic here. We're talking about a collective labor agreement with the fire union. If you can get back to that, I'll let it go.*
+- **Turn 166** (`07h26m07s-07h26m10s`) — *Seconded by Mr. Moody. [Mr. Mayor.] Yes, sir.*
+- **Turn 167** (`07h26m56s-07h27m01s`) — *Those opposed? Okay. The amendment is approved and we're back on the main motion.*
+- **Turn 168** (`07h31m43s-07h32m30s`) — *All right, we'll go out to the audience on this. Is anybody explain this one? um a little better. we have uh um the Christensen Road. Um there's some erosion going on and we're going to do a project to mitigate the erosi*
+- **Turn 169** (`07h33m09s-07h33m23s`) — *Seconded by Mr. White. um postponement is so that we can work with the railroad to talk about um some of the the conditions they might have on this particular item. Um yes, ma'am.*
+- **Turn 170** (`07h34m20s-07h34m42s`) — *mayor through through you to Mr. Miller. Sir, the the issue is related to the railroad after our bid requested that we went full steel pipe through their rideway. Um I am looking at other alternatives simply to repair th*
+- **Turn 171** (`07h34m46s-07h34m55s`) — *Mayor through you to Mr. Miller. Mr. Miller, you can come up to my office anytime and discuss any of these issues if like at any time, but it's the Union Pacific Railroad, sir.*
+- **Turn 172** (`07h35m32s-07h35m37s`) — *Um I don't get to vote on these appointments, but um I'll run the the vote. I would move to approve.*
+- **Turn 173** (`07h42m11s-07h42m18s`) — *Anybody else in the audience want to speak to us under other business? Okay. How about from on the governing body? Dr. Aldridge.*
+
+### `Speaker_02_Voice_Cluster_05` (21 turns)
+- **Turn 01** (`00h02m23s-00h02m25s`) — *Mr. Leborn,*
+- **Turn 02** (`00h20m47s-00h20m54s`) — *Mayor, through you. Um, I believe so. I don't have the exact right behind you. We can ask the applicant.*
+- **Turn 03** (`00h25m43s-00h25m44s`) — *not and*
+- **Turn 04** (`00h26m10s-00h26m14s`) — *Maybe. I mean, I think we need more than a feeling.*
+- **Turn 05** (`00h26m54s-00h26m56s`) — *Have there been studies done?*
+- **Turn 06** (`00h33m51s-00h33m54s`) — *Hang on a second. We got a guy on the phone.*
+- **Turn 07** (`01h04m03s-01h04m05s`) — *Kathy. Are you there?*
+- **Turn 08** (`01h09m32s-01h09m34s`) — *Point of order,*
+- **Turn 09** (`01h20m44s-01h20m53s`) — *Probably. Would you identify yourself for the record?*
+- **Turn 10** (`01h21m16s-01h21m28s`) — *Yes. Miller for the permanent administrative record. I'm This is item number 10, correct?*
+- **Turn 11** (`01h37m42s-01h37m47s`) — *Excuse me. Uh, is it that's the correct one, right?*
+- **Turn 12** (`01h46m59s-01h47m08s`) — *Is that correct? All right. Hold on. I got echoing going on here.*
+- **Turn 13** (`01h58m57s-01h58m58s`) — *Thanks,*
+- **Turn 14** (`02h31m43s-02h31m46s`) — *He's standing right behind you.*
+- **Turn 15** (`03h25m17s-03h25m19s`) — *Oh my god. Okay,*
+- **Turn 16** (`04h02m20s-04h02m21s`) — *Thank you, ma'am.*
+- **Turn 17** (`04h55m03s-04h55m04s`) — *yep*
+- **Turn 18** (`07h00m25s-07h00m26s`) — *We can hear you.*
+- **Turn 19** (`07h18m42s-07h18m44s`) — *Pause my time as well, please.*
+- **Turn 20** (`07h23m44s-07h23m52s`) — *Mr. Miller, you can go ahead. Can you hear me?*
+- **Turn 21** (`07h34m55s-07h35m01s`) — *Oh, very nice. Okay, thank you. That's all I have.*
+
+### `Speaker_03_Voice_Cluster_01` (214 turns)
+- **Turn 01** (`00h02m25s-00h02m28s`) — *Mr. Moody, [present.] Dr. Renie,*
+- **Turn 02** (`00h02m33s-00h02m37s`) — *Dr. Aldrich, present. Mayor Collins [present.] Dr. Emmens*
+- **Turn 03** (`00h02m40s-00h02m43s`) — *One member is absent. We do have a quorum.*
+- **Turn 04** (`00h14m58s-00h18m31s`) — *It's always exciting to have a new restaurant in our community and uh so now we have a public hearing so they can u get a bar and grill liquor license. This is the opportunity then for anybody who wants to uh comment abo*
+- **Turn 05** (`00h18m34s-00h20m11s`) — *Mayor Collins for you. Connor, can you remind me, please? Is I believe that when we approved this outside user agreement that it was um we were under the impression or told or had the understanding that they were wanting*
+- **Turn 06** (`00h20m11s-00h20m42s`) — *Mayor Collins through you. I just would like to remind everyone that um when the agendas are made public that the supporting documentation is available and that does always have that information. Um it's just not printed*
+- **Turn 07** (`00h21m01s-00h21m21s`) — *Mr. Mr. Mayor, city council members, Brad Emmens, AVI agent for the applicant uh and owner at the time uh of the uh submitt. Uh yes, it's to be brought into the North Range Business Park Commercial Association. Um as soo*
+- **Turn 08** (`00h21m32s-00h21m35s`) — *Hi David Nicely 200 Waltersh.*
+- **Turn 09** (`00h22m04s-00h22m41s`) — *David Nicely 200 Wershed. Thankfully, I don't live in the city. I rise reluctantly to urge you to vote no on annexation because this city administration has lost the confidence of the city people and all addition to city*
+- **Turn 10** (`00h22m46s-00h23m15s`) — *Thank you. Heather Madrid, I live in Ward One. Um I'm just I more I have a couple of questions. I wonder if the county has or I mean I'm sorry the council has seen the county plan and if anything other than a planner say*
+- **Turn 11** (`00h23m31s-00h23m57s`) — *Okay. So is anything other than a planner for this annexation and it seems like for all the annexation seems like it's kind of just copy paste that um this is for the health, safety and welfare of the citizens etc etc. I*
+- **Turn 12** (`00h24m31s-00h24m56s`) — *Yeah. I don't I really honestly don't have a problem with this particular annexation. I'm just wondering if there's evidence submitted because as you said, it's clear that the applicant wants this. Um, but also part of t*
+- **Turn 13** (`00h25m25s-00h25m31s`) — *Well, so you're saying that the only person that matters when requesting annexation is the property owner.*
+- **Turn 14** (`00h25m54s-00h26m05s`) — *Yeah. I'm I'm not necessarily disagreeing with that. I'm just wondering how do you know that? you feel that way or is there evidence supporting that is in fact the case?*
+- **Turn 15** (`00h26m34s-00h26m51s`) — *Well, typically according to this statute, um there are studies that are supposed to be done before annexation, not just saying, you know, checking some boxes, the property is annexed and then the studies are done. That'*
+- **Turn 16** (`00h27m04s-00h27m21s`) — *Well, as we've like relentlessly gone over, there apparently is no difference between a 2 acre annexation and a 3,500 acre annexation. So, so I think what you're saying about how big this property is is irrelevant.*
+- **Turn 17** (`00h28m06s-00h28m17s`) — *Well, any study, there's been none is what I'm saying. And that's what the statute requires. No matter who initiates the annexation, these criteria have to be met. That's what's in the statute.*
+- **Turn 18** (`00h28m32s-00h28m49s`) — *Good evening, K. McAdams. Um, I'm just have a question. Is this land, this 34 acres contingent to item number 17, um, Round Top Road? Is it right next to that one?*
+- **Turn 19** (`00h28m54s-00h29m01s`) — *So, this land that we're talking about right now is contingent to that land. [Contingent] meaning right next to it.*
+- **Turn 20** (`00h29m10s-00h30m05s`) — *Right. But I'm wondering if it's next to it. What I'm worried about is the the keyhole idea. You start annexing land and there's just a little bit of chunk that's right next to Cheyenne that you just bring in all these l*
+- **Turn 21** (`00h30m14s-00h30m51s`) — *Well, then we'll talk about owner rights because I'm right next to the city that people jumped zones and so we have trash constantly blowing on our place. That's not conducive to my lifestyle. So, I'm very worried about *
+- **Turn 22** (`00h30m52s-00h31m59s`) — *Okay. And just a reminder, mayor, that we um as a council, all are taxpayers as well. candidate. I would recommend not annexing it. Even the own your own attorney has said that you may annex and it seems to piggyback on *
+- **Turn 23** (`00h32m24s-00h33m10s`) — *Donna Dundan. Word one. [Welcome.] Um, my question tonight, um, I was inspired by your speech earlier about the 250ear celebration. You said you want to leave Cheyenne for the future generations to come. So, I was wonder*
+- **Turn 24** (`00h33m11s-00h33m17s`) — *And that's including all items from 7 all the way through 17 18*
+- **Turn 25** (`00h33m55s-00h36m21s`) — *We can hear you, Mr. Miller. U mayor, members of the city council for the permanent administrative record, Charles Miller, this public hearing is supposed to determine whether the annexation conditions required by Wyomin*
+- **Turn 26** (`00h36m27s-00h37m16s`) — *And then maybe could could you guys describe what the difference is? uh because I I have kind of an issue uh with my research anyways. Uh I've been led to uh to to believe that the uh annexation may be uh a legislative u*
+- **Turn 27** (`00h37m19s-00h38m22s`) — *sir. live off of uh Treyway Trail and Round Top in uh Heavy Jack area. And uh I'm totally against this guys, you know. I I said once, twice, I'm against this annexations, you know, because it's like I I have a heart cond*
+- **Turn 28** (`00h42m35s-00h43m03s`) — *Yeah, I got a question here. You know, like that property you're talking about that 34.46 46 acres and I was reading on here by that statue 15402. Did you guys send out letters to the people that live next to that area b*
+- **Turn 29** (`00h43m18s-00h43m41s`) — *Okay. That's all I got to say for right now. [Thank you, sir.] It's good to see you again. Anybody else? hearing has been met and we'll move on to the next item. Number eight, ordinance, third reading, annexing to the ci*
+- **Turn 30** (`00h44m00s-00h44m05s`) — *Mr. Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading and I so move.*
+- **Turn 31** (`00h44m18s-00h44m21s`) — *Mr. Moody, [I.] Dr. Renie,*
+- **Turn 32** (`00h44m27s-00h44m29s`) — *Mayor Collins, [yes.] Dr. Emma,*
+- **Turn 33** (`00h44m33s-00h44m48s`) — *Number nine, ordinance, third reading, amending the official zoning map of the city of Cheyenne, establishing the zoning classification of AR agricultural residential for land annex to the city of Cheyenne located south *
+- **Turn 34** (`00h45m23s-00h45m37s`) — *We can hear you, Mr. Miller. Mayor Collins, members of the city council, Charles Miller. Um, this and so this is just for one particular owner. Is that correct?*
+- **Turn 35** (`00h45m40s-00h45m59s`) — *Oh, okay. Um, so this so this is a uh a sightspecific reasoning for one particular owner um using a specific legal description. Is is that safe to say that that is true?*
+- **Turn 36** (`00h46m02s-00h48m07s`) — *Um is uh that's something that your attorney might be able to verify officially. I would say that the item on the agenda speaks for itself and Mr. Miller can take what he wants from it. Well, um, basically what the reaso*
+- **Turn 37** (`00h48m12s-00h49m08s`) — *Hey, McAdams. I'm just trying to clarify this zone um AR. What is next to this property? Just multi-residential. Do does anybody know what that is next to it? Nobody. I guess the reason I'm asking is when again I have to*
+- **Turn 38** (`00h49m25s-00h49m28s`) — *is that going to be city that five acres? Do you know?*
+- **Turn 39** (`00h49m34s-00h49m35s`) — *And is I guess*
+- **Turn 40** (`00h49m54s-00h49m58s`) — *Yeah. But there's been properties here in this city that people haven't wanted. So, I'm just checking.*
+- **Turn 41** (`00h50m04s-00h53m07s`) — *David Nicely. 200 Wershide. Still not a resident of the city. Um, we celebrated at the 250th anniversary, asserts that all just power u for government is derived from the consent of the governed. What we're seeing here t*
+- **Turn 42** (`00h53m15s-00h55m01s`) — *Anybody else want to speak? Sir, welcome. Uh, Dakota Titus, Ward One. Um, through you, Mr. Mayor. I I think that there's a disconnect um between our council and our and our people right now. Um, the issue isn't who wants*
+- **Turn 43** (`00h55m07s-00h56m50s`) — *Um, obviously I'm a county resident and I don't know any of you people because I can't vote for you, but you are sitting here making decisions about property that is right next door to me. It affects my water. It affects*
+- **Turn 44** (`01h00m18s-01h01m20s`) — *Thank you, ma'am. Miss Madrid, want to say that inval trying to invalidate people's concerns by arguing that no one complains about houses or no one complains about golf courses um is kind of it's a fallacy. It's a bad a*
+- **Turn 45** (`01h01m37s-01h04m03s`) — *Yeah, we can hear you. Um the uh Mayor Collins, members of the city council, Charles Miller for the administrative record. Um I'm speaking on the ordinance on third reading to amend the official zoning map to AR agricult*
+- **Turn 46** (`01h04m05s-01h04m17s`) — *Hello. Good evening. Um, I just wanted I guess clarification for sure. This um 2.69 acres is being zoned agricultural residential. Is that correct?*
+- **Turn 47** (`01h04m33s-01h05m04s`) — *Perfect. So, I was just curious um is there a guarantee that homes will be built here? Because it's my understanding that the property over off of College by LC was also zoned for residential but is now being considered *
+- **Turn 48** (`01h05m20s-01h05m21s`) — *Okay. Okay, thank you so much.*
+- **Turn 49** (`01h06m11s-01h06m17s`) — *Mr. Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading and I so move.*
+- **Turn 50** (`01h06m29s-01h07m22s`) — *Thank you, Mr. Mayor. Through you. Um I just wanted to address Mr. Miller's issue about the quasi judicial versus legislative. Several months ago in a meeting I asked um Mr. Miller about his professional background and i*
+- **Turn 51** (`01h07m26s-01h08m07s`) — *So I believe in Wyoming property rights laws that kind of is the threshold the top of the line law. So when an owner annexed property comes to us, it's uh his right to do it when he wants to do with his property. That's *
+- **Turn 52** (`01h08m11s-01h08m14s`) — *Mr. Lebornne, [yes.] Mr. Moody,*
+- **Turn 53** (`01h08m22s-01h08m38s`) — *Mayor Collins, [yes.] The established zone district is approved unanimously on third and final reading. Number 10, ordinance, third reading, annexing to the city of Cheyenne, Wyoming, land northwest of the intersection o*
+- **Turn 54** (`01h08m52s-01h09m19s`) — *it seems David Nicely 200 Walters still not a member of the city. Um, it seems that you're all amendable to answering questions tonight. Um, thank you for that. Um, goes a long way to reestablishing trust. Um, Mr. Craves*
+- **Turn 55** (`01h09m25s-01h09m32s`) — *You've given me no latitude. I have spoken less than three minutes. I've spoken to the topic of order. This is with respect to the topic.*
+- **Turn 56** (`01h09m35s-01h09m56s`) — *I'm not out of order. What's your point of order? Your point of My point of order is that you're not talking about the topic that we're on. You're talking about your grievance, which I appreciate. And you've shared with *
+- **Turn 57** (`01h09m58s-01h09m59s`) — *give me a chance to answer the point of order.*
+- **Turn 58** (`01h10m11s-01h11m55s`) — *Absolutely. Absolutely. Um, property rights are significant. If the property rights of a requesttor for annexation are significant in establishing or a reason for giving annexation, then the denial of a desire for annexa*
+- **Turn 59** (`01h11m58s-01h16m13s`) — *And you used a significant amount of my time. ma'am. Heather Madrid, Ward One. Um, as far as this annexation, um, I can see and others can see this gradual piecing together of a business park exactly for what it is, even*
+- **Turn 60** (`01h16m18s-01h16m38s`) — *Hello. Good evening again. Um, I'm just curious regarding this 26 point I guess 29 acres. I'm not positive. Um, have any NDAs been signed in regards to this property as to what kind of businesses are interested in it or *
+- **Turn 61** (`01h16m52s-01h17m28s`) — *Okay, great. Um, also I guess in regards to annexation and property rights, um, as Councilman Escoel talked about, um, I'm just curious, how do you pick whose property rights have precedent over each other? because you'r*
+- **Turn 62** (`01h17m42s-01h17m50s`) — *Well, I'm not talking about just this property. I mean, I'm talking about his comment in general because he made it a general statement. So, that's what I was kind of asking.*
+- **Turn 63** (`01h18m06s-01h18m37s`) — *Can you guys hear me? [We sure can, sir.] Alrighty, sounds good. Uh, Christopher Kamargo, Ward Two. Uh, just a couple questions that I am curious about. Um, all these annex properties, who is going to be paying for all t*
+- **Turn 64** (`01h18m52s-01h20m30s`) — *Okay. And then the second question is um with all this added infrastructure, I mean where are we going? Is the city gonna um update the roads, the storm water preventions? Because I mean there's a lot of there's a lot of*
+- **Turn 65** (`01h20m39s-01h20m40s`) — *I'll take that as a*
+- **Turn 66** (`01h20m53s-01h21m03s`) — *Mr. Mayor, um Betsy Hail, CEO of Cheyenne Leads. I live at 17503 Anonal Loop Cheyenne. Um there have been no NDAs executed for this project.*
+- **Turn 67** (`01h21m30s-01h23m53s`) — *Um I'm speaking then on item number 10, the third and final reading for the annexation of land northwest of Clear Creek Parkway. Is that correct? [Yes.] And it's petitioned by two R Investments. hearing for a separate 34*
+- **Turn 68** (`01h24m03s-01h25m07s`) — *Yeah. um here to say to vote against any annexations for data centers because mayor I'm pretty certain you have said in the past that you guys have signed and I think they're probably find it on Cap City News or somethin*
+- **Turn 69** (`01h25m19s-01h25m42s`) — *Yes. And annexations are real estate deals because at one point or another it was a buyer and a seller and that's makes it a real estate deal. So we should use property right laws. When someone buys a property they have *
+- **Turn 70** (`01h28m32s-01h29m05s`) — *Thank you, Mr. Mayor. Through you, um, I want to be clear that while I get that there are people that are upset with our decisions. I I want to be clear though that we have people who have come here, who have emailed us,*
+- **Turn 71** (`01h29m10s-01h29m32s`) — *They have written us. They have called us. They have visited with us. They have been in this room. So all I'm saying is I get that you feel very passionately on one side of this issue or the other, but there are people o*
+- **Turn 72** (`01h29m35s-01h35m03s`) — *thank you, Mr. Mayor. Um, I'll talk about this a little later when we actually get to the really big set of issues uh involving the Microsoft annexation, but I want to put to bed this notion that this is a private proper*
+- **Turn 73** (`01h35m05s-01h35m25s`) — *Mr. Mayor, through you uh to my colleague from word one. I believe it's both. Uh and uh the statutorial part of it and uh the private property rights part of it and it's just how I've always legislated and it's always go*
+- **Turn 74** (`01h35m34s-01h36m08s`) — *Just real quick, I wanted to make a comment because it's come up a few times tonight, normally I take great effort to um not speak for my colleagues in anything. Um but I for one have never signed or even seen an NDA on *
+- **Turn 75** (`01h36m14s-01h36m17s`) — *Dr. Emmens, [yes.] Mr. Esabel,*
+- **Turn 76** (`01h36m22s-01h36m24s`) — *Dr. Renie, [yes.] Mr. Crave,*
+- **Turn 77** (`01h36m27s-01h36m29s`) — *hi. Dr. Aldrich.*
+- **Turn 78** (`01h37m25s-01h37m40s`) — *Members of the council, Charles Miller, for the permanent administrative record. I'm speaking on item number 11, the third and final reading to establish the Alli Light Industrial Zoning Classification for the land north*
+- **Turn 79** (`01h37m47s-01h39m44s`) — *Yes. uh moments ago on item 10, you advanced the legislative annexation of this land, but right now in item 11, the legal standard fundamentally changes. Okay. And um I I uh I I would like to uh when I'm finished here uh*
+- **Turn 80** (`01h40m00s-01h41m44s`) — *Hi, I'm Danielle Cox. I don't know what word I live in. I'm on collagen parsley, so I'm in the city. I want to state simply that water is life. Water is life. And we've already had an unfortunate spilling of bacterium th*
+- **Turn 81** (`01h42m05s-01h44m03s`) — *You guys get the chance to decide reszoning. And every time you go industrial, light industrial, I know a data center is coming and I know what it's done to communities across our country. They are all complaining. They *
+- **Turn 82** (`01h44m03s-01h44m08s`) — *it has a lot to do with zoning and who's paying for what?*
+- **Turn 83** (`01h45m15s-01h45m22s`) — *Sir, Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading.*
+- **Turn 84** (`01h45m33s-01h45m37s`) — *Dr. Aldrich, yes. Mayor Collins, [yes.] Dr. Emmens,*
+- **Turn 85** (`01h45m38s-01h45m40s`) — *Mr. Esel, [hi.] Mr. Leborn,*
+- **Turn 86** (`01h45m43s-01h45m46s`) — *Dr. Renie, [yes.] Mr. Crave,*
+- **Turn 87** (`01h46m40s-01h46m51s`) — *Um, I I don't need to actually give you guys that information. Um, but I'm I'm wondering what Don't you guys have a staff report before this goes on?*
+- **Turn 88** (`01h47m08s-01h48m55s`) — *Uh members of the council, Charles Miller, for the record. Item number 12 is the test run for the business park loophole. Your own staff report for this item explicitly stated it is intended for data center uses and allo*
+- **Turn 89** (`01h48m58s-01h49m33s`) — *Mr. Miller, anybody else? I was just I was just uh going to mention that I have uh several different instances from uh multiple of your council uh staff there and multiple of your city staff. Um that that does indicate, *
+- **Turn 90** (`01h49m58s-01h51m03s`) — *Yes, it's true. Is anybody else uh able to corroborate that like like one of your city staff or any of the other council members? Um just wondering [you could ask chat GPT. I'm sure it could tell you.] Well, I'd prefer t*
+- **Turn 91** (`01h51m24s-01h51m29s`) — *Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading and I so move.*
+- **Turn 92** (`01h51m38s-01h53m40s`) — *in response to Mr. Miller, I did talk to the deputy director of DEEQ because I um wanted to ask about questions with the industrial sighting council. And um industrial sighting generally looks at impacts of a large devel*
+- **Turn 93** (`01h53m49s-01h53m52s`) — *Mayor Collins. [Yes.] Dr. Emmens.*
+- **Turn 94** (`01h53m52s-01h53m54s`) — *Mr. Esel. [Hi.] Mr. Leborn.*
+- **Turn 95** (`01h53m57s-01h54m00s`) — *Dr. Anie. [Yes.] Mr. Crave.*
+- **Turn 96** (`01h54m37s-01h57m30s`) — *Hi, Stacy Leech. Ward one. I came here tonight to ask you, Mr. mayor and the city council to vote no on annexation and the subsequent reasonzoning of even more of Laramie County land that would be used for data centers. *
+- **Turn 97** (`01h57m47s-01h57m56s`) — *the building of a meta data center. It's still a data center industry that has caused this bacteria to be in our*
+- **Turn 98** (`01h57m59s-01h58m01s`) — *Meta hadn't been wanting to build a data center.*
+- **Turn 99** (`01h58m04s-01h58m48s`) — *My question was it was not Meta that that caused this incident. It was a contractor. Is that true? What I'm reading in the newspaper is that it was an industrial user and then then that was verified to be meta the meta d*
+- **Turn 100** (`01h58m58s-01h59m06s`) — *I didn't say she. Sir, you're out of order. I just try to make sure that we're process*
+- **Turn 101** (`01h59m16s-02h02m02s`) — *Thank you. Good evening mayor and councel. My name is Anne Lucas and I represent House District 43 in the Wyoming legislature and the Sweetg Grass subdivision is right there in the smack middle of my house district. I me*
+- **Turn 102** (`02h02m04s-02h02m14s`) — *Um, this has uh Thank you, Representative Lucas. Just to clarify, was this a Sweetgrass neighborhood where you met with your constituents? Councilman Moody. It was*
+- **Turn 103** (`02h02m17s-02h09m42s`) — *Um, good evening. My name is Ben Frius. I'm a resident in Ward 3. Um, I've been a resident my whole life. Um, and I know it's not popular, but I am for the annexation. Although I am for this agonization, I do see concern*
+- **Turn 104** (`02h09m45s-02h12m13s`) — *Thank you. Um, Peggy Gates, Ward Three. Um, thank you for the opportunity to speak tonight. I live in the Sweetgrass neighborhood. My husband and I built a house there three years ago, and we intend for that to be our fo*
+- **Turn 105** (`02h12m49s-02h12m53s`) — *Okay. Will there be opportunity for participation from the public going forward?*
+- **Turn 106** (`02h13m13s-02h16m34s`) — *Okay. Thank you. I think we've seen um all around the country different communities um finding the ill effects of these data centers um after they've come in after their city councilmen have have rushed to bring them in *
+- **Turn 107** (`02h16m38s-02h22m15s`) — *Okay. Good evening, Mayor Collins and the members of the city council. My name is Robin Kelly. I'm in Ward three and I live near the proposed 3500 acre annexation area. I am here tonight to ask because um affect me, my h*
+- **Turn 108** (`02h23m02s-02h23m18s`) — *Okay. Um the other thing was you denied the $50 million mandate. Did you settle one that for asking for Microsoft to place when we asked for Microsoft to place a mandate and it was a suggested 50 million um that was comi*
+- **Turn 109** (`02h23m25s-02h23m43s`) — *it has you quoted in here as saying that would be extortion. That would be a dangerous precedent and equates to extortion. [I did say that.] That's what you said. What did did you accept any uh money for them to put in a*
+- **Turn 110** (`02h23m46s-02h23m53s`) — *Have you come to an agreement with them on what they should put aside for us as a community in case of emergencies?*
+- **Turn 111** (`02h23m55s-02h24m22s`) — *Have you um exempted them from providing one? No, ma'am. So, we're going to go ahead and give them everything they want, but we don't have this background yet. We have no surveys on the land, on the water, on the effects*
+- **Turn 112** (`02h25m18s-02h25m52s`) — *And and on that point as well, you did catch that and I'm grateful for the board of utilities for doing that. But you also withheld that information till the other vote went through. So you did not release that informati*
+- **Turn 113** (`02h25m56s-02h26m01s`) — *this is what we call politics though, is it not? No, I don't think so, ma'am. But I appreciate politics.*
+- **Turn 114** (`02h26m06s-02h26m55s`) — *Mr. Mayor, city council members, Brad Emmens, agent for the owners and applicants of this annex station. Um we do believe that the um uh application meets the criteria uh the owner of the land um would prefer uh to devel*
+- **Turn 115** (`02h26m59s-02h27m26s`) — *Uh thank you Mr. Mayor through you. Thank you sir. Have you had any meetings with the uh residents of Sweetgrass on this annexation? Mr. Mayor 3, we did not have a specific meeting with the uh Sweetgrass area. We did hav*
+- **Turn 116** (`02h27m29s-02h27m50s`) — *Thank you, Mr. Mayor. Thu, are you willing to have a meeting with the residents of Sweet Grass regarding this? Mr. Mayor Thu, I I cannot speak for Microsoft and the owners of the annexation, but I'd be happy to sit down *
+- **Turn 117** (`02h27m55s-02h29m32s`) — *my turn already. Good evening. I'm uh Todd Humans. I'm in W three. Um, I reside at the in the sweet grass. Um, I want to thank the city council for taking the time to uh hear my concerns. Um, I've worked previously as a *
+- **Turn 118** (`02h31m30s-02h31m43s`) — *mayor, through you? Yes, we do plan to have um additional public hearings. Um we actually have a representative from our community affairs team who can also speak to uh more specific timing and anticipated plans.*
+- **Turn 119** (`02h31m53s-02h32m21s`) — *Good evening, Mr. Mayor and Council. My name is Adonis and I'm with the Microsoft Data Center community affairs team. In the last month and a half, we have participated and hosted four separate events to engage external *
+- **Turn 120** (`02h32m39s-02h32m52s`) — *Yes, I do want to reinforce, Mr. mayor that we are extremely early in the process and so we are sharing all the information that we have to date and although we can't provide answers to all the questions that are out the*
+- **Turn 121** (`02h33m09s-02h34m29s`) — *uh through you. Uh in some of my conversations, we've heard that the the campus would have uh classrooms where high school graduates can go and uh learn how they could be programmers or other jobs at Microsoft. So the of*
+- **Turn 122** (`02h34m32s-02h34m58s`) — *Yep. Thank you, Mr. Mayor. through you. Thank you, ma'am. Just a question. So, you said you're the land management for Microsoft. Is it just for Wyoming or what are there other states that you're also doing it for? Um, m*
+- **Turn 123** (`02h35m00s-02h37m38s`) — *Thank you, ma'am. Sir, Ted Hanland. I live in Ward 2. I'm the chair of the Lar County Democratic Party and I'm a Democratic candidate for Senate District 5. I'm not opposed to data centers. I've been trying to figure out*
+- **Turn 124** (`02h38m19s-02h38m25s`) — *Thank you sir. So the the point is that's not something we have any control over though.*
+- **Turn 125** (`02h38m40s-02h38m50s`) — *Thank you, Mr. Mayor. Three. Uh, thank you, sir, for that. And I know especially, would you say that the anger and that this is a bipartisan issue?*
+- **Turn 126** (`02h39m05s-02h45m31s`) — *All right. Welcome, ma'am. Hello, I'm Terry Bell. I live in Ward One. Um, earlier in the meeting, Mr. Cagrave made a statement that just hit me as very disingenuous when he said, "We have no idea what the owner plans to *
+- **Turn 127** (`02h45m39s-02h48m28s`) — *Good evening, Mr. Mayor and Council. My name is Adonis Tri and I'm with the Microsoft Community Affairs team and I work alongside Lucas Downey. I would like to start by acknowledging everyone who's here this evening both*
+- **Turn 128** (`02h48m29s-02h49m12s`) — *yep. Thank you, Mr. Mayor. for you. Um, how many actual jobs, not indirectly, directly work for Microsoft are currently now in uh, Cheyenne and Larry County? Mr. Mayor, through you. Thank you for the question, council me*
+- **Turn 129** (`02h49m15s-02h55m03s`) — *ma'am. Welcome. Thank you, Danielle Cox. I am in the Microsoft area. I got one of those letters uh early and was stupid because I trusted my government was doing the best it would could for its residents. And Microsoft s*
+- **Turn 130** (`02h55m03s-02h55m27s`) — *thank you for your question. So, I will say that I cannot speak on behalf of that piece. Um, I am here as a community member first. However, we do have a team that could definitely answer your questions. Paul, Mr. Mayor,*
+- **Turn 131** (`02h57m27s-02h59m42s`) — *I I think we need to clarify that there has not been an annexation done of uh the Mr. Nisley's property. That has not been done at this point. So, I want to make sure that people understand that. [Ma'am, welcome.] Hello.*
+- **Turn 132** (`02h59m45s-03h01m39s`) — *Mary Goodwin, W three. Um, like most of the people here, I don't feel that my voice is going to be heard. So I want to quote Aaron Brockenwitch. Uh AI data centers risk are like the infamous contamination she held clean *
+- **Turn 133** (`03h01m42s-03h07m04s`) — *Good evening, city council and Cheyenne residents. My name is Jeff McPartland and I'm a CCTM for Microsoft. That means I'm a critical environment tech manager here in Cheyenne. I've been associated with Microsoft for sev*
+- **Turn 134** (`03h07m06s-03h07m46s`) — *Um through you to representative Singh, can you tell us what committees you serve on and uh where what you've been working on in relationship to promoting AI? Sure. Um Mr. Mayor, uh I'm actually after after this meeting *
+- **Turn 135** (`03h07m52s-03h10m38s`) — *Hello, Mayor Collins, city council. Thank you for having me. My name is Bailey Evans. I am a Cheyenne resident of W 3 and I run a program called G Beta Wyoming which is largely funded by Microsoft. I'm here today to offe*
+- **Turn 136** (`03h10m50s-03h13m10s`) — *Yes. My name is Kathy White. I live in Ward 3, which is and I live in the Sweetg Grass area. I am a native Wyoming knight. I was born here. I have lived in Wyoming most of my adult life. I came here tonight with the thou*
+- **Turn 137** (`03h13m13s-03h16m48s`) — *It's for you, Mr. Mayor. Thank you. Thank you for coming. Thank you for taking your time. Now, I hope you and the rest of the people in this room understand that Microsoft may not develop this property for 10 to 20 years*
+- **Turn 138** (`03h16m52s-03h17m03s`) — *Thank you, Mr. Mayor. Through you. Uh thank you, sir. So, I heard he said he had an agreement with um Microsoft and Meta. Were you guys aware of the uh February uh leakage?*
+- **Turn 139** (`03h17m07s-03h18m37s`) — *Thank you, Mr. Mayor. Mr. Russian, I I've seen you now at a number of these public hearings between you and and Miss Hail. Um, and I keep wondering why do you come to these? I mean, are you here in your sort of business *
+- **Turn 140** (`03h18m38s-03h19m03s`) — *We're the ones who get to interpret it and with the help of the uh uh city attorney, so we can read the statutes. My question is more from a policy standpoint and what your role is in economic development when you're try*
+- **Turn 141** (`03h19m46s-03h20m16s`) — *Councilman Seager, to answer your question, there are many pieces that go into securing a property whether you purchase it and then getting the proper entitlements and permitting. There are many things and back to the pu*
+- **Turn 142** (`03h20m36s-03h20m41s`) — *Councilman Cra, it'd be very unusual in my professional experience that they would proceed.*
+- **Turn 143** (`03h20m44s-03h21m32s`) — *Uh, Mayor Collins for you. One more question. Um we have heard um from one of our colleagues who threw out a number that there were going to be 70 of these data centers and I believe that leadeds was actually cited as th*
+- **Turn 144** (`03h21m37s-03h25m16s`) — *Yes, ma'am. Please. property in Ward One and I also live in the county. Uh I know we're not just talking about um Microsoft when we talk about this and the proposal that we have on front of us right now is number 13, but*
+- **Turn 145** (`03h25m20s-03h25m34s`) — *Okay, one one more quick thing. Somebody says um how pause the effect uh to pause a project, what's the effect? The question should be if we pause a project, what's the effect on the citizens?*
+- **Turn 146** (`03h25m37s-03h28m45s`) — *Mr. Gathering at K McAdams. I just have a couple of questions. Um, I know the oil and gas industry has strengthened its bonding requirements over time to reduce the chance of cleanup costs, things like that in the state *
+- **Turn 147** (`03h28m49s-03h32m33s`) — *Yes. Thank you. Heather Madrid, Ward One. Um, our regulations are awful. They're not sophisticated by any any wild stretch of the imagination. That's why they come here. Um, so okay. Um, also the lead's website is probab*
+- **Turn 148** (`03h32m39s-03h35m44s`) — *It's the biggest county in the state, and we want to keep it that way. There you go, buddy. Uh the story broke u July 8th. That's why you came forth with the information. It says Wyoming Titans. Well, just go away then. *
+- **Turn 149** (`03h35m55s-03h37m09s`) — *Through you, uh, since Emily discussed the legislature, so back in 2008, I'm serving on the revenue committee. I wanted to get rid of those exemptions. They passed over 50 exemptions. Only three findings in the tax refor*
+- **Turn 150** (`03h40m18s-03h43m23s`) — *Yeah, thank you. My name is Thomas White. Um, for those Microsoft people that are talking here, yes, you got a job here already. Yeah, we're not talking about you guys that have a job here. We're talking about the people*
+- **Turn 151** (`03h43m28s-03h45m08s`) — *Okay. My name is Donna Frostto, Ward One. Um, we come to these meetings all the time. We say the same things. Um, it just feels frustrating. You guys all get paid, workers get paid, whatever. Residents don't. We show up.*
+- **Turn 152** (`03h45m18s-03h45m22s`) — *Thanks. I uh I I would like to have you consider the fact*
+- **Turn 153** (`03h45m26s-03h45m27s`) — *My name is Alex Bowler.*
+- **Turn 154** (`03h48m07s-03h51m26s`) — *Good evening. My name is Lance Gold, fellow Cheyenne resident. 13 years ago, I packed up my family of six kids and moved here to Cheyenne to work for Microsoft. Um 13 years ago when I was here I I moved from Utah larger *
+- **Turn 155** (`03h51m29s-03h58m56s`) — *Uh I'm Al Gates. I'm in Ward 3. I'm a Sweetg Grass R uh resident. Um I just like to make a quick comment about planning. U the city has two huge development areas, Sweetg Grass and this new Microsoft area. They are right*
+- **Turn 156** (`04h14m04s-04h17m00s`) — *Yeah. David Nicely 200 Wshide. Um, in the interest of uh rebuilding trust uh between the community and the city council, um I would like to see a comprehensive list of all the NDAs that the Cheyenne leads the economic de*
+- **Turn 157** (`04h17m32s-04h17m37s`) — *But you had one with Meta previously. [No, I did not.] It came through leads.*
+- **Turn 158** (`04h17m40s-04h17m44s`) — *The Cowboy State Dailies report in 2024 was wrong.*
+- **Turn 159** (`04h18m44s-04h19m01s`) — *I think that I think all my colleagues would probably be the same way. Mr. Mayor, [yes.] Could we to help Mr. nicely out. If any of us has signed an NDA, will you please raise your hands?*
+- **Turn 160** (`04h19m03s-04h19m29s`) — *Okay, that's great. Um, and and then the next question would be, do you all promise to tell us everything you know immediately when you know it that might affect us? As in in a job interview, you ask the question, are th*
+- **Turn 161** (`04h25m46s-04h30m42s`) — *Mayor Collins through you. Um Bryce, my understanding is that this has now become our standard with all data centers is that for discharge water that the water will be discharged into t a tank and the water is then teste*
+- **Turn 162** (`04h30m43s-04h32m31s`) — *thank you. Thank you, sir. I'm still curious why it took this long. Actually, Congresswoman Hegman, future Senator Hegman, actually said Wyoming residents have the right, this is from her, to be informed as soon as the c*
+- **Turn 163** (`04h32m31s-04h36m40s`) — *So, it's not that it's unheard of. It's just not something that's common. It really likes copper pipes. So when it was in the vessel that it was in, it took to the pipes really well. Um, yeah, really like those. Um, but *
+- **Turn 164** (`04h36m56s-04h36m57s`) — *This is only my second time. Thank you.*
+- **Turn 165** (`04h36m59s-04h41m34s`) — *Thank you. And I'll notice I've got about half a minute already taken up on this. For our community, slow down. Make a plan that includes all the data centers for not just the city, but also for what's going on in the co*
+- **Turn 166** (`04h41m39s-04h45m39s`) — *Can you do it quickly, please? So, uh, I appreciate you guys' clarification on the fact that there isn't NDAs and that we've kind of gotten that out of the way. Um, I I did hear through the grapevine. Um, Mr. Mayor, that*
+- **Turn 167** (`04h45m49s-04h49m02s`) — *Hello. Good evening. Kathy Sigliano, Ward 3. Um, I just wanted to stay on here long enough to oppose uh this annexation. I'm sure someone is doing tally marks on for and against. Um, I also just wanted to bring up a reas*
+- **Turn 168** (`04h49m08s-04h52m05s`) — *We can hear you. Mayor Collins, members of the city council, and city attorney Brody for the permanent administrative record. My name is Charles Miller, I'm stepping to the microphone on item 13 to issue a formal constru*
+- **Turn 169** (`04h52m23s-04h52m29s`) — *Mr. Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading and I so move.*
+- **Turn 170** (`04h52m45s-04h53m14s`) — *Okay. So, uh for the public to know, it's on the second page of the ordinance. So under section five of the ordinance, it says that this ordinance shall be enforced in effect upon its publication. I'd like to cross out u*
+- **Turn 171** (`04h53m59s-04h54m22s`) — *Uh, Mayor Collins, members of the city council, uh, Mayor Through you, I'm just wondering if, uh, I might be able to ask a question and then have you pause my time. Uh, what is what is the desired purpose here for this? *
+- **Turn 172** (`04h54m27s-04h55m01s`) — *Thank you, Mr. Mayor. A lot of people have been asking for us to slow down and pause. This is six months. That's why I chose that. [Mr. Miller.] Um Okay. And so slowing down and pausing uh what is able to take uh what wh*
+- **Turn 173** (`04h55m04s-04h55m30s`) — *um but then I had another one for Mr. Moody. Um, my research indicates that Mr. Moody was part of the board of adjustment. Um, and that right before he was uh elected for this seat. I'm wondering if he has uh any anythin*
+- **Turn 174** (`04h55m41s-04h55m48s`) — *Well, maybe I could start talking about the meta contamination considering you just allowed other people to go quite into.*
+- **Turn 175** (`04h55m53s-04h56m07s`) — *Um, I just urge you guys to to vote no on the entire thing until you can get more information in regards to how it's going to affect everybody. Thanks. Jennifer, do you have anyone else?*
+- **Turn 176** (`04h56m11s-04h56m37s`) — *Hi, Kathy Sigliano. W three. Um, I guess I would be opposed to um Councilman Moody's amendment simply because I think if he's going to propose any kind of um delay, it should be after the legislative session so that the *
+- **Turn 177** (`04h56m43s-04h59m30s`) — *Heather Madrid, Ward One. I I feel like I have to get up and say that I support this because I don't want my silence to be mistaken as that I don't support this. And I think the purpose would be there would be different *
+- **Turn 178** (`05h00m38s-05h02m31s`) — *Mr. Mayor, thank you through you. Um, Mr. Moody's brought a motion that I I actually brought in front of the public service committee at their last meeting. Um, the original motion said two things. Um, delay the effectiv*
+- **Turn 179** (`05h02m41s-05h02m53s`) — *other than what's going to be achieved within that six months time what information is going to be brought forward [do you want to answer that Mr.] I was asking for the maker of the motion.*
+- **Turn 180** (`05h02m55s-05h04m08s`) — *All right. Thank you, Mr. Mayor. Through you again, as we hear from our constituents is to give them time. It also gives Microsoft time, too, to have some of these open houses that they've had because it was held near Me*
+- **Turn 181** (`05h04m09s-05h12m07s`) — *Mr. Mayor, thank you through you. Um well to Dr. Ren's question. Um, this is going to be part of my closing argument, but I'll make it now. What could we do? Well, we could do a lot of things. We could make changes or st*
+- **Turn 182** (`05h12m47s-05h15m24s`) — *First of all, I recall my first motion, which actually just postponed this. And remember, we postponed the Cox edition on this crazy mausoleum issue. Something totally out of left field. We postpone that for four months.*
+- **Turn 183** (`05h16m10s-05h16m34s`) — *Point of order, Mr. Mayor. Um, I need our attorney. Again, by practice in past attorneys recommendations, we can only postpone for a two-eek period unless we somehow lay it back to a committee. Um, so I guess if we're go*
+- **Turn 184** (`05h17m14s-05h17m25s`) — *Mr. Mayor. I can read the motion. I move to recommmit um this until January 25th, 2027.*
+- **Turn 185** (`05h17m56s-05h18m07s`) — *Okay. Mr. Mayor, I move to uh rec recommmit this to the public services committee to January 18th, 2027.*
+- **Turn 186** (`05h18m35s-05h19m45s`) — *Elgates W three. Strongly support that motion. For all the reasons we've been talking about, there needs to be time to talk about how SweetGrass interacts with this new business park to look at all of the impacts that Mr*
+- **Turn 187** (`05h20m57s-05h21m37s`) — *McAdams. I'm sorry. I'm just thinking I like the idea of postponement. I love that. You know, I don't think this would even be brought up if it we trusted that the next vote would be no to annexation. So, I guess I'm loo*
+- **Turn 188** (`05h21m46s-05h23m03s`) — *Yeah, those are minor requirements now that I'm seeing with these data centers and they're just so new. That's why I'm looking at this postponement and I would strongly recommend no until we get some idea of what exactly*
+- **Turn 189** (`05h24m04s-05h29m27s`) — *Peggy Gates, Ward Three. Um, what I'm not clear on is what rep legal representation does do the citizens have in this. And so if that time can allow something legally binding that protects our interests, I'm all for it. *
+- **Turn 190** (`05h29m33s-05h32m31s`) — *All right. Mayor Collins, members of the city council, and city attorney Brony for the permanent administrative record. My name is Charles Miller. Um, I'm stepping to the microphone uh right now to do something that migh*
+- **Turn 191** (`05h32m40s-05h34m40s`) — *You're right. Go ahead. I think this speaks to this entire process, our entire discussion. It has gotten to the point of some sort of personalitydriven uh and interest driven discussion that really is not helpful. a lot *
+- **Turn 192** (`05h34m46s-05h35m52s`) — *Hi. So, this is actually Nicole Little. Thank you very much. Uh the Ward One, I just wanted to call in with support for the movement to push back until January of 2027. um just giving us additional time to make sure that*
+- **Turn 193** (`05h36m00s-05h38m13s`) — *Yes. Donna Dundan, Ward One, I want to commend the motion to move this. I thank you very much. Um I also had a question. Um, you guys said, "What difference does it make?" Well, if it's not going to make a difference, wh*
+- **Turn 194** (`05h38m55s-05h40m31s`) — *Thank you, Mr. Mayor. Um, I'm going to be a no vote for the reason that I think the things that Councilman Wolf talked about are important, but it's not either or. There's no reason. We can't continue to move forward, bu*
+- **Turn 195** (`05h40m34s-05h44m02s`) — *Thank you, Mr. Mayor. through you just in response to these two comments. Neither of them are very complimentary of the council. They all kind of assume that we'll do this and twiddle our thumbs for six months and then w*
+- **Turn 196** (`05h44m04s-05h44m24s`) — *ma'am. Sir, that is that is not my experience. So, um I think that those of us that are voting the way we are are do believe that we are voting in the best interest of our constituents. Um just because we don't agree doe*
+- **Turn 197** (`05h46m13s-05h49m02s`) — *Mr. Mayor, I will go through that. So the area in question um would normally develop should it develop with development would be with water uh wells and septic systems as opposed to water and sewer which would punch hole*
+- **Turn 198** (`05h49m13s-05h49m54s`) — *Uh yes. So, this area is contiguous to city limits. Um I know that's one later down on the list, but it's 45.6% contiguous. Um so nearly 50% of that uh border is contiguous to city limits. That makes it natural geographi*
+- **Turn 199** (`05h50m08s-05h51m05s`) — *Yes. So the question here is um historically it would be difficult to develop this area due to extension of water and sewer infrastructure. However, the applicant has met with the board of public utilities and I'm pretty*
+- **Turn 200** (`05h51m46s-05h52m00s`) — *Yes, we sent those out prior to the public hearing. Um 20 business days more than 20 business days ahead of time. Um we had uh confirmation of receipt of those certified mailing and then we also sent the neighbor mailing*
+- **Turn 201** (`05h52m18s-05h54m53s`) — *Mayor Collins to you. Um I am going to be a yes vote tonight for this and there are several reasons why. First and foremost, um I live and work in Laramie County and in Cheyenne and I did grow up here as well. Um my futu*
+- **Turn 202** (`05h55m04s-05h55m29s`) — *So, my next Thank you, Mr. Mayor. My next my next question is this. Um, and I and I was asked this question earlier tonight. I think it's a great question. Can you or someone um one of your colleagues provide information*
+- **Turn 203** (`05h55m31s-05h56m34s`) — *Absolutely. Um so internally, yes, there are servers and other um technology that essentially store cloud infrastructure. So, think hospitals, businesses, um what you do on your phones on a day-to-day basis, calling 911,*
+- **Turn 204** (`05h56m35s-05h58m27s`) — *Um, so, so here we have a transaction that's been completed legally. And so um you know I think uh property rights are implicated whenever government action uh affects a property owner whom we know who owns the property *
+- **Turn 205** (`05h58m31s-06h01m51s`) — *Dr. Ems? I don't care which one of you. One of you go. The other one will go second. Thank you. Uh, Mr. Mayor, I'm going to be voting for this, too. And I was really hoping that more people would be here because to hear *
+- **Turn 206** (`06h01m52s-06h12m18s`) — *So, Mr. Emmens, I know you had referred to this early on and and I know some people missed it because they asked a question in regard to what First of all, the location of the Highlands data center is back to the to the *
+- **Turn 207** (`06h12m19s-06h33m54s`) — *Thank you, Mr. Mayor. The hour is late, but this decision is uh major. And the point I want to make uh is that there is sentiment here on the council and in the community that believes that a more thorough analysis and u*
+- **Turn 208** (`06h33m56s-06h34m22s`) — *Real quick, thank you again everybody for public comment, but I did want to bring this up. If you actually look at the documentation, the applicant is not Microsoft, nor are Microsoft yet. We heard Microsoft actually now*
+- **Turn 209** (`06h34m36s-06h34m40s`) — *Dr. Aldrich? Yes, Mayor Collins. [Yes,] Dr. Emmens.*
+- **Turn 210** (`06h34m40s-06h34m43s`) — *Mr. Esel. [Hi,] Mr. Leborn.*
+- **Turn 211** (`06h34m44s-06h34m47s`) — *Mr. Moody. [No,] Dr. Renie.*
+- **Turn 212** (`06h35m45s-06h36m25s`) — *This is a failure of our processes, Mr. Mayor. It is really just such an imposition both on all of these people, and all the people who are we're not even we we've still got hours to go. We've got the Reed annexation tha*
+- **Turn 213** (`06h37m10s-06h37m34s`) — *Mr. Miller, you can go ahead. Okay. Uh can you hear me? Yes. Uh just one moment here. This is number 14. Is that correct?*
+- **Turn 214** (`06h37m49s-06h40m08s`) — *Yes, Mr. Miller. Um, Mayor Collins, members of the city council, Charles Miller for the permanent administrative record. I'm stepping to the microphone on item 14 to issue a formal constructed notice regarding the proced*
+
+### `Speaker_03_Voice_Cluster_01` (59 turns)
+- **Turn 215** (`06h41m12s-06h41m59s`) — *Shay, you should be able to unmute yourself. Okay. Can you hear me? [Shay, we can hear you.] Hi. Um, sorry, Shay. Five forward two. I had to leave because I was upset and I cry when I'm upset. Um, I guess my question now*
+- **Turn 216** (`06h42m04s-06h42m09s`) — *No, you did not. You said twice before earlier in the evening that it had not.*
+- **Turn 217** (`06h42m19s-06h43m26s`) — *Okay. Wow. I didn't hear that. But my my concern is that you are reszoning and annexing in one night. Now you aren't giving the citizens the time that we asked for and that Mr. Moody asked for or that Mr. You know, Wolf *
+- **Turn 218** (`06h43m32s-06h43m38s`) — *Mr. Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading and I so move.*
+- **Turn 219** (`06h43m55s-06h43m58s`) — *Mayor Collins. [Yes.] Dr. Emmens.*
+- **Turn 220** (`06h43m58s-06h44m01s`) — *Mr. Escapel. [Hi.] Mr. Leborn.*
+- **Turn 221** (`06h44m02s-06h44m05s`) — *Mr. Moody. [No.] Dr. Renie,*
+- **Turn 222** (`06h44m50s-06h46m03s`) — *Hi Al Gates Ward three still awake. Um, I'm I'm comforted about the set aside of the 500 acres that was discussed uh with the whole with the whole deal. That's that's great. That talks about building a buffer uh between *
+- **Turn 223** (`06h46m27s-06h46m49s`) — *All right. Um, Mayor Collins, members of the city council for the permanent administrative record. My name is Charles Miller. Um, I'm here to submit a formal objection to the proposed reasonzoning of the 3500 acre Highla*
+- **Turn 224** (`06h46m53s-06h49m18s`) — *Oh, okay. Um, well, the of that many acres, uh, devel Highlands development from agricultural to business park. This body cannot legally approve a business park designation when the project's actual operational footprint*
+- **Turn 225** (`06h49m29s-06h49m37s`) — *Mr. Mayor, the recommendation oop, sorry, Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading, and I so move.*
+- **Turn 226** (`06h49m55s-06h49m58s`) — *Mayor Collins, [yes.] Dr. Emmens,*
+- **Turn 227** (`06h49m58s-06h50m01s`) — *Mr. Esel, [I.] Mr. Leborn,*
+- **Turn 228** (`06h50m45s-06h51m04s`) — *Uh, mayor, city council members, just because this is a new location, um, very similar items, but wanted to be come up as the agent for the applicant and owners on this project and be happy to answer any questions that h*
+- **Turn 229** (`06h51m27s-06h51m49s`) — *Good morning. [Let me begin.] Let me begin by thanking you, Mr. Mayor and members of the city council for your public service, your gem de demonstration of joblike patience during these meetings and willingness to suffer*
+- **Turn 230** (`06h52m04s-06h54m13s`) — *This property has been in the Reed family for four generations now and fell to the stewardship of my generation in the 1980s. For over 40 years now, we have endeavored to sell the property, always giving preference to th*
+- **Turn 231** (`06h54m26s-06h57m18s`) — *Oh, all right. But do you hear me? Just joking. Um, Mayor Collins, members of the city council, and city attorney Brody, Charles Miller for the permanent administrative record. Um, just for clarification, this is item nu*
+- **Turn 232** (`06h57m20s-06h58m23s`) — *sir? speaking for myself again, but I can I want to say that please support this. Please vote. Uh, yes. When I get to meet with students and people who are trying to change careers, change their lives, people who are in *
+- **Turn 233** (`06h58m35s-06h58m40s`) — *Mr. Mr. Mayor, the recommendation of the public services committee is to approve on third and final reading and I so move.*
+- **Turn 234** (`06h58m56s-06h58m59s`) — *Mr. Moody? [No.] Dr. Renie?*
+- **Turn 235** (`06h59m04s-06h59m11s`) — *Hi. Dr. Aldrich, yes. Mayor Collins, [yes.] Dr. Emmens, yes. Mr. Escoel,*
+- **Turn 236** (`06h59m26s-07h00m05s`) — *We'll refer this item to the public services committee. Number 18, ordinance, first reading, amending the official zoning map of the city of Cheyenne, establishing the zoning classification of BP Business Park for land a*
+- **Turn 237** (`07h00m24s-07h00m24s`) — *can you hear me?*
+- **Turn 238** (`07h00m26s-07h02m56s`) — *Mayor Collins, members of the council, Charles Miller for the permanent administrative record. Um, this is in regards to items 19 uh and 20 to place a formal constructive notice. uh in regards to placing a formal constru*
+- **Turn 239** (`07h03m30s-07h05m01s`) — *Okay, cool. Things get disconnected through technology. Isn't it fun restarting things? Anyway, what I want to say is as I've gone through things with people talking about their addresses and stuff, you are actively decr*
+- **Turn 240** (`07h05m09s-07h05m13s`) — *Mr. Mr. Mayor, the recommendation of the public services committee is to adopt and I so move.*
+- **Turn 241** (`07h05m25s-07h07m00s`) — *Why do we have to do this? I mean, does the UDC or something else require us to actually overrule the planning commission? Mr. Mayor, isn't it? State statute requires a quorum of the body, which is seven. So, state statu*
+- **Turn 242** (`07h07m07s-07h07m29s`) — *Mayor, members of council, under state statute, the governing body um is required to overrule the planning commission uh due to those reasons to approve that land use plan amendment. Thank you. Did that help, Mol? Uh sup*
+- **Turn 243** (`07h07m32s-07h07m56s`) — *Mayor through you to Councilman Wolf. Um you can recognize that they considered the item and they're unable to um obtain that majority vote of the total membership of the commission. Um I um I need to ask the staff real *
+- **Turn 244** (`07h08m34s-07h09m07s`) — *May I see the hands of the nose? Uh Mr. Wolf, Minister Moody, and Mr. Lelay. Next item is number 20 on page four. Resolution amending the future land use map of plan Cheyenne. Changing the land use designation from agric*
+- **Turn 245** (`07h09m16s-07h09m21s`) — *Mr. Mayor, the recommendation of the public services committee is to adopt an ISO move.*
+- **Turn 246** (`07h09m28s-07h09m58s`) — *I just um I want to make sure that I understand this because we just had the Gates family who asked this question before they left. Um, this is the property that we had just given the A designation to, the 400 some acres*
+- **Turn 247** (`07h11m30s-07h13m46s`) — *Um, I uh I'm not sure exactly what what happened here, the Charles Miller, for the record, but uh but I had my hand up for the previous item to to comment on. Um that was pretty important deal there. Uh so I don't know. *
+- **Turn 248** (`07h13m56s-07h14m16s`) — *Those opposed. The final plat is approved. lease agreement between the city of Cheyenne and First and Union Apartments LP for 8.37 acres of land at the northwest corner of Converse Avenue and Carlson Street.*
+- **Turn 249** (`07h14m44s-07h15m08s`) — *All right. Uh, so was this also p pulled from the consent agenda? [It was not.] Oh, okay. Um, Mayor Collins, members of the city council, Charles Miller. Um, do do you guys have any other items that were pulled from the *
+- **Turn 250** (`07h17m13s-07h17m34s`) — *Mr. Mr. Mayor, the recommendation of the finance committee is to approve in an amount of 400 $4,521.64 per month for the term of 50 years. And I so move [seconded by Mr. Wolf.] Mr. Mayor, I move to amend by substitute da*
+- **Turn 251** (`07h18m03s-07h18m09s`) — *Mr. Miller. Yeah. Could you um could could you go ahead and and*
+- **Turn 252** (`07h18m12s-07h18m40s`) — *Yep. Charles Miller, for the record. Uh, sorry about that. Uh, uh, council members, uh, Mr. Mayor, would you possibly be able to, instead of breezing past that, uh, description of the amendment, would you be able to offi*
+- **Turn 253** (`07h18m44s-07h19m41s`) — *Yes, sir. A substitute is nonsubstantious substantive in nature and corrects formatting and typographical errors. It also fills in information that was inadvertently omitted from the original draft, including one, the na*
+- **Turn 254** (`07h19m45s-07h20m25s`) — *Um, okay. So, so h how come Okay. confused as to why uh you guys aren't able to to read the the actual legal text. Mr. Miller, the thing is I don't know 12 15 pages long as you know. Um so we've just told you what was in*
+- **Turn 255** (`07h20m27s-07h21m09s`) — *Um well then I'm going to have to say that this is a severe procedural and due process violation. Um you've just admitted that neither the public nor the permanent administrative record has been provided with the actual *
+- **Turn 256** (`07h22m33s-07h23m39s`) — *Uh Mayor Collins through you to the governing body. Uh members of the city council, Shine Firefires Local 279 is allowing this version of the collective lab labor agreement to move forward in the best interest of both pa*
+- **Turn 257** (`07h23m53s-07h24m40s`) — *Can you hear? Mayor Collins, members of the city council, Charles Miller for the permanent administrative record. Um, I'm stepping to the microphone on agenda item 26B, the 2026 2027 collective labor agreement between th*
+- **Turn 258** (`07h24m46s-07h25m57s`) — *Okay. Okay. So, now um now on item 20, it's it's it's definitely Germaine here. Uh the Wyoming Industrial Sighting Act exists for one reason, and it's to assess mandatory impact fees on multi-billion dollar industrial de*
+- **Turn 259** (`07h26m02s-07h26m07s`) — *Mr. Mayor, the recommendation of the finance committee is to approve and I so move. Second.*
+- **Turn 260** (`07h26m10s-07h26m27s`) — *I move to amend section 21 classification of employment and basic wages subsection EMS pay to strike 97 cents and read 77 cents for EMT basic for shift 40hour personnel.*
+- **Turn 261** (`07h27m04s-07h27m14s`) — *I have an amendment to remove the footnote in the email. It's highly unusual to have a email attached to a binding labor contract.*
+- **Turn 262** (`07h29m27s-07h30m42s`) — *Mr. Mayor, I I don't uh disagree with you. I just feel that it should have been part of the collective bargaining and in the contract, not in a footnote. [Dr. Aldridge,] Mayor Collins, uh through you, I I agree. I'm not *
+- **Turn 263** (`07h31m24s-07h31m43s`) — *Next item is number 27D on page six. for a contract between the city of Cheyenne and Legacy Construction Group for the Christensen Road Detention erosion mitigation project.*
+- **Turn 264** (`07h32m30s-07h32m42s`) — *Oh, um, and um I guess, uh, I don't really have anything on this one, so just wondering if you guys could provide more details.*
+- **Turn 265** (`07h32m48s-07h32m56s`) — *Mr. Mr. Mayor, the recommendation of the finance committee is to accept the bid in the amount not to exceed $314,950.*
+- **Turn 266** (`07h33m01s-07h33m08s`) — *Mr. Mayor. I I move to postpone until July 27th 26 meeting of the governing body.*
+- **Turn 267** (`07h33m37s-07h33m38s`) — *can you hear me?*
+- **Turn 268** (`07h33m55s-07h34m18s`) — *No, sir. We're on the motion to postpone now. to talk to the railroad. Is that correct? I believe that's correct, sir. And so what exactly uh do you guys need to I'm just wondering what what do you guys need to talk to t*
+- **Turn 269** (`07h34m42s-07h34m46s`) — *Oh, and uh which which railroad is it?*
+- **Turn 270** (`07h35m19s-07h35m32s`) — *Next item is number 28A on page eight. community action of Laram County Board.*
+- **Turn 271** (`07h36m14s-07h42m09s`) — *Yes. mayor, members of the council, Charles Miller. Okay, here we go. Um, this is for the permanent administrative record. Um, this is the for the voucher report. Um, and I'm here to perform a systemic audit of tonight's*
+- **Turn 272** (`07h42m18s-07h42m40s`) — *Mayor Collins for you. I just wanted to um remind everyone, anybody that's still awake that we will be having council and coffee this Saturday on the 18th of July from 9 to 11 at Dosbog in Ward 3. Um, even though there i*
+- **Turn 273** (`07h42m44s-07h43m41s`) — *Thank you, sir. Um, I just want to note uh that um we ought to thank our city engineer who is I mean people ask, you know, who really controls the city? Well, I think in the summertime, Mr. Cobb controls the city. Uh, an*
+
+### `Speaker_04_Voice_Cluster_04` (193 turns)
+- **Turn 01** (`00h02m28s-00h02m30s`) — *present. [Mr. Crave,] present.*
+- **Turn 02** (`00h02m37s-00h02m40s`) — *present. [Mr. Esbel] present.*
+- **Turn 03** (`00h14m07s-00h14m13s`) — *So move. Is there another concurrence?*
+- **Turn 04** (`00h18m31s-00h18m34s`) — *Thank you, Connor. Any questions from staff? Dr. Aldridge.*
+- **Turn 05** (`00h20m54s-00h21m01s`) — *Can ask the applicant. Mr. Emmens,*
+- **Turn 06** (`00h21m35s-00h22m04s`) — *Um wait a second. Can we uh we need to get our our threeminute clock started here and now that the map so give me just a second so Connor can can do that. when you come up to identify yourself if you could let us know wh*
+- **Turn 07** (`00h22m41s-00h22m46s`) — *Anybody else would like to speak this evening? Miss Madrid, welcome.*
+- **Turn 08** (`00h23m57s-00h23m58s`) — *Mr. Secret, if you want to answer.*
+- **Turn 09** (`00h28m17s-00h28m31s`) — *Okay. I'm not going to anymore. Thank you, Heather.*
+- **Turn 10** (`00h29m01s-00h29m02s`) — *No, continuous.*
+- **Turn 11** (`00h33m10s-00h33m11s`) — *All of*
+- **Turn 12** (`00h33m23s-00h33m37s`) — *Okay. Okay. Thank you very much for being here this evening. Anyone else on this public hearing? the public hearing has been met and we'll go on to the next item.*
+- **Turn 13** (`00h33m43s-00h33m45s`) — *Go ahead. I'll let you speak.*
+- **Turn 14** (`00h37m16s-00h37m19s`) — *Mr. Miller, thank you,*
+- **Turn 15** (`00h38m22s-00h38m28s`) — *Thank you for being here. All right. Anybody else? Oh, thank you, ma'am. I didn't see you over there.*
+- **Turn 16** (`00h38m31s-00h39m16s`) — *Welcome. And, um, how much acreage is Cheyenne, the square miles, but heard. They googled 20,000. Okay. So, you're looking at 4,000 being added on. Okay. um how much was added on*
+- **Turn 17** (`00h42m27s-00h42m33s`) — *Thank you, ma'am. How you doing?*
+- **Turn 18** (`00h44m16s-00h44m18s`) — *I. [Mr. Lebornne,] I.*
+- **Turn 19** (`00h44m21s-00h44m23s`) — *yes. [Mr. Crave,] yes.*
+- **Turn 20** (`00h44m25s-00h44m27s`) — *hi. [Dr. Aldrich,] yes.*
+- **Turn 21** (`00h45m37s-00h45m40s`) — *I believe so.*
+- **Turn 22** (`00h45m59s-00h46m02s`) — *I believe so.*
+- **Turn 23** (`00h48m07s-00h48m11s`) — *Thank you.*
+- **Turn 24** (`00h49m58s-00h50m03s`) — *Yep. Okay. Thank you,*
+- **Turn 25** (`00h53m11s-00h53m15s`) — *what's that? Order, please.*
+- **Turn 26** (`00h55m06s-00h55m07s`) — *It's so much better. Thank you.*
+- **Turn 27** (`00h56m50s-00h57m03s`) — *it is. Anyone else want to speak on this uh this zone change for the 2.69 ma'am.*
+- **Turn 28** (`01h01m20s-01h01m37s`) — *Thank you. Who do you have? Uh, Mr. Miller, you can go ahead. Has already spoken on this issue. Has he already spoken on this issue?*
+- **Turn 29** (`01h05m21s-01h05m26s`) — *Yep. Anybody else?*
+- **Turn 30** (`01h05m31s-01h06m11s`) — *Chris, welcome ready. Chris, can you unmute yourself, please? in the audience or online? go to Dr. Aldridge for a motion.*
+- **Turn 31** (`01h06m18s-01h06m21s`) — *Seconded by Dr. Emmens.*
+- **Turn 32** (`01h06m27s-01h06m29s`) — *Yes, ma'am.*
+- **Turn 33** (`01h07m24s-01h07m26s`) — *Mr. Escoel.*
+- **Turn 34** (`01h08m07s-01h08m11s`) — *Dr. Emmens, yes. [Mr. Esel,] hi.*
+- **Turn 35** (`01h08m14s-01h08m16s`) — *hi. [Dr. Renie,] yes.*
+- **Turn 36** (`01h08m20s-01h08m22s`) — *hi. [Dr. Aldrich,] yes.*
+- **Turn 37** (`01h09m56s-01h09m58s`) — *Mr. Nicely,*
+- **Turn 38** (`01h11m55s-01h11m58s`) — *Mr. Nyley, thank you. Your time's up. Thank you.*
+- **Turn 39** (`01h16m14s-01h16m18s`) — *Yep. Kathy Sigaliano, you can go ahead.*
+- **Turn 40** (`01h17m50s-01h17m59s`) — *Understood. Thank you. Anyone else? Jennifer.*
+- **Turn 41** (`01h20m30s-01h20m34s`) — *I have no idea. I'm not a I don't know.*
+- **Turn 42** (`01h20m40s-01h20m42s`) — *She's She's coming.*
+- **Turn 43** (`01h21m03s-01h21m15s`) — *Thank you. Mr. Miller, you can go ahead.*
+- **Turn 44** (`01h21m28s-01h21m30s`) — *Yes, sir, it is.*
+- **Turn 45** (`01h23m57s-01h24m03s`) — *Good evening, Sawyer. [Can you guys hear me?] We can hear you, sir. Thank you.*
+- **Turn 46** (`01h25m18s-01h25m19s`) — *annexation. Mayor.*
+- **Turn 47** (`01h29m32s-01h29m35s`) — *Mr. Wolf,*
+- **Turn 48** (`01h35m03s-01h35m05s`) — *Mr. Escoel,*
+- **Turn 49** (`01h35m25s-01h35m34s`) — *Anybody else on the annexation of the 20 6.29 acres? Mr. Yes, Mr. West.*
+- **Turn 50** (`01h36m08s-01h36m14s`) — *Anyone else? Madame Clerk, would you take the vote, please? [Mayor Collins,] yes.*
+- **Turn 51** (`01h36m17s-01h36m22s`) — *I. [Mr. Leborn,] hi. Mr. Moody,*
+- **Turn 52** (`01h36m24s-01h36m26s`) — *yes. [Mr. White,] yes.*
+- **Turn 53** (`01h36m29s-01h36m30s`) — *Yes.*
+- **Turn 54** (`01h37m18s-01h37m23s`) — *Mr. Miller, you can go ahead. Can you hear me?*
+- **Turn 55** (`01h39m44s-01h40m00s`) — *Anybody else? Ma'am, did you want to come forward? the changing of the zone for 26.69 or 69 26.29 acres. Welcome.*
+- **Turn 56** (`01h41m55s-01h41m58s`) — *clap for your chief of staff. Surely we can clap for her.*
+- **Turn 57** (`01h42m01s-01h42m05s`) — *With your approval, Mr. Nicely. Please sit down. Thank you.*
+- **Turn 58** (`01h45m40s-01h45m43s`) — *yes. [Mr. Moody,] yes.*
+- **Turn 59** (`01h46m27s-01h46m30s`) — *Mr. Miller, you can go ahead.*
+- **Turn 60** (`01h46m51s-01h46m59s`) — *Nope. Yes.*
+- **Turn 61** (`01h48m55s-01h48m58s`) — *Anybody else? Uh I*
+- **Turn 62** (`01h51m10s-01h51m24s`) — *No, ma'am. That's correct. Okay. Thank you. Anybody else on this uh changing of the zone district? May I have a motion? Dr. Aldrich.*
+- **Turn 63** (`01h51m36s-01h51m38s`) — *Dr. Rainey,*
+- **Turn 64** (`01h53m40s-01h53m44s`) — *Anybody else in the governing body?*
+- **Turn 65** (`01h53m47s-01h53m49s`) — *Hi. [Dr. Aldrich.] Yes.*
+- **Turn 66** (`01h53m54s-01h53m57s`) — *Hi. [Mr. Moody.] No.*
+- **Turn 67** (`01h54m00s-01h54m02s`) — *Yes. [Mr. White.] Yes.*
+- **Turn 68** (`01h54m15s-01h54m37s`) — *All right. This is an owner initiated annexation of 3,459.99 acres for future data center development. anybody wants to speak to this development. Yes, ma'am.*
+- **Turn 69** (`01h57m30s-01h57m38s`) — *Thank you. Can I ma'am? Miss Leech. Miss Leech, I have a question, please. Sure.*
+- **Turn 70** (`01h58m48s-01h58m56s`) — *Okay, we'll bring I'll I'll ask BOP when we're done. Okay,*
+- **Turn 71** (`01h59m06s-01h59m16s`) — *Mr. Nicely please. on please.*
+- **Turn 72** (`02h02m02s-02h02m04s`) — *Mr. Mayor. Quick. Yeah.*
+- **Turn 73** (`02h02m14s-02h02m17s`) — *Thank you, sir. Welcome.*
+- **Turn 74** (`02h09m42s-02h09m45s`) — *Welcome, ma'am. Welcome.*
+- **Turn 75** (`02h16m34s-02h16m38s`) — *Yeah. Welcome.*
+- **Turn 76** (`02h22m21s-02h22m25s`) — *you stop my clock. I'll add the time back. Okay.*
+- **Turn 77** (`02h26m01s-02h26m06s`) — *I appreciate you being here this evening. [Okay. Thank you,] Mr. Emmens.*
+- **Turn 78** (`02h27m26s-02h27m29s`) — *Follow Mr. Mayor. Yes, sir.*
+- **Turn 79** (`02h27m50s-02h27m54s`) — *Thank you, sir. Welcome.*
+- **Turn 80** (`02h29m32s-02h29m36s`) — *Thank you, sir. Welcome.*
+- **Turn 81** (`02h34m29s-02h34m32s`) — *Thank you. Thank you. Yes, Mr. Moody.*
+- **Turn 82** (`02h34m58s-02h35m00s`) — *Thank you.*
+- **Turn 83** (`02h38m32s-02h38m35s`) — *Thank you.*
+- **Turn 84** (`02h39m02s-02h39m05s`) — *Thank you so much, sir.*
+- **Turn 85** (`02h45m35s-02h45m39s`) — *Thank you, sir. Thanks. Hi, Adonis.*
+- **Turn 86** (`02h49m12s-02h49m15s`) — *Thank you,*
+- **Turn 87** (`02h55m27s-02h55m37s`) — *Thank you. [Thank you.] Thanks for being here. Okay. Thank you. Please come forward.*
+- **Turn 88** (`02h59m42s-02h59m45s`) — *Good evening, ma'am.*
+- **Turn 89** (`03h01m39s-03h01m42s`) — *Good evening, sir.*
+- **Turn 90** (`03h07m46s-03h07m52s`) — *Thank you. Thank you, Representative. Yes, ma'am. Welcome.*
+- **Turn 91** (`03h10m38s-03h10m48s`) — *Thanks. Yes, ma'am. Welcome. I came here tonight.*
+- **Turn 92** (`03h13m10s-03h13m13s`) — *Mr. Mayor, could I just ma'am? Ma'am, yes.*
+- **Turn 93** (`03h16m48s-03h16m52s`) — *Thank you. Yes, sir.*
+- **Turn 94** (`03h17m03s-03h17m07s`) — *No. Thank you, Mr. Wolf.*
+- **Turn 95** (`03h20m41s-03h20m44s`) — *Thank you, Dr. Aldridge.*
+- **Turn 96** (`03h21m32s-03h21m37s`) — *Thank you. Thanks, Dante. Thank you.*
+- **Turn 97** (`03h25m16s-03h25m17s`) — *Ma'am, thank you.*
+- **Turn 98** (`03h25m34s-03h25m37s`) — *Thank you. Welcome back again,*
+- **Turn 99** (`03h28m45s-03h28m49s`) — *Heather,*
+- **Turn 100** (`03h35m44s-03h35m53s`) — *Thank you. Good evening ma'am. Me again.*
+- **Turn 101** (`03h37m09s-03h37m15s`) — *Welcome, ma'am. Thank you for being here.*
+- **Turn 102** (`03h43m23s-03h43m28s`) — *Thank you, M. Thank you. Hi, ma'am. Welcome.*
+- **Turn 103** (`03h45m08s-03h45m16s`) — *thank you ma'am thank you welcome back Right.*
+- **Turn 104** (`03h45m22s-03h45m26s`) — *remind us your name again. Okay. [Am I okay?] Remind us your name.*
+- **Turn 105** (`03h47m58s-03h48m07s`) — *Yes, sir. Sir, I'll stand for any questions you might ask. Thank you.*
+- **Turn 106** (`04h02m24s-04h14m04s`) — *We've been at this four hours. I think it's appropriate. Why don't we take a 10-minute recess? We'll come back at 10:10. this meeting back to order, please. going to call this meeting back to order. Um, some people start*
+- **Turn 107** (`04h17m44s-04h17m45s`) — *Oh boy.*
+- **Turn 108** (`04h20m26s-04h20m30s`) — *Okay. [Bryce, did you want to] You want me to*
+- **Turn 109** (`04h36m57s-04h36m59s`) — *It's one too many.*
+- **Turn 110** (`04h41m36s-04h41m39s`) — *I have one question for you.*
+- **Turn 111** (`04h49m02s-04h49m07s`) — *Mr. Miller, you can go ahead.*
+- **Turn 112** (`04h52m05s-04h52m23s`) — *Thank you, Mr. Miller. Your time's up. Anybody else? hasn't spoken tonight that wants to? Aldridge for a motion.*
+- **Turn 113** (`04h52m30s-04h52m33s`) — *Seconded by Dr. Emmens.*
+- **Turn 114** (`04h52m41s-04h52m45s`) — *Mr. Mayor, I move to amend.*
+- **Turn 115** (`04h53m16s-04h53m59s`) — *Second. All right, that was seconded by Mr. Wolf. Does anybody want to talk about setting this back until January 25th of 2027? Mr. Miller, you can go ahead. We can hear you.*
+- **Turn 116** (`04h54m22s-04h54m27s`) — *Mr. Moody. And then could you pause my time?*
+- **Turn 117** (`04h55m01s-04h55m03s`) — *correct*
+- **Turn 118** (`04h55m48s-04h55m53s`) — *You're out of order. Do you have anything you want to say about the effective date?*
+- **Turn 119** (`04h56m07s-04h56m11s`) — *Kathy Sigliano, you can go ahead.*
+- **Turn 120** (`05h00m26s-05h00m38s`) — *Okay. All right. How about from the governing body? Mr. Wolf.*
+- **Turn 121** (`05h02m53s-05h02m55s`) — *It's fine. It's fine.*
+- **Turn 122** (`05h04m08s-05h04m09s`) — *Mr. Wolf,*
+- **Turn 123** (`05h12m08s-05h12m10s`) — *Mr. Craig,*
+- **Turn 124** (`05h12m40s-05h12m43s`) — *It's it's it doesn't matter.*
+- **Turn 125** (`05h15m24s-05h15m32s`) — *Anybody else on the motion to uh change the effective date until January 25th, 2027?*
+- **Turn 126** (`05h15m39s-05h15m42s`) — *I. [I.] Those opposed?*
+- **Turn 127** (`05h15m42s-05h16m10s`) — *No. May I see the hands of the nose? Dr. Rainey, Dr. Amos, Mr. Crave, Dr. Aldridge, and Mr. White. That motion fails, and we're back on the main motion. Mr. Mayor, yes. I move to postpone until January 25th, 2027. I'll s*
+- **Turn 128** (`05h18m07s-05h18m35s`) — *Second. Okay. postpone this until or not to uh to delay this and send it back to the public service committee on January 18th, 2027. Can you bring the microphone up for us, please?*
+- **Turn 129** (`05h23m03s-05h23m08s`) — *Don't apologize for being human. Thank you. Yes, ma'am.*
+- **Turn 130** (`05h24m00s-05h24m04s`) — *Thank you. Yes, ma'am.*
+- **Turn 131** (`05h29m29s-05h29m33s`) — *Okay. [Hello. Can you hear me?] Yes, sir. We can hear you.*
+- **Turn 132** (`05h32m31s-05h32m38s`) — *That be better. Well, but this is response to public comment. I understand. But let's*
+- **Turn 133** (`05h35m52s-05h35m54s`) — *Thank you, ma'am. [That's it.] Thank you.*
+- **Turn 134** (`05h40m31s-05h40m34s`) — *Mr. Wolf.*
+- **Turn 135** (`05h44m02s-05h44m04s`) — *85% of us don't want*
+- **Turn 136** (`05h44m24s-05h44m28s`) — *Who who are those comments addressed to council?*
+- **Turn 137** (`05h44m50s-05h45m04s`) — *I. Those opposed? [No.] May I see the hands and nose? Dr. Rainey, Dr. Ammon, Mr. Crave, Dr. Aldrich, Mr. Escoel, and Mr. White. That motion fails. back on the main.*
+- **Turn 138** (`05h45m06s-05h45m09s`) — *M Mr. Mayor, Mr. Crave,*
+- **Turn 139** (`05h45m28s-05h45m30s`) — *I liked it.*
+- **Turn 140** (`05h52m02s-05h52m12s`) — *Mr. Mayor, it's my opinion that we have met the required statutory issues for this annexation.*
+- **Turn 141** (`05h52m17s-05h52m18s`) — *Dr. Aldridge.*
+- **Turn 142** (`05h58m28s-05h58m31s`) — *I can do you want*
+- **Turn 143** (`06h12m18s-06h12m19s`) — *Mr. Leborn.*
+- **Turn 144** (`06h34m47s-06h34m49s`) — *Yes, [Mr. Crave.] Yes.*
+- **Turn 145** (`06h35m01s-06h35m16s`) — *I move to journ. We can't. It's a non-debatable motion. We can take a vote on it, but it's 12:30. [Is there Is there a second?] No. Second. Second.*
+- **Turn 146** (`06h35m25s-06h35m36s`) — *No. Let me see the hands of the nose. Rainey, Dr. Emmens, Mr. Crave, Dr. Aldridge, Mr. Escoel, and Mr. Why? We will continue.*
+- **Turn 147** (`06h37m08s-06h37m10s`) — *Jennifer,*
+- **Turn 148** (`06h37m34s-06h37m49s`) — *Yes. Yes, Mr. Miller. And you said that this was establishing a G zoning.*
+- **Turn 149** (`06h40m08s-06h40m27s`) — *Jennifer. Okay. Anybody else on AG? voted on.*
+- **Turn 150** (`06h43m38s-06h43m50s`) — *Second seconded by Mr. Cagrave. Comments for members of the governing body on establishing the AG zone. [Mr. Crave.] Yes.*
+- **Turn 151** (`06h43m53s-06h43m55s`) — *No. [Dr. Aldrich.] Yes.*
+- **Turn 152** (`06h44m05s-06h44m06s`) — *yes.*
+- **Turn 153** (`06h46m03s-06h46m27s`) — *Okay. Thank you. Jennifer. Mr. Miller, you can go ahead. Yes, Mr. Miller, we can hear you.*
+- **Turn 154** (`06h49m37s-06h49m49s`) — *Second. Seconded by Mr. White. Comments from members of the governing body on the zone change. take the vote, please? [Dr. Renie,] yes.*
+- **Turn 155** (`06h49m50s-06h49m52s`) — *yes. [Mr. White,] yes.*
+- **Turn 156** (`06h49m53s-06h49m55s`) — *no. [Dr. Aldrich,] yes.*
+- **Turn 157** (`06h51m09s-06h51m26s`) — *Yep. This property. Yep. Thank you, sir. Anybody else in the audience? Okay, Jennifer, Mr. Reid, you can go ahead.*
+- **Turn 158** (`06h51m49s-06h51m53s`) — *Sir, could I get you to identify yourself for the record, please?*
+- **Turn 159** (`06h54m13s-06h54m26s`) — *Dan. Thanks for calling in this late. Appreciate it. Can you hear me? Mr. Miller, we can hear you.*
+- **Turn 160** (`06h57m18s-06h57m20s`) — *Jennifer, do you have any more,*
+- **Turn 161** (`06h58m23s-06h58m32s`) — *Thank you, sir. Anybody else in the audience want to speak to this um owner requested zone change?*
+- **Turn 162** (`06h58m59s-06h59m01s`) — *Yes. Mr. Crave?*
+- **Turn 163** (`06h59m11s-06h59m14s`) — *I. [Mr. Leborn,] yes.*
+- **Turn 164** (`07h00m05s-07h00m22s`) — *All right, we'll go out to the audience on this uh resolution before us. Does anybody in the audience want to speak to it? know. Mr. Miller,*
+- **Turn 165** (`07h02m56s-07h03m07s`) — *Yes, Jennifer. Maj you can go ahead.*
+- **Turn 166** (`07h03m18s-07h03m30s`) — *Hello. We can barely hear you. It's so much better.*
+- **Turn 167** (`07h05m01s-07h05m09s`) — *Thank you, ma'am. Jennifer, do you have any more? Anybody else in the audience? All right, we'll go out to Dr. Aldridge for a motion, please.*
+- **Turn 168** (`07h05m22s-07h05m25s`) — *Mr. Wolf. Thank you. Through you.*
+- **Turn 169** (`07h07m29s-07h07m32s`) — *Mr. Bloom.*
+- **Turn 170** (`07h08m31s-07h08m34s`) — *I. Those opposed? No.*
+- **Turn 171** (`07h09m07s-07h09m16s`) — *All right, we'll go out to the audience. Does anybody in the audience want to speak to this? Okay, hearing none. Dr. Aldridge.*
+- **Turn 172** (`07h10m42s-07h10m45s`) — *I. Those opposed. No.*
+- **Turn 173** (`07h11m21s-07h11m27s`) — *Mr. Miller, you can go ahead.*
+- **Turn 174** (`07h14m29s-07h14m44s`) — *Jennifer, Mr. Miller, you can go ahead. Yes, Mr. Miller, we can hear you.*
+- **Turn 175** (`07h18m01s-07h18m03s`) — *Yes, Jennifer.*
+- **Turn 176** (`07h19m41s-07h19m45s`) — *Mr. Miller, I'm holding the substitute in my hand, sir.*
+- **Turn 177** (`07h20m25s-07h20m27s`) — *Mr. Miller, I don't think it was.*
+- **Turn 178** (`07h21m51s-07h21m53s`) — *I. And those opposed.*
+- **Turn 179** (`07h22m30s-07h22m33s`) — *Mr. Thol.*
+- **Turn 180** (`07h23m39s-07h23m44s`) — *Anybody else in the audience? Yes, Jennifer.*
+- **Turn 181** (`07h27m02s-07h27m04s`) — *for members of the governing body,*
+- **Turn 182** (`07h27m14s-07h27m15s`) — *Second.*
+- **Turn 183** (`07h30m42s-07h30m47s`) — *It says 20. Ma'am, 20. Thank you.*
+- **Turn 184** (`07h30m53s-07h30m56s`) — *I. Those opposed? No.*
+- **Turn 185** (`07h31m17s-07h31m24s`) — *I. Those opposed? The collective bargaining agreement is approved as amended.*
+- **Turn 186** (`07h32m42s-07h32m45s`) — *Anybody else in the audience?*
+- **Turn 187** (`07h32m57s-07h33m01s`) — *Second. That was seconded by Dr. Aldridge. Comments from Yes.*
+- **Turn 188** (`07h33m23s-07h33m30s`) — *Jennifer, Mr. Miller, you can go ahead.*
+- **Turn 189** (`07h34m18s-07h34m20s`) — *Mr. Cotton*
+- **Turn 190** (`07h35m14s-07h35m19s`) — *I. Those opposed. This postponement is approved.*
+- **Turn 191** (`07h35m45s-07h36m12s`) — *Those opposed, this appointment is approved. [Voucher report.] Is there anybody in the governing body or on the audience that would like to speak to the vouchers? Yes, ma'am. Mr. Miller, you can go ahead.*
+- **Turn 192** (`07h42m09s-07h42m11s`) — *See district court.*
+- **Turn 193** (`07h43m41s-07h43m49s`) — *Thank you, Mr. Wolf. Agreed. Anyone else? Folks, it's 1:41 in the morning. We are adjourned.*
+
+### `Speaker_05_Voice_Cluster_03` (27 turns)
+- **Turn 01** (`00h02m30s-00h02m32s`) — *Mr. White, [present.] Mr. Wolf,*
+- **Turn 02** (`00h29m02s-00h29m04s`) — *I'm sorry. Contiguous.*
+- **Turn 03** (`00h33m45s-00h33m50s`) — *Mr. Miller, you can go ahead.*
+- **Turn 04** (`00h40m13s-00h40m25s`) — *Okay. And this land that's going to be annexed in around 4,000 acres, is that going to be both residential and business or mostly business?*
+- **Turn 05** (`00h40m34s-00h41m59s`) — *Okay. My concern is that many of the people living on the outskirts of town are there for because they like the wide open spaces, but it's encroaching on their property in many of these areas. Maybe not specifically this*
+- **Turn 06** (`00h44m23s-00h44m25s`) — *yes. Mr. Wolf,*
+- **Turn 07** (`00h55m05s-00h55m06s`) — *Is this better?*
+- **Turn 08** (`00h57m03s-00h59m07s`) — *Yes. My name is Janet Tolman and I live in Ward 3. And even though these properties aren't next to mine or close to mine, I still have a concern just like the others have expressed that okay, we're we're just zoning this*
+- **Turn 09** (`00h59m16s-01h00m18s`) — *No, I'm just concerned about [just as a general statement.] This is just a general this is what I'm just trying to and and maybe I'm not always real clear at what I'm wanting to know, but when you're asking for the annex*
+- **Turn 10** (`01h05m26s-01h05m31s`) — *I have Chris Kamargo. You should be able to unmute yourself.*
+- **Turn 11** (`01h08m18s-01h08m20s`) — *Mr. White, yes. Mr. Wolf,*
+- **Turn 12** (`01h17m59s-01h18m06s`) — *Um, I'm gonna go back to Chris Kamargo. You should be able to unmute yourself. Chris, are you there?*
+- **Turn 13** (`01h23m53s-01h23m57s`) — *Um, Sawyer, you should be able to unmute yourself.*
+- **Turn 14** (`01h45m46s-01h45m49s`) — *Mr. White, yes. Mr. Wolf,*
+- **Turn 15** (`01h51m03s-01h51m10s`) — *Okay. So, there's no um residential property or anything like that that's bordering it?*
+- **Turn 16** (`03h59m03s-04h02m20s`) — *Yes. To the mayor and to the council. I'm Janet Tolman. I'm in Ward 3. Um, I looked up on AI on the internet just to ask how many people in Cheyenne are employed by data centers and it didn't answer. Um, I did get that M*
+- **Turn 17** (`04h36m40s-04h36m50s`) — *Yes, but I have something to add within what I'm saying. in the in W one and I live in the county.*
+- **Turn 18** (`04h45m43s-04h45m49s`) — *Yep. Kathy Sigaliano, you can go ahead. Hi Kathy.*
+- **Turn 19** (`04h59m30s-05h00m15s`) — *Ma'am, this is on the effort to u move the effective date till January 25th, 2027. want to come up. I just that's we're asking just for time. If that's if if Mr. Moody's, you know, if his amendment gives us that time, do*
+- **Turn 20** (`05h00m22s-05h00m26s`) — *And it gives us time to get our answers.*
+- **Turn 21** (`05h19m45s-05h20m49s`) — *Yes, ma'am. motion and some people are saying, "Well, why?" And I say, "Because your constituents are requesting it. I'm up here requesting it. And everyone who's come here and said something in regard to wanting a delay*
+- **Turn 22** (`05h23m08s-05h24m00s`) — *Lynn Davis, I am fully in support of of delaying this or postponing this until until January. If we don't do it now, it's going to happen again because this isn't this battle is not is not over. We still need to have the*
+- **Turn 23** (`05h34m40s-05h34m45s`) — *Uh Jared Little, you can unmute yourself.*
+- **Turn 24** (`05h55m29s-05h55m31s`) — *data centers are storing the servers.*
+- **Turn 25** (`06h34m31s-06h34m35s`) — *Mr. White? Yes. Mr. Wolf?*
+- **Turn 26** (`06h40m29s-06h41m12s`) — *Janet Tolman three. Um to the mayor and the council, it's been said that everything is treated equally. So I guess this is just procedure here that everything is going to be voted to be annexed in. Everything is going to*
+- **Turn 27** (`06h43m50s-06h43m53s`) — *Mr. White. [Yes.] Mr. Wolf.*
+
+### `Speaker_06_Meeting_Chair` (21 turns)
+- **Turn 01** (`00h14m13s-00h14m36s`) — *Okay. Um, so 22 and 22 or 26B have been removed. Uh, they're being removed because they need to be in a certain sequence on the agenda and, uh, has to happen that way. Anybody else? Hearing none, I would entertain a moti*
+- **Turn 02** (`01h44m08s-01h45m15s`) — *See, I don't want to pay for these business areas coming in. I don't want the state to give incentives. If businesses want to come in, then they come in. So don't start annexing until we have a moratorum, which you didn'*
+- **Turn 03** (`05h15m32s-05h15m39s`) — *All right. Hearing none. All those in favor of the motion to change the effective date, please signify by saying I.*
+- **Turn 04** (`05h44m28s-05h44m50s`) — *Uh let's let's not let's not thank you. Anybody other comments on the motion to uh to I guess call it postpone, but to uh move it back to the committee in January of 27. All right. I hear no other comments. All those in *
+- **Turn 05** (`06h35m17s-06h35m23s`) — *Mr. Wolf is right. It's a non-debatal motion. All those in favor of adjourning for the evening, please signify by saying I.*
+- **Turn 06** (`06h36m31s-06h36m50s`) — *Next item, please. amending the official zoning map of the city of Cheyenne, establishing the zoning classification of AG agricultural for land annex to the city of Cheyenne, located east of South Kley Highway and south *
+- **Turn 07** (`06h49m18s-06h49m29s`) — *know your time is up. Thank you, sir. hearing? None. Dr. Aldrich, may we have a motion, please?*
+- **Turn 08** (`06h58m32s-06h58m35s`) — *All right. Hearing none, Dr. Aldrich, may we have a motion, please?*
+- **Turn 09** (`07h08m04s-07h08m31s`) — *correct? So the members present did vote to approve this land use plan amendment. However, due to not meeting the four yes votes under state statute, um it would not be a to move forward with a positive recommendation fo*
+- **Turn 10** (`07h10m34s-07h10m42s`) — *Okay. Thank you. Any other comments? All right. Hearing none. All those in favor of the resolution, please signify by saying I.*
+- **Turn 11** (`07h13m46s-07h13m56s`) — *seconded by Mr. Crave. Any comments from members of the governing body on this final plat hearing? None. All those in favor, please signify by saying I.*
+- **Turn 12** (`07h15m08s-07h17m13s`) — *Um, yeah. Okay. Let's see here. The documented contradiction in your fiduciary management of the city's land. Just moments ago during item 16, you voted to strip 387 acres of residential designated land and hand it over *
+- **Turn 13** (`07h21m09s-07h21m38s`) — *Mr. Mill, your time is up. Thank you, May I reiterate what's nonsubstant substantive in nature and only corrects formatting errors. Thank you. Anybody else in the audience? All right. How about from the governing body on*
+- **Turn 14** (`07h25m57s-07h26m02s`) — *Anybody else in the audience? Hearing none. Mr. Esabel, we have a motion, please.*
+- **Turn 15** (`07h26m28s-07h26m55s`) — *Seconded by Dr. Aldridge. when we uh were going back through the contract, we found a scribers error or a math error um where we uh made a mistake on this one particular item and this just goes back to uh correct that to*
+- **Turn 16** (`07h27m15s-07h29m27s`) — *Okay. We have a motion from Mr. Escoel, seconded by Dr. Aldrich to remove the footnote. Um, we'll go out to the audience. Um, anybody in the audience want to speak to the motion to remove the footnote pound on page 28 of*
+- **Turn 17** (`07h30m47s-07h30m53s`) — *Any other comments? All right. We have a motion to remove the footnote. All those in favor, please signify by saying I.*
+- **Turn 18** (`07h30m56s-07h31m17s`) — *May I see the hands of the nose, please? Dr. Rainey, Dr. Emmens, Mr. Wolf, Mr. Moody, Mr. Crave, and Mr. White. Uh, that motion fails. We're back on the main motion. body. Hearing none. All those in favor, please signify*
+- **Turn 19** (`07h32m45s-07h32m48s`) — *Hearing none. Mr. Escobel, may we have a motion, please?*
+- **Turn 20** (`07h35m01s-07h35m14s`) — *All right, we have a motion to postpone. Anybody else in um in the audience want to speak to that? How about from the governing body? Hearing none. All those in favor of the twoe postponement signify by saying I.*
+- **Turn 21** (`07h35m38s-07h35m45s`) — *Moved by Dr. Aldridge, seconded by Mr. Caggrave. Um, all those in favor of the appointment, please signify by saying I.*
+
+### `Speaker_07_Meeting_Clerk` (9 turns)
+- **Turn 01** (`00h14m46s-00h14m58s`) — *Number 7A, public hearing for a bar and grill liquor license application filed with the city clerk's office for Cheyenne Railard LLC doing business as the Railard Cheyenne one 1115 West 15th Street, Cheyenne, Wyoming.*
+- **Turn 02** (`01h36m35s-01h36m51s`) — *Number 11. Ordinance third reading amending the official zoning map of the city of Cheyenne establishing the zoning classification of Li Light Industrial for land annex to the city of Cheyenne located northwest of the in*
+- **Turn 03** (`01h45m56s-01h46m14s`) — *Number 12, ordinance, third reading, amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located north and south of West Wall Road and west of Interstate 25 from Light Li*
+- **Turn 04** (`01h54m07s-01h54m15s`) — *Number 13. Ordinance third reading. Annexing to the city of Cheyenne, Wyoming, land east of South Gley Highway and south of the Sweetgrass subdivision.*
+- **Turn 05** (`06h44m15s-06h44m31s`) — *Number 15, ordinance, third reading, amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located east of South Kley Highway and south of the Sweetg Grass subdivision from*
+- **Turn 06** (`06h50m13s-06h50m45s`) — *Number 16, ordinance, third reading, amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located south of I80 east of College Drive from AG Agricultural to BP Business Pa*
+- **Turn 07** (`06h59m19s-06h59m26s`) — *Number 17, ordinance, first reading, annexing to the city of Cheyenne, Wyoming, land west of Roundtop Road and south of HappyJack Road.*
+- **Turn 08** (`07h10m52s-07h11m06s`) — *Number 22. Resolution authorizing the mayor and the city clerk to sign a final plat for Swan Ranch Rail Park 21st filing city of Cheyenne, Laramie County, Wyoming, located west of Interstate 25 and north of West Wall Roa*
+- **Turn 09** (`07h21m59s-07h22m11s`) — *Number 26B 2026 to 2027 collective labor agreement between the city of Cheyenne and Cheyenne firefighters, local union number 279, International Association of Firefighters.*
+
+### `Speaker_08_Voice_Cluster_10` (3 turns)
+- **Turn 01** (`01h20m34s-01h20m35s`) — *I'm not Are you not a member of leads?*
+- **Turn 02** (`02h45m31s-02h45m35s`) — *Thank you. And I'm happy to answer any questions you have about eligible C as well.*
+- **Turn 03** (`06h35m23s-06h35m25s`) — *I. [I. Those opposed?] No.*
+
+### `Speaker_09_Voice_Cluster_09` (2 turns)
+- **Turn 01** (`01h46m34s-01h46m37s`) — *Um, don't you guys which word he's from?*
+- **Turn 02** (`03h07m04s-03h07m06s`) — *Mayor Collins, a quick question.*
+
+### `Speaker_10_Voice_Cluster_07` (7 turns)
+- **Turn 01** (`00h33m54s-00h33m55s`) — *Can you hear me?*
+- **Turn 02** (`00h38m28s-00h38m31s`) — *I'm Janet Tolman. I'm in Ward three.*
+- **Turn 03** (`00h45m22s-00h45m23s`) — *Can you hear me?*
+- **Turn 04** (`01h46m30s-01h46m32s`) — *Can you hear me?*
+- **Turn 05** (`02h26m55s-02h26m57s`) — *Thank you Mr. Mayor. I have a question real quick.*
+- **Turn 06** (`06h33m54s-06h33m56s`) — *Mr. Moody.*
+- **Turn 07** (`06h35m36s-06h35m39s`) — *Mr. Mayor, let let me make a point that that I*
+
+### `Speaker_12_Rachel_Irwing` (1 turns)
+- **Turn 01** (`02h29m36s-02h31m18s`) — *Good evening, mayor, members of the council, staff, and members of the public. For the record, my name is Rachel Irwing. I serve as Microsoft's land development manager. I would like to begin by thanking council, city st*
+
+### `Speaker_13_Mara_Mirbrook` (1 turns)
+- **Turn 01** (`02h55m38s-02h57m25s`) — *Hello. My name my name is Mara Mirbrook. I don't live in the city fortunately, but the way you guys are going, you're going to put me in there, just like you did that guy over there when you took his form and annexed it.*
+
+### `Speaker_14_Lynn_Davis` (1 turns)
+- **Turn 01** (`03h37m15s-03h40m18s`) — *Uh my name is Lynn Davis and I'm a resident of Cheyenne So, good evening, mayor and council members. Uh, I'm not here to ask you to reject these annexations. Data centers have brought real jobs and real investments to th*
+
+### `Speaker_15_Bryce_Door` (1 turns)
+- **Turn 01** (`04h20m37s-04h25m45s`) — *Yeah. Uh my name is Bryce Door. Uh I'm an engineer with the Board of Public Utilities. Um, in terms of the release, um, I can't speak to all of the details in terms of what happened and why the decisions were made. Um, I*
+
+### `Speaker_17_Seth_White` (1 turns)
+- **Turn 01** (`05h45m30s-05h45m40s`) — *U Mr. Mayor, members of the city council, my name is Seth White. I'm with the City of Shine Planning and Development Department. Um, the request was to go over the criteria in state statute. Um, and I believe address*
+
+### `Speaker_18_Dan_Reed` (1 turns)
+- **Turn 01** (`06h51m53s-06h52m01s`) — *Uh, my name is Dan Reed. I am the spokesperson for the Reed family.*
+
+### `Speaker_19_Charles_Miller` (1 turns)
+- **Turn 01** (`07h33m38s-07h33m55s`) — *Yes. Um, oh, so this is Charles Miller for the record. Um, so you you were saying something about that this is to to handle some erosion. Is that correct?*
