@@ -1,0 +1,67 @@
+{
+  "identifier": "cochwy-Finance_Committee_07-07-26",
+  "title": "Finance Committee 07-07-26",
+  "date": "2026-07-07",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-07-07-ee_07-07-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-07-07-ee_07-07-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Finance_Committee_07-07-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Finance_Committee_07-07-26/Finance_Committee_07-07-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 11,
+      "size_bytes": 60414200,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-07-ee_07-07-26/Speaker_01_Voice_Cluster_01_11_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_04",
+      "clips_count": 11,
+      "size_bytes": 25036557,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-07-ee_07-07-26/Speaker_02_Voice_Cluster_04_11_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_05",
+      "clips_count": 8,
+      "size_bytes": 72676427,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-07-ee_07-07-26/Speaker_03_Voice_Cluster_05_08_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Meeting_Clerk",
+      "clips_count": 3,
+      "size_bytes": 41538174,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-07-ee_07-07-26/Speaker_04_Meeting_Clerk_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_02",
+      "clips_count": 2,
+      "size_bytes": 13013511,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-07-ee_07-07-26/Speaker_05_Voice_Cluster_02_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_03",
+      "clips_count": 5,
+      "size_bytes": 8444324,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-07-07-ee_07-07-26/Speaker_06_Voice_Cluster_03_05_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 416.479,
+      "hms": "00h06m56s",
+      "summary": "number 32F 2026 to 2027 collective labor and Cheyenne firefighters local union Firefighters. the finance committee, for the record, or I guess February, March, um the city contract and we came to an agreement. Um it was an arduous process as we started uh the compensation but we "
+    },
+    {
+      "start": 1325.679,
+      "hms": "00h22m06s",
+      "summary": "number 34B, consideration of bid number for a contract between the city of 2026 Dell range overlay project."
+    },
+    {
+      "start": 1654.4,
+      "hms": "00h27m34s",
+      "summary": "Number 34D, consideration of bid number for a contract between the city of Construction Incorporated for the 2026"
+    }
+  ],
+  "turns_count": 40
+}
