@@ -933,6 +933,19 @@
       "speakers": 6,
       "clips": 39,
       "status": "published"
+    },
+    "cochwy-City_Council_-_06-22-26": {
+      "identifier": "cochwy-City_Council_-_06-22-26",
+      "date": "2026-06-23",
+      "title": "City Council - 06-22-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-06-23-_-_06-22-26",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-06-23-_-_06-22-26",
+      "index_path": "speaker-videos/2026-06-23_City_Council_-_06-22-26/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-06-23_City_Council_-_06-22-26/episode.json",
+      "speakers": 16,
+      "clips": 526,
+      "status": "published"
     }
   }
 }
