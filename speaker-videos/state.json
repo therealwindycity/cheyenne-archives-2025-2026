@@ -920,6 +920,19 @@
       "speakers": 12,
       "clips": 124,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Juvenile_Justice_Taskforce_-_06-26-26": {
+      "identifier": "cochwy-Work_Session_-_Juvenile_Justice_Taskforce_-_06-26-26",
+      "date": "2026-06-27",
+      "title": "Work Session - Juvenile Justice Taskforce - 06-26-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-06-27-_-_06-26-26",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-06-27-_-_06-26-26",
+      "index_path": "speaker-videos/2026-06-27_Work_Session_-_Juvenile_Justice_Taskforce_-_06-26/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-06-27_Work_Session_-_Juvenile_Justice_Taskforce_-_06-26/episode.json",
+      "speakers": 6,
+      "clips": 39,
+      "status": "published"
     }
   }
 }
