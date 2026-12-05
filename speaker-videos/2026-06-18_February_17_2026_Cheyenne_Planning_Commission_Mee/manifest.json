@@ -1,0 +1,702 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 58.24,
+    "end": 68.71,
+    "hms": "00h00m58s-00h01m09s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn01_global001_00h00m58s-00h01m09s.mp4",
+    "text_preview": "February 17, 2026 meeting of the City of Cheyenne Planning Commission to order. Staff, could you please call the role?"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 69.44,
+    "end": 89.03,
+    "hms": "00h01m09s-00h01m29s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn01_global002_00h01m09s-00h01m29s.mp4",
+    "text_preview": "Yep. Uh, Daryl Hibbons, Bob Mati here. [Amy Hernandez] present. Megan Connor"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 89.04,
+    "end": 91.75,
+    "hms": "00h01m29s-00h01m32s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn01_global003_00h01m29s-00h01m32s.mp4",
+    "text_preview": "present remotely."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 91.76,
+    "end": 101.83,
+    "hms": "00h01m32s-00h01m42s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn02_global004_00h01m32s-00h01m42s.mp4",
+    "text_preview": "Lloyd Wigum which he must have went through a valley so he might pop back in. And Tony Lair here."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 101.84,
+    "end": 103.51,
+    "hms": "00h01m42s-00h01m44s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn01_global005_00h01m42s-00h01m44s.mp4",
+    "text_preview": "Mr. Chair, we do have a quorum."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 103.52,
+    "end": 202.79,
+    "hms": "00h01m44s-00h03m23s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn02_global006_00h01m44s-00h03m23s.mp4",
+    "text_preview": "Thank you. Uh we have no minutes to approve. We usually don't do that at the midmon meeting. Uh I don't think anybody has any disclosures as we don't have any planning items tonight. So we'll get to planning projects and"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 204.0,
+    "end": 206.39,
+    "hms": "00h03m24s-00h03m26s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn01_global007_00h03m24s-00h03m26s.mp4",
+    "text_preview": "Nope, just waiting on you."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 206.4,
+    "end": 351.59,
+    "hms": "00h03m26s-00h05m52s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn03_global008_00h03m26s-00h05m52s.mp4",
+    "text_preview": "Um January 23rd, I believe, is when we had that work session. Um and that was basically just a discussion uh with city council about these items. Um and then we basically bring it to planning commission for the formal pr"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 351.6,
+    "end": 362.47,
+    "hms": "00h05m52s-00h06m02s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn02_global009_00h05m52s-00h06m02s.mp4",
+    "text_preview": "I am chairing today. Boyd is perhaps on Zoom call, but he's traveling and he's in and out. So, we decided it would be better if I would chair the meeting."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 362.48,
+    "end": 382.63,
+    "hms": "00h06m02s-00h06m23s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn01_global010_00h06m02s-00h06m23s.mp4",
+    "text_preview": "Chair, I was just double checking who the audience was. I I saw a phone number. I saw Lonnie and I saw uh Chair Wigum on there as well. So, good to know with the three members on Zoom. Um, for those of you driving, uh, d"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 382.64,
+    "end": 385.51,
+    "hms": "00h06m23s-00h06m26s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn01_global011_00h06m23s-00h06m26s.mp4",
+    "text_preview": "this I am present."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 385.52,
+    "end": 623.67,
+    "hms": "00h06m26s-00h10m24s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn02_global012_00h06m26s-00h10m24s.mp4",
+    "text_preview": "All right, perfect. All right, so first of all, I just wanted to um note that this is going to be organized in uh a few different this way. We have the comments we've received from the public through our portal that's on"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 623.68,
+    "end": 625.83,
+    "hms": "00h10m24s-00h10m26s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn03_global013_00h10m24s-00h10m26s.mp4",
+    "text_preview": "Director Bloom, could I could I interrupt and just ask?"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 625.84,
+    "end": 824.15,
+    "hms": "00h10m26s-00h13m44s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn03_global014_00h10m26s-00h13m44s.mp4",
+    "text_preview": "Definitely interrupt all you all. a little definition maybe because I I've read articles in the paper and so forth with I know we had a what a task force on affordable housing but I hear the term attainable housing used "
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 825.12,
+    "end": 829.75,
+    "hms": "00h13m45s-00h13m50s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn02_global015_00h13m45s-00h13m50s.mp4",
+    "text_preview": "through you can I ask you did they bring up anything about parking in this?"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 829.76,
+    "end": 975.27,
+    "hms": "00h13m50s-00h16m15s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn04_global016_00h13m50s-00h16m15s.mp4",
+    "text_preview": "Yes, parking is is one uh concern for the multif family. Um and in this case they wanted close parking which um bent on site and not parking that was credits on the street or distant. One of the options was I don't care."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 975.28,
+    "end": 982.95,
+    "hms": "00h16m15s-00h16m23s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn04_global017_00h16m15s-00h16m23s.mp4",
+    "text_preview": "Charles, I quick follow up on that. Is is rock landscaping like that considered impervious or or pvious?"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 982.96,
+    "end": 1136.31,
+    "hms": "00h16m23s-00h18m56s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn05_global018_00h16m23s-00h18m56s.mp4",
+    "text_preview": "Under the current storm water fee, rock um hardscape landscaping like that type of stuff would be considered an impervious material and then that would have a required storm water fee associated with it. And engineering "
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 1136.32,
+    "end": 1142.07,
+    "hms": "00h18m56s-00h19m02s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn03_global019_00h18m56s-00h19m02s.mp4",
+    "text_preview": "can I ask a question? [Yes. Yes.] If your tree dies, do you have to replace it? Is that what the city says?"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 1142.08,
+    "end": 1329.11,
+    "hms": "00h19m02s-00h22m09s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn06_global020_00h19m02s-00h22m09s.mp4",
+    "text_preview": "Chair, members of the council, technically, yes. Under our municipal code, if you have a right-of-way tree um or tree that's qualified as a street tree, it's not able to be uh cut down or removed um without the permissio"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 1329.12,
+    "end": 1344.55,
+    "hms": "00h22m09s-00h22m25s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn05_global021_00h22m09s-00h22m25s.mp4",
+    "text_preview": "Question, what what about grass? I mean, that's a big thing with water use. And especially I hear comments about using a different kind of grass, especially in non-functional areas and maybe or maybe even only allowing g"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_10_Connor_White",
+    "speaker_turn": 1,
+    "start": 1344.56,
+    "end": 1442.15,
+    "hms": "00h22m25s-00h24m02s",
+    "file_name": "Speaker_10_Connor_White_turn01_global022_00h22m25s-00h24m02s.mp4",
+    "text_preview": "Yeah. So, uh through you and this is Connor White with the planning and development department. So, that is something we're looking at especially with this updated kind of landscaping code we're looking at doing. Um, we "
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1442.16,
+    "end": 1443.75,
+    "hms": "00h24m02s-00h24m04s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn03_global023_00h24m02s-00h24m04s.mp4",
+    "text_preview": "muted."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 1443.76,
+    "end": 1446.47,
+    "hms": "00h24m04s-00h24m06s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn04_global024_00h24m04s-00h24m06s.mp4",
+    "text_preview": "Nope. You are not muted, Boyd."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 1446.48,
+    "end": 1449.11,
+    "hms": "00h24m06s-00h24m09s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn02_global025_00h24m06s-00h24m09s.mp4",
+    "text_preview": "Okay. I'm going to comment when you're done."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 1449.12,
+    "end": 1491.83,
+    "hms": "00h24m09s-00h24m52s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn05_global026_00h24m09s-00h24m52s.mp4",
+    "text_preview": "Okay. Um and basically having turf grass in those functional areas and then um basically everywhere else that's not considered functional would be native seed. Um and then same thing with the rock and everything. We're l"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 4,
+    "start": 1491.84,
+    "end": 1496.07,
+    "hms": "00h24m52s-00h24m56s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn04_global027_00h24m52s-00h24m56s.mp4",
+    "text_preview": "Through you, you define what functional area is."
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 1496.08,
+    "end": 1578.79,
+    "hms": "00h24m56s-00h26m19s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn06_global028_00h24m56s-00h26m19s.mp4",
+    "text_preview": "And Mr. Chair, through you. So, we do define it uh with this amendment. I think we actually define it currently right now in the UDC. I'd have to pull that up to really explain what it is. Um, but we do have a definition"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 1578.8,
+    "end": 1691.11,
+    "hms": "00h26m19s-00h28m11s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn07_global029_00h26m19s-00h28m11s.mp4",
+    "text_preview": "And then Boyd, you said you had a had comments. Uh yes. Uh Mr. Chair, through you. Uh I, as one might guess, I'm probably going to land on this topic on a in a less prescriptive attitude. Kind of my my general perception"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 1691.12,
+    "end": 1735.27,
+    "hms": "00h28m11s-00h28m55s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn06_global030_00h28m11s-00h28m55s.mp4",
+    "text_preview": "Mr. Chair through you. So just for a clarification, the landscaping regulations that we'd be bringing forward are only for commercial properties. It would not affect residential. So our landscaping code section doesn't a"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 1735.28,
+    "end": 3100.71,
+    "hms": "00h28m55s-00h51m41s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn08_global031_00h28m55s-00h51m41s.mp4",
+    "text_preview": "Now, I still would beg to differ on maybe maybe we're calling uh residential rentals commercial and not residential, but at the end of the day, there's people that live there. And I I I think you know when I when I hear "
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 3100.72,
+    "end": 3108.39,
+    "hms": "00h51m41s-00h51m48s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn07_global032_00h51m41s-00h51m48s.mp4",
+    "text_preview": "And actually, with the new campground regulations that did get adopted by the governing body, we do require drive aisles to be paved."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 3108.4,
+    "end": 3639.67,
+    "hms": "00h51m48s-01h00m40s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn09_global033_00h51m48s-01h00m40s.mp4",
+    "text_preview": "Oh, yeah. I can prove about that. So, we did actually have that in there uh with those new campground regulations which were adopted by the governing body. They are in the updated UDC. popped up. Uh we don't have a mecha"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 3639.68,
+    "end": 3703.19,
+    "hms": "01h00m40s-01h01m43s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn08_global034_01h00m40s-01h01m43s.mp4",
+    "text_preview": "And with this one, I should also note Seth has been looking into all sections of code that would have to be changed, including municipal. And I think he's at like a 50page ordinance already um, for this because it there'"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 3703.2,
+    "end": 4152.63,
+    "hms": "01h01m43s-01h09m13s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn10_global035_01h01m43s-01h09m13s.mp4",
+    "text_preview": "and and I can confidently say that never have we had a zoning enforcement action that's ended in jail time, nor do we anticipate that ever to occur. So, now I said that, I'll be like, what? No, I'm just kidding. No, numb"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 4152.64,
+    "end": 4257.67,
+    "hms": "01h09m13s-01h10m58s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn09_global036_01h09m13s-01h10m58s.mp4",
+    "text_preview": "I I had one more question because I'd gone through the package you guys sent out and you had a long example in there of a of a request to the board of adjustment uh for the multifamily housing I think on 12th Street and "
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 4257.68,
+    "end": 4357.11,
+    "hms": "01h10m58s-01h12m37s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn07_global037_01h10m58s-01h12m37s.mp4",
+    "text_preview": "Yeah, I I think there's probably some of those criteria that talk about compatibility with the neighborhood and that's kind of a seems to me a little bit of a subjective one that they can usually use to to deny something"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 4357.12,
+    "end": 4526.63,
+    "hms": "01h12m37s-01h15m27s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn10_global038_01h12m37s-01h15m27s.mp4",
+    "text_preview": "So Mr. Chair through you. So with a zoning um basically when it comes to a yes it has agricultural uses. We've used it as a holding zone because that zone is a little bit easier to reszone. Um it's probably the lowest in"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 4526.64,
+    "end": 4560.31,
+    "hms": "01h15m27s-01h16m00s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn08_global039_01h15m27s-01h16m00s.mp4",
+    "text_preview": "Yeah I remember back the um infamous 10acre uh parcel off of Ridge Road that kind of started the whole idea of this baseline zoning upon annexation. uh was originally proposed with the annexation to have an NR3 zone and "
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 4560.32,
+    "end": 4686.63,
+    "hms": "01h16m00s-01h18m07s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn11_global040_01h16m00s-01h18m07s.mp4",
+    "text_preview": "and chair members of the of the commission Connor did did speak to a very important point is it primarily took took on the role of a holding zone because of fees that were associated for parks. um the impact fees for par"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 5,
+    "start": 4686.64,
+    "end": 4700.47,
+    "hms": "01h18m07s-01h18m20s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn05_global041_01h18m07s-01h18m20s.mp4",
+    "text_preview": "Does uh does the zoning have something directly to do with the property tax assessment or does the assessor assess the land use kind of independently from the zoning?"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 4700.48,
+    "end": 4867.11,
+    "hms": "01h18m20s-01h21m07s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn09_global042_01h18m20s-01h21m07s.mp4",
+    "text_preview": "Chair members of the commission. I'm not exactly certain with how their metrics work for everything. Um, zoning is a small piece of the puzzle for the assessor, but when it comes to agricultural uses, there is a the abil"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 4867.12,
+    "end": 4877.91,
+    "hms": "01h21m07s-01h21m18s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn04_global043_01h21m07s-01h21m18s.mp4",
+    "text_preview": "Any questions from the commission? general issue?"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_09_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 4877.92,
+    "end": 4882.55,
+    "hms": "01h21m18s-01h21m23s",
+    "file_name": "Speaker_09_Voice_Cluster_02_turn01_global044_01h21m18s-01h21m23s.mp4",
+    "text_preview": "M the commission? No, there's nothing further to add. Okay, thank you very much."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 4882.56,
+    "end": 4937.51,
+    "hms": "01h21m23s-01h22m18s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn05_global045_01h21m23s-01h22m18s.mp4",
+    "text_preview": "Thank you. just wanted to also go down on record that we would like to support some urban a definitions um get some laws and ordinances in place for protection and then just offer um something to look into. I know you gu"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 4937.52,
+    "end": 5426.39,
+    "hms": "01h22m18s-01h30m26s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn10_global046_01h22m18s-01h30m26s.mp4",
+    "text_preview": "Thank you. Any questions from the commission for Miss Nicely? Okay. Thank you. apologize I didn't mention this earlier, but uh Miss Nicer reminded me that through the discussions with the latest annexation action, we hav"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 6,
+    "start": 5426.4,
+    "end": 5602.79,
+    "hms": "01h30m26s-01h33m23s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn06_global047_01h30m26s-01h33m23s.mp4",
+    "text_preview": "So, in um our use table, there are some uses that we require certain parking for employees versus um customers. And then in other cases, so like general office, you're just required a certain number of spaces based on th"
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 5602.8,
+    "end": 5699.83,
+    "hms": "01h33m23s-01h35m00s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn11_global048_01h33m23s-01h35m00s.mp4",
+    "text_preview": "Yes. So, Mr. sure if I have at least written down that there there's at least three that I think maybe four um that I've heard. So multif family obviously being number one. Um then we've got block size, urban farm defini"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_11_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 5699.84,
+    "end": 5928.71,
+    "hms": "01h35m00s-01h38m49s",
+    "file_name": "Speaker_11_Voice_Cluster_10_turn01_global049_01h35m00s-01h38m49s.mp4",
+    "text_preview": "Eric, one quick question for staff. Sorry if I'm blanking, but what did council did council give any directive on these as well? I'm just curious if we can maybe align a few of these or if just to make sure that we're no"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 5928.72,
+    "end": 5956.95,
+    "hms": "01h38m49s-01h39m17s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn11_global050_01h38m49s-01h39m17s.mp4",
+    "text_preview": "Chair, I also think I might have a stab at a motion if they'd be if people would be willing to hear it. Hold on a second, Lonnie. I just had one more comment to make to follow up on Charles last discussion. I while the f"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 5956.96,
+    "end": 6003.19,
+    "hms": "01h39m17s-01h40m03s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn12_global051_01h39m17s-01h40m03s.mp4",
+    "text_preview": "Miss Mr. Chair through you. If as long as we can kind of get everything in order of where it's referenced throughout the entire UDC, you're right. It probably is lowhanging fruit. be simple to just write an ordinance tha"
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 7,
+    "start": 6003.2,
+    "end": 6010.39,
+    "hms": "01h40m03s-01h40m10s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn07_global052_01h40m03s-01h40m10s.mp4",
+    "text_preview": "Okay. If there's no other discussing, uh I think I'll go back to Lonnie for his proposed motion."
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 6010.4,
+    "end": 6039.91,
+    "hms": "01h40m10s-01h40m40s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn12_global053_01h40m10s-01h40m40s.mp4",
+    "text_preview": "Uh chair through you. Uh I move to acknowledge receipt of the annual review report and further staff to uh priorities available time to investigate the following uh the multif family parking urban farm and block length s"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 13,
+    "start": 6049.36,
+    "end": 6055.75,
+    "hms": "01h40m49s-01h40m56s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn13_global054_01h40m49s-01h40m56s.mp4",
+    "text_preview": "Uh, chair through I just want to make sure that staff under is that acceptable to them for that?"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 6055.76,
+    "end": 6058.23,
+    "hms": "01h40m56s-01h40m58s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn02_global055_01h40m56s-01h40m58s.mp4",
+    "text_preview": "M chair through you. I would say that's acceptable."
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 6058.24,
+    "end": 6089.11,
+    "hms": "01h40m58s-01h41m29s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn06_global056_01h40m58s-01h41m29s.mp4",
+    "text_preview": "Okay. call the role. Hi. Hi. Megan Connor. Hi. [Bob Matia.] I Boyd Wiggle. I"
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 6089.12,
+    "end": 6550.15,
+    "hms": "01h41m29s-01h49m10s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn12_global057_01h41m29s-01h49m10s.mp4",
+    "text_preview": "Mr. Chair, that acknowledgement passes. agenda and the other uh next section is other business and staff announcements. So, I guess real quick before we hop into number six on the agenda, um just for I guess the public's"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 14,
+    "start": 6550.16,
+    "end": 6604.15,
+    "hms": "01h49m10s-01h50m04s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn14_global058_01h49m10s-01h50m04s.mp4",
+    "text_preview": "Do you have the ability to track the time? Do you have a countdown clock we could use? Yes, we do. We'd be able to figure that out. And uh and one more question on the previous slide about the uh public hearing process a"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 6604.16,
+    "end": 6614.87,
+    "hms": "01h50m04s-01h50m15s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn13_global059_01h50m04s-01h50m15s.mp4",
+    "text_preview": "Chair through to the commission. I believe you all have done that before. It's not necessarily a requirement. So, it's if you all feel like that."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 6614.88,
+    "end": 6683.27,
+    "hms": "01h50m15s-01h51m23s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn13_global060_01h50m15s-01h51m23s.mp4",
+    "text_preview": "And then, Mr. Chair, I'll just add with the time limits. Um, I think we've only done a time limit at planning commission once. Council does it all the time when there's a ton of public comment. Um, they actually did it l"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 8,
+    "start": 6683.28,
+    "end": 6691.11,
+    "hms": "01h51m23s-01h51m31s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn08_global061_01h51m23s-01h51m31s.mp4",
+    "text_preview": "a question, do you have to set that time limit right at the beginning of the public comments or can you sort of set it in the middle of the public comments?"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 6691.12,
+    "end": 7133.99,
+    "hms": "01h51m31s-01h58m54s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn14_global062_01h51m31s-01h58m54s.mp4",
+    "text_preview": "Mr. Chair, would have to be at the beginning and council's done three minutes. You could do five minutes. It's kind of what you decide. I guess as a commission um you could even maybe at the beginning of every year maybe"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 15,
+    "start": 7134.0,
+    "end": 7166.39,
+    "hms": "01h58m54s-01h59m26s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn15_global063_01h58m54s-01h59m26s.mp4",
+    "text_preview": "Uh, chair, I do have a comment on that last slide. I do want to appreciate I do appreciate what staff has added in this past year within their staff reports. Uh they have added that public comment section which I do appr"
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 15,
+    "start": 7166.4,
+    "end": 7296.39,
+    "hms": "01h59m26s-02h01m36s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn15_global064_01h59m26s-02h01m36s.mp4",
+    "text_preview": "Thank you Commissioner Olsen. And what we do do with public comment is we try to be neutral on that is if we'll say we have received five comments from the neighbors. Generally they have been opposed to the project for r"
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_01_Voice_Cluster_08",
+    "speaker_turn": 9,
+    "start": 7296.4,
+    "end": 7308.15,
+    "hms": "02h01m36s-02h01m48s",
+    "file_name": "Speaker_01_Voice_Cluster_08_turn09_global065_02h01m36s-02h01m48s.mp4",
+    "text_preview": "Charles, in that disclosure section at the beginning, is that the time to uh say we have a conflict of interest on one of the items and we would like to be excused when it comes time for that."
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_12_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 7308.16,
+    "end": 7710.63,
+    "hms": "02h01m48s-02h08m31s",
+    "file_name": "Speaker_12_Meeting_Chair_turn01_global066_02h01m48s-02h08m31s.mp4",
+    "text_preview": "Okay. that also. the appropriate time. That would be the appropriate time to identify if you have a conflict of interest, which I'll just jump to that really quick. So, a conflict of interest is a situation in which an i"
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_07_Voice_Cluster_05",
+    "speaker_turn": 16,
+    "start": 7710.64,
+    "end": 7792.95,
+    "hms": "02h08m31s-02h09m53s",
+    "file_name": "Speaker_07_Voice_Cluster_05_turn16_global067_02h08m31s-02h09m53s.mp4",
+    "text_preview": "Yeah. And and chair, members of of the commission for county pocket uh annexations, we had a landing page specifically for all the residents that were involved because they were the ones that needed to have that communic"
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 16,
+    "start": 7792.96,
+    "end": 7826.55,
+    "hms": "02h09m53s-02h10m27s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn16_global068_02h09m53s-02h10m27s.mp4",
+    "text_preview": "I I have a little question about public information. I I love the GIS map and I drill into that on individual properties that I'm just curious about, not necessarily development stuff, but what I've seen some lately is u"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 7826.56,
+    "end": 7886.47,
+    "hms": "02h10m27s-02h11m26s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn14_global069_02h10m27s-02h11m26s.mp4",
+    "text_preview": "and there's there's a way you can fi figure it out pretty quickly when you look at the mailing address and then put that mailing address in and track it to the parent parcel of where that mailing address goes and see the"
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 7886.48,
+    "end": 7891.44,
+    "hms": "02h11m26s-02h11m31s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn07_global070_02h11m26s-02h11m31s.mp4",
+    "text_preview": "So, that's all the business we're adjourned. Thank you."
+  }
+]
