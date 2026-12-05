@@ -959,6 +959,19 @@
       "speakers": 11,
       "clips": 70,
       "status": "published"
+    },
+    "cochwy-March_2_2026_Cheyenne_Planning_Commission_Meeting": {
+      "identifier": "cochwy-March_2_2026_Cheyenne_Planning_Commission_Meeting",
+      "date": "2026-06-18",
+      "title": "March 2, 2026, Cheyenne Planning Commission Meeting",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-06-18-ion_Meeting",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-06-18-ion_Meeting",
+      "index_path": "speaker-videos/2026-06-18_March_2_2026_Cheyenne_Planning_Commission_Meeting/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-06-18_March_2_2026_Cheyenne_Planning_Commission_Meeting/episode.json",
+      "speakers": 13,
+      "clips": 129,
+      "status": "published"
     }
   }
 }
