@@ -1,0 +1,51 @@
+{
+  "identifier": "cochwy-Work_Session_-_Juvenile_Justice_Taskforce_-_06-26-26",
+  "title": "Work Session - Juvenile Justice Taskforce - 06-26-26",
+  "date": "2026-06-27",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-06-27-_-_06-26-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-06-27-_-_06-26-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Work_Session_-_Juvenile_Justice_Taskforce_-_06-26-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Work_Session_-_Juvenile_Justice_Taskforce_-_06-26-26/Work_Session_-_Juvenile_Justice_Taskforce_-_06-26-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Judge_Ron",
+      "clips_count": 1,
+      "size_bytes": 2307857,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-27-_-_06-26-26/Speaker_01_Judge_Ron_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 10,
+      "size_bytes": 9882372,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-27-_-_06-26-26/Speaker_02_Voice_Cluster_01_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_02",
+      "clips_count": 12,
+      "size_bytes": 263963261,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-27-_-_06-26-26/Speaker_03_Voice_Cluster_02_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_06",
+      "clips_count": 8,
+      "size_bytes": 179030790,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-27-_-_06-26-26/Speaker_04_Voice_Cluster_06_08_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_03",
+      "clips_count": 5,
+      "size_bytes": 40059316,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-27-_-_06-26-26/Speaker_05_Voice_Cluster_03_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_04",
+      "clips_count": 3,
+      "size_bytes": 3069911,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-27-_-_06-26-26/Speaker_06_Voice_Cluster_04_03_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 39
+}
