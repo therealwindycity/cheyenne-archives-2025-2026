@@ -1,0 +1,402 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 52.8,
+    "end": 101.84,
+    "hms": "00h00m53s-00h01m42s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h00m53s-00h01m42s.mp4",
+    "text_preview": "Welcome to the July 7th, 2026 meeting of meeting to order. If you're in the room, vibrator or mute and making public to make public comment online, use the you know you can unmute yourself. Uh, chair. And with that, cler"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 101.84,
+    "end": 123.16,
+    "hms": "00h01m42s-00h02m03s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn01_global002_00h01m42s-00h02m03s.mp4",
+    "text_preview": "And the staff report Do we have Mr. Aean online? You want to handle it, Tom?"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 129.6,
+    "end": 202.24,
+    "hms": "00h02m10s-00h03m22s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global003_00h02m10s-00h03m22s.mp4",
+    "text_preview": "Yes, please. committee, Tom Cop, city engineer. Um obviously the resolution for receiving school. Um the amount is appears to be associated safe routes to school project And if there's any questions, I will try ability. "
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 202.24,
+    "end": 224.64,
+    "hms": "00h03m22s-00h03m45s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn02_global004_00h03m22s-00h03m45s.mp4",
+    "text_preview": "Any other questions for staff from Seeing none, we'll go to public comment in the room. online. What's your pleasure,"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 224.64,
+    "end": 232.88,
+    "hms": "00h03m45s-00h03m53s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global005_00h03m45s-00h03m53s.mp4",
+    "text_preview": "Been moved by Councilman White, second comments or questions? All in favor"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 232.88,
+    "end": 388.56,
+    "hms": "00h03m53s-00h06m29s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn01_global006_00h03m53s-00h06m29s.mp4",
+    "text_preview": "I. unanimous. The recommendation of the the next meeting of the governing body. agreement between the city of Cheyenne 8.37 acres of land at the northwest Street. the finance committee. For the record, I can get us start"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 388.56,
+    "end": 407.28,
+    "hms": "00h06m29s-00h06m47s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn04_global007_00h06m29s-00h06m47s.mp4",
+    "text_preview": "Mr. Chair, I move to approve in an per month for the term of 50 years. White, second by Councilman Wolf. Any saying none. All in favor signify by"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 407.28,
+    "end": 410.0,
+    "hms": "00h06m47s-00h06m50s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn03_global008_00h06m47s-00h06m50s.mp4",
+    "text_preview": "Any opposed?"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 410.0,
+    "end": 416.48,
+    "hms": "00h06m50s-00h06m56s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn05_global009_00h06m50s-00h06m56s.mp4",
+    "text_preview": "The recommendation of the finance meeting of the governing body with"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_04_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 416.48,
+    "end": 797.72,
+    "hms": "00h06m56s-00h13m18s",
+    "file_name": "Speaker_04_Meeting_Clerk_turn01_global010_00h06m56s-00h13m18s.mp4",
+    "text_preview": "number 32F 2026 to 2027 collective labor and Cheyenne firefighters local union Firefighters. the finance committee, for the record, or I guess February, March, um the city contract and we came to an agreement. Um it was "
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 798.16,
+    "end": 863.76,
+    "hms": "00h13m18s-00h14m24s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn02_global011_00h13m18s-00h14m24s.mp4",
+    "text_preview": "Uh thank you, Mr. Chairman. Uh through to thank you. I want to thank Mr. Brody put have put into this. It was a think we're really appreciative. And I you're asking us to do is to approve that's all sort of in in another"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 863.76,
+    "end": 873.28,
+    "hms": "00h14m24s-00h14m33s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn04_global012_00h14m24s-00h14m33s.mp4",
+    "text_preview": "Any other comments or questions from the go to public comment in the room."
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 873.28,
+    "end": 932.92,
+    "hms": "00h14m33s-00h15m33s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn01_global013_00h14m33s-00h15m33s.mp4",
+    "text_preview": "Yes sir. Tolmes, president of Shine Firefighters Uh, so regarding this contract, we are labor agreement to move forward in the changes being being made beyond the negotiation meeting. Despite this body without further in"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 933.44,
+    "end": 954.52,
+    "hms": "00h15m33s-00h15m55s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn05_global014_00h15m33s-00h15m55s.mp4",
+    "text_preview": "Thank you, sir. Mr. Chair. I would just like to get some Brody, be removed or the mayor."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 956.88,
+    "end": 1014.88,
+    "hms": "00h15m57s-00h16m55s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn03_global015_00h15m57s-00h16m55s.mp4",
+    "text_preview": "Mr. Chairman, through you to the the comment made by U. President Toms. is there was been some question as to know, the contract says 20, but for the been operating as if it's 22. Um the uh that effective that date the m"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 1014.88,
+    "end": 1053.96,
+    "hms": "00h16m55s-00h17m34s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn06_global016_00h16m55s-00h17m34s.mp4",
+    "text_preview": "Thank you. Any other public comment in the room? comment online. Seeing none, we'll come back to the Mr. Chair, I move to approve. Second. Moved by Councilman White. Second by or questions?"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 1054.56,
+    "end": 1108.72,
+    "hms": "00h17m35s-00h18m29s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn06_global017_00h17m35s-00h18m29s.mp4",
+    "text_preview": "Councilman Wolf. you. Um, just a brief comment. I'm not making a decision on removing this um would be we leave that discussion to the pursue it there um they can. Um but I'm it uh now. Thank you. All in favor signify by"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 1108.72,
+    "end": 1162.4,
+    "hms": "00h18m29s-00h19m22s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn04_global018_00h18m29s-00h19m22s.mp4",
+    "text_preview": "Uh, good afternoon, Chair. Um, committee Shine Fire Rescue. Uh the agreement for awarded to the city of Cheyenne from the through our SHSP grant which is a state this grant award is for $92,18 funds for the grant include"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 1162.4,
+    "end": 1195.88,
+    "hms": "00h19m22s-00h19m56s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn07_global019_00h19m22s-00h19m56s.mp4",
+    "text_preview": "Questions or comments for the committee for Chief Dy? comment in the room. Any public comment in the room? comment online. Any public comment online? your pleasure? award in amount of 92,1,280."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 1196.88,
+    "end": 1215.16,
+    "hms": "00h19m57s-00h20m15s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn01_global020_00h19m57s-00h20m15s.mp4",
+    "text_preview": "Been moved by Councilman Moody. Second discussions? Mr. Moody did read it the way it's report, but it needs to be $92,18. The two was a typo."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 1215.84,
+    "end": 1218.84,
+    "hms": "00h20m16s-00h20m19s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn08_global021_00h20m16s-00h20m19s.mp4",
+    "text_preview": "92,18."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 1220.48,
+    "end": 1256.4,
+    "hms": "00h20m20s-00h20m56s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn07_global022_00h20m20s-00h20m56s.mp4",
+    "text_preview": "I'll second the correction. Councilman White. Any further saying I any recommendation of the finance committee body will be to approve. Next item, between the city of Cheyenne and the use of city-owned land and buildings"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 1256.4,
+    "end": 1325.68,
+    "hms": "00h20m56s-00h22m06s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn02_global023_00h20m56s-00h22m06s.mp4",
+    "text_preview": "Staff report. wreck and events. uh before you for your with CFD for as long as I could remember Absuraka in the brown lot which used to changes to thisou uh but it's a process for any questions. committee for director Sa"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 1325.68,
+    "end": 1340.0,
+    "hms": "00h22m06s-00h22m20s",
+    "file_name": "Speaker_04_Meeting_Clerk_turn02_global024_00h22m06s-00h22m20s.mp4",
+    "text_preview": "number 34B, consideration of bid number for a contract between the city of 2026 Dell range overlay project."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 1340.0,
+    "end": 1412.56,
+    "hms": "00h22m20s-00h23m33s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn05_global025_00h22m20s-00h23m33s.mp4",
+    "text_preview": "Daff report. construction manager. Before you and for between city and Simon contractors for project is a continuation of the Dell year that completed just uh west of up to um Uh we did receive three bids with at $1,26,5"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 1412.56,
+    "end": 1454.0,
+    "hms": "00h23m33s-00h24m14s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn08_global026_00h23m33s-00h24m14s.mp4",
+    "text_preview": "Mr. Chair, I move to accept in an amount not to exceed 1 million $26,52. Councilman Wolf. Any further discussion Seeing none, all in favor signify by Any opposed? Seeing that that vote is finance committee would be to ac"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 1454.0,
+    "end": 1594.16,
+    "hms": "00h24m14s-00h26m34s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn06_global027_00h24m14s-00h26m34s.mp4",
+    "text_preview": "staff report before you and for your consideration of Cheyenne and Simon Contractors again we did receive five bids for this $1,838,27.50. a little bit on this project as to how pavement management program. As you all we"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 1594.16,
+    "end": 1617.36,
+    "hms": "00h26m34s-00h26m57s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn09_global028_00h26m34s-00h26m57s.mp4",
+    "text_preview": "comments or questions for Mr. Klein from the committee. Any public comment in the room? Any public comment online? Okay, back to"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 1617.36,
+    "end": 1633.16,
+    "hms": "00h26m57s-00h27m13s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn02_global029_00h26m57s-00h27m13s.mp4",
+    "text_preview": "Mr. Chairman? exceed 1,838,000 uh and 27 838,27"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 1634.48,
+    "end": 1654.4,
+    "hms": "00h27m14s-00h27m34s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn09_global030_00h27m14s-00h27m34s.mp4",
+    "text_preview": "Second move by council will second by All in favor signify by saying I. No opposed. Seeing that that vote is finance committee at the next meeting, the or accept the bid. Next item,"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_04_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 1654.4,
+    "end": 1664.88,
+    "hms": "00h27m34s-00h27m45s",
+    "file_name": "Speaker_04_Meeting_Clerk_turn03_global031_00h27m34s-00h27m45s.mp4",
+    "text_preview": "Number 34D, consideration of bid number for a contract between the city of Construction Incorporated for the 2026"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 1664.88,
+    "end": 1757.32,
+    "hms": "00h27m45s-00h29m17s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn07_global032_00h27m45s-00h29m17s.mp4",
+    "text_preview": "Staff report before you in your consideration is the Miller and Suns construction for the a as with the last project, this does streets. In this case would be Concord accept a slurry, but still we can get Um, another pos"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 1764.0,
+    "end": 1788.16,
+    "hms": "00h29m24s-00h29m48s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn03_global033_00h29m24s-00h29m48s.mp4",
+    "text_preview": "Apparently not my math skills. committee? Councilman Wolf, Doug, thank you for all I I guess. Um, that we we do work with and we have"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 1788.16,
+    "end": 1844.32,
+    "hms": "00h29m48s-00h30m44s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn08_global034_00h29m48s-00h30m44s.mp4",
+    "text_preview": "Through you, Mr. Chairman, yes, they project in quite some time, but they I believe the last two years contracts where they do the corner repairs. They for developers um in subdivisions with primarily a concrete company,"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 1844.32,
+    "end": 1852.12,
+    "hms": "00h30m44s-00h30m52s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn10_global035_00h30m44s-00h30m52s.mp4",
+    "text_preview": "Mr. Chair, I move to accept an amount not to exceed 1,838,027."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 1855.2,
+    "end": 1860.56,
+    "hms": "00h30m55s-00h31m01s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn04_global036_00h30m55s-00h31m01s.mp4",
+    "text_preview": "Uh, Mr. Chairman, can we read the um"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 10,
+    "start": 1860.56,
+    "end": 1867.72,
+    "hms": "00h31m01s-00h31m08s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn10_global037_00h31m01s-00h31m08s.mp4",
+    "text_preview": "Yeah, you were one of"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 1867.76,
+    "end": 1871.48,
+    "hms": "00h31m08s-00h31m11s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn05_global038_00h31m08s-00h31m11s.mp4",
+    "text_preview": "uh D is 1,877,000."
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 1872.0,
+    "end": 2100.08,
+    "hms": "00h31m12s-00h35m00s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn11_global039_00h31m12s-00h35m00s.mp4",
+    "text_preview": "Excuse me. 1,877,787.35 Councilman Wolf. Any further discussion? Seeing that that votes unanimous. The at the next meeting of the governing item, S-22-26 Cheyenne and Legacy Construction Group erosion mitigation project."
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 11,
+    "start": 2100.08,
+    "end": 2115.44,
+    "hms": "00h35m00s-00h35m15s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn11_global040_00h35m00s-00h35m15s.mp4",
+    "text_preview": "I. committee will be to postpone for two business more business before this committee, we are adjourned. That"
+  }
+]
