@@ -1,0 +1,692 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 19.36,
+    "end": 47.99,
+    "hms": "00h00m19s-00h00m48s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn01_global001_00h00m19s-00h00m48s.mp4",
+    "text_preview": "Well, it's uh 6:02 on May 18th, 2026. I'll call this meeting of the Cheyenne uh City Cheyenne Planning Commission to order. Uh will staff please call a roll. here. Daryl Hibbons."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 50.88,
+    "end": 53.19,
+    "hms": "00h00m51s-00h00m53s",
+    "file_name": "Speaker_02_Voice_Cluster_09_turn01_global002_00h00m51s-00h00m53s.mp4",
+    "text_preview": "present remotely."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 53.2,
+    "end": 60.87,
+    "hms": "00h00m53s-00h01m01s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn01_global003_00h00m53s-00h01m01s.mp4",
+    "text_preview": "Tony Lair here. Bob Mati here. Amy Hernandez"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 60.88,
+    "end": 62.95,
+    "hms": "00h01m01s-00h01m03s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn01_global004_00h01m01s-00h01m03s.mp4",
+    "text_preview": "present via Zoom."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 62.96,
+    "end": 64.47,
+    "hms": "00h01m03s-00h01m04s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn02_global005_00h01m03s-00h01m04s.mp4",
+    "text_preview": "Boyd Wiggum"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 65.36,
+    "end": 1280.55,
+    "hms": "00h01m05s-00h21m21s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn02_global006_00h01m05s-00h21m21s.mp4",
+    "text_preview": "Mr. Chair, we do have a quorum. is approval of agenda. Are there any modifications to the agenda requested? Okay, we don't have any minutes. Are there any disclosures of conflicts of interest, exparte, communications, lo"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_07_Hot_Springs",
+    "speaker_turn": 1,
+    "start": 1280.56,
+    "end": 1614.71,
+    "hms": "00h21m21s-00h26m55s",
+    "file_name": "Speaker_07_Hot_Springs_turn01_global007_00h21m21s-00h26m55s.mp4",
+    "text_preview": "Do I It kind of looks to me like those would be the radi around what would otherwise be the kind of facilities that we're trying to avoid, the child care centers, the the schools, churches, etc. Is am I reading that righ"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 1614.72,
+    "end": 2167.91,
+    "hms": "00h26m55s-00h36m08s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn03_global008_00h26m55s-00h36m08s.mp4",
+    "text_preview": "Jerry, correct? The on this map through Commissioner Lar on this map the area that is highlighted that yellow that is unincorporated county. So the only area that is in the city limits right now is this CB zoned parcel o"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 2169.12,
+    "end": 2823.51,
+    "hms": "00h36m09s-00h47m04s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn04_global009_00h36m09s-00h47m04s.mp4",
+    "text_preview": "I I think we're talking about the map now. I think we've got further propos uh proposal and then we'll try to address the text there would need to in the future. Um the remainder of the presentation uh talks a little bit"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 2823.52,
+    "end": 2828.39,
+    "hms": "00h47m04s-00h47m08s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn03_global010_00h47m04s-00h47m08s.mp4",
+    "text_preview": "T. That is correct,"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 2830.64,
+    "end": 4834.15,
+    "hms": "00h47m11s-01h20m34s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn05_global011_00h47m11s-01h20m34s.mp4",
+    "text_preview": "Chair. Through you, I now I'm looking on the staff report toward the end of page 11, first top of page 12, uh, amendment text, regional entertainment overlay district, and there's an A, B, C, and D, but I'm down in D. Pe"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 4834.16,
+    "end": 4839.59,
+    "hms": "01h20m34s-01h20m40s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn02_global012_01h20m34s-01h20m40s.mp4",
+    "text_preview": "Okay, thank you. It's been moved. Do I have a second?"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 4840.56,
+    "end": 4852.15,
+    "hms": "01h20m41s-01h20m52s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn06_global013_01h20m41s-01h20m52s.mp4",
+    "text_preview": "It's been seconded by Commissioner Leair. Um discussion by the commission or proposed amendments to the motion."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 4853.12,
+    "end": 4855.83,
+    "hms": "01h20m53s-01h20m56s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn04_global014_01h20m53s-01h20m56s.mp4",
+    "text_preview": "Uh, Commissioner Leair,"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 7,
+    "start": 4855.84,
+    "end": 4886.07,
+    "hms": "01h20m56s-01h21m26s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn07_global015_01h20m56s-01h21m26s.mp4",
+    "text_preview": "I would propose to amend the motion to exclude under the amended text 5.6.10D to exclude the bars and liquor stores in that list of newly permitted uses."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 4886.08,
+    "end": 4929.75,
+    "hms": "01h21m26s-01h22m10s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn05_global016_01h21m26s-01h22m10s.mp4",
+    "text_preview": "Okay, I'll take your proposal as a motion to amend. Do we have a second to the to the motion to amend? it looks like Commissioner Trip is looking for that the bottom of page 11, top of page 12. Do I have a second for dis"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 8,
+    "start": 4929.76,
+    "end": 5168.31,
+    "hms": "01h22m10s-01h26m08s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn08_global017_01h22m10s-01h26m08s.mp4",
+    "text_preview": "Okay. Thank you. It's been the motion to amend has been seconded by Commissioner Trip. Now we can talk about it. Any members of the commission want to talk about removing the bars and the liquor stores from the list of w"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 5175.28,
+    "end": 5188.79,
+    "hms": "01h26m15s-01h26m29s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn06_global018_01h26m15s-01h26m29s.mp4",
+    "text_preview": "Yes. Bob Mati. No. Tony Lair. Yes. Megan Connor. No."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 5188.8,
+    "end": 5207.59,
+    "hms": "01h26m29s-01h26m48s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn03_global019_01h26m29s-01h26m48s.mp4",
+    "text_preview": "Mr. Chair, that amendment fails. Okay. Thank you. Any other further discussion? uh proposed amendments to to the proposed code. Commissioner Trip."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 9,
+    "start": 5207.6,
+    "end": 5248.87,
+    "hms": "01h26m48s-01h27m29s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn09_global020_01h26m48s-01h27m29s.mp4",
+    "text_preview": "Yes, Chairman. I have a proposed amendment on page 12 of the staff report. So, it' be under um 5.73 gaming centers section A. So, the language where it says child care center operating as sole primary use of independent "
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 5248.88,
+    "end": 5275.27,
+    "hms": "01h27m29s-01h27m55s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn04_global021_01h27m29s-01h27m55s.mp4",
+    "text_preview": "thank you. Is that Commissioner Connor? the amendment, please? [This is Commissioner Connor. I seconded that.] Okay. Thank you. discussion? Uh would Commissioner Trip like to explain his amendment?"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 10,
+    "start": 5275.28,
+    "end": 5401.75,
+    "hms": "01h27m55s-01h30m02s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn10_global022_01h27m55s-01h30m02s.mp4",
+    "text_preview": "Yes. My my amendment would is based on this child care center at time of application would make it so if there's a child care in that area that would apply to that 500 ft rule. So it wouldn't be the sole building. So my "
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 5404.56,
+    "end": 5426.79,
+    "hms": "01h30m05s-01h30m27s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn07_global023_01h30m05s-01h30m27s.mp4",
+    "text_preview": "Hi Justin Trip. Hi Bob Mati. Yes. Amy Hernandez. Yes. Tony Alert. No, Mr. Chair, that amendment passes."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 11,
+    "start": 5426.8,
+    "end": 5490.47,
+    "hms": "01h30m27s-01h31m30s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn11_global024_01h30m27s-01h31m30s.mp4",
+    "text_preview": "Okay, thank you. And Commissioner Trip, be sure to touch your your button so we can rec record your vote. Okay, we've got that amendment passes. Any other discussion? Any other proposed amendments? I don't think I can of"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 5490.48,
+    "end": 5505.91,
+    "hms": "01h31m30s-01h31m46s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn08_global025_01h31m30s-01h31m46s.mp4",
+    "text_preview": "yes. Justin Trip, yes. Amy Hernandez, I Tony Lair, yes. Megan Connor, no."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 12,
+    "start": 5505.92,
+    "end": 6659.51,
+    "hms": "01h31m46s-01h51m00s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn12_global026_01h31m46s-01h51m00s.mp4",
+    "text_preview": "Mr. Chair, that motion passes. Will staff please read item B into the record? P or PLTA-26-2 carports text. offer offer its report. Chair, members of the commission counterweight, planning and development department. All"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_08_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 6659.52,
+    "end": 6679.75,
+    "hms": "01h51m00s-01h51m20s",
+    "file_name": "Speaker_08_Voice_Cluster_08_turn01_global027_01h51m00s-01h51m20s.mp4",
+    "text_preview": "But you said 25 by 30 that [Well, 20 20 by] 20 by 30. Yep. the the carport in that lower right hand corner, is that 600? Would that meet the 600 square foot limitation?"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 13,
+    "start": 6680.16,
+    "end": 6841.67,
+    "hms": "01h51m20s-01h54m02s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn13_global028_01h51m20s-01h54m02s.mp4",
+    "text_preview": "bothers me having two cars sitting there, Mr. Chair through you. Um I don't know the exact measurements on that one. Um more than likely it could be like a 12 by It probably meets the 600, I should say. Just based on kin"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_02_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 6841.68,
+    "end": 6977.59,
+    "hms": "01h54m02s-01h56m18s",
+    "file_name": "Speaker_02_Voice_Cluster_09_turn02_global029_01h54m02s-01h56m18s.mp4",
+    "text_preview": "Well, Mr. share just a comment from Zoom. I'm actually kind of horrified to see them out in front because the last thing I want to see driving down the streets of Cheyenne is carports down every street, especially as the"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 14,
+    "start": 6977.6,
+    "end": 6987.19,
+    "hms": "01h56m18s-01h56m27s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn14_global030_01h56m18s-01h56m27s.mp4",
+    "text_preview": "Director Bloom. And I I guess Commissioner, is there a question in there for staff to respond to?"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_02_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 6988.8,
+    "end": 6993.67,
+    "hms": "01h56m29s-01h56m34s",
+    "file_name": "Speaker_02_Voice_Cluster_09_turn03_global031_01h56m29s-01h56m34s.mp4",
+    "text_preview": "Yeah. How did How did they study how it affects property values, I guess?"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 15,
+    "start": 6993.68,
+    "end": 7114.79,
+    "hms": "01h56m34s-01h58m35s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn15_global032_01h56m34s-01h58m35s.mp4",
+    "text_preview": "Okay. Chair, I just wanted to provide some clarification on how the assessor sets um property values. Um, property values in Wyoming are based off of construction value of a property and then they're weighted on um, cond"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_02_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 7114.8,
+    "end": 7150.47,
+    "hms": "01h58m35s-01h59m10s",
+    "file_name": "Speaker_02_Voice_Cluster_09_turn04_global033_01h58m35s-01h59m10s.mp4",
+    "text_preview": "Okay. Thank you. I guess with that response, Mr. Chairman, I when I look at this, what I would like to see is uh if they would like a carport out front is something similar to how we allow chickens at somebody's house. T"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 7150.48,
+    "end": 7153.03,
+    "hms": "01h59m10s-01h59m13s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn09_global034_01h59m10s-01h59m13s.mp4",
+    "text_preview": "Okay. Thank you,"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 16,
+    "start": 7153.04,
+    "end": 8165.03,
+    "hms": "01h59m13s-02h16m05s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn16_global035_01h59m13s-02h16m05s.mp4",
+    "text_preview": "Mr. Chair. Three, you have a question. Um, Commissioner Hernandez. [Yes.] So, kind of going off what Megan just mentioned. Um, so is there so somebody can just go out there and just build a carport as along, you know, as"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 8167.2,
+    "end": 8181.35,
+    "hms": "02h16m07s-02h16m21s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn10_global036_02h16m07s-02h16m21s.mp4",
+    "text_preview": "It's been seconded by Commissioner Trip. discussion or amendment by the commission. Any commissioners worth want to speak?"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_10_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 8181.36,
+    "end": 8183.51,
+    "hms": "02h16m21s-02h16m24s",
+    "file_name": "Speaker_10_Voice_Cluster_04_turn01_global037_02h16m21s-02h16m24s.mp4",
+    "text_preview": "Mr. Chair, I commissioner"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 17,
+    "start": 8183.52,
+    "end": 8284.71,
+    "hms": "02h16m24s-02h18m05s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn17_global038_02h16m24s-02h18m05s.mp4",
+    "text_preview": "move I am moved to make an amendment. [Okay.] I would like to change the definition of a carport to read a carport functions to offer limited overhead protection to vehicles. Period. No, sorry. Limited overhead protectio"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 8286.24,
+    "end": 8318.31,
+    "hms": "02h18m06s-02h18m38s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn05_global039_02h18m06s-02h18m38s.mp4",
+    "text_preview": "It's been moved by moved to amend by Commissioner Lair and seconded by Commissioner Mate. Any discussion of the proposed amendment Zoom. Comments, discussion hearing. None. Staff please call RO on the amendment. Megan Co"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 8320.8,
+    "end": 8334.87,
+    "hms": "02h18m41s-02h18m55s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn11_global040_02h18m41s-02h18m55s.mp4",
+    "text_preview": "Amy Hernandez, yes. Justin Trip, yes. Tony Lair, I Mia, yes. Mr. Chair, that amendment passes."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 18,
+    "start": 8334.88,
+    "end": 9005.35,
+    "hms": "02h18m55s-02h30m05s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn18_global041_02h18m55s-02h30m05s.mp4",
+    "text_preview": "Okay, thank you. We're back on the main motion as amended. Any other further discussion from the commission? Mr. Chair, through you. This isn't an amendment yet, but I I also like the idea of not letting that carport be "
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_08_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 9005.36,
+    "end": 9010.15,
+    "hms": "02h30m05s-02h30m10s",
+    "file_name": "Speaker_08_Voice_Cluster_08_turn02_global042_02h30m05s-02h30m10s.mp4",
+    "text_preview": "I would move we we make the setback five feet"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 19,
+    "start": 9010.16,
+    "end": 9021.83,
+    "hms": "02h30m10s-02h30m22s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn19_global043_02h30m10s-02h30m22s.mp4",
+    "text_preview": "set back five feet from the sidewalk. uh in addition to the two-foot proposed setback or just a five-foot setback from any sidewalk."
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_08_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 9021.84,
+    "end": 9024.63,
+    "hms": "02h30m22s-02h30m25s",
+    "file_name": "Speaker_08_Voice_Cluster_08_turn03_global044_02h30m22s-02h30m25s.mp4",
+    "text_preview": "I would say five foot from any sidewalk."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 20,
+    "start": 9024.64,
+    "end": 9053.03,
+    "hms": "02h30m25s-02h30m53s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn20_global045_02h30m25s-02h30m53s.mp4",
+    "text_preview": "Okay. And does this replace the language that's in there now? Okay. So, for the record, as I understand it, the motion is to amend 5.8.9 8.9 C1 to read front yard carport shall be set back a minimum uh of 5 ft from any s"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_08_Voice_Cluster_08",
+    "speaker_turn": 4,
+    "start": 9053.04,
+    "end": 9054.63,
+    "hms": "02h30m53s-02h30m55s",
+    "file_name": "Speaker_08_Voice_Cluster_08_turn04_global046_02h30m53s-02h30m55s.mp4",
+    "text_preview": "They go with the curb but"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 9054.64,
+    "end": 9058.39,
+    "hms": "02h30m55s-02h30m58s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn06_global047_02h30m55s-02h30m58s.mp4",
+    "text_preview": "okay curb or sidewalk. Okay. And"
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 21,
+    "start": 9058.4,
+    "end": 9072.15,
+    "hms": "02h30m58s-02h31m12s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn21_global048_02h30m58s-02h31m12s.mp4",
+    "text_preview": "oh 10 feet from the curb, five feet from the sidewalk. settlement. However, sorry, five feet from the sidewalk and 10 ft from the curb if there is no sidewalk."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 9072.16,
+    "end": 9081.43,
+    "hms": "02h31m12s-02h31m21s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn12_global049_02h31m12s-02h31m21s.mp4",
+    "text_preview": "Okay. And does that make sense? Can I call for a second?"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 22,
+    "start": 9081.68,
+    "end": 9252.47,
+    "hms": "02h31m22s-02h34m12s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn22_global050_02h31m22s-02h34m12s.mp4",
+    "text_preview": "M Mr. Chair through you. I I I was going to propose that amendment myself, but I'm stuck on C3 because C3 is even more confusing to me. But talking about the direction the airport's oriented and all those things, I I kin"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_08_Voice_Cluster_08",
+    "speaker_turn": 5,
+    "start": 9252.48,
+    "end": 9256.23,
+    "hms": "02h34m12s-02h34m16s",
+    "file_name": "Speaker_08_Voice_Cluster_08_turn05_global051_02h34m12s-02h34m16s.mp4",
+    "text_preview": "I would I would move that we apply."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_10_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 9256.24,
+    "end": 9258.23,
+    "hms": "02h34m16s-02h34m18s",
+    "file_name": "Speaker_10_Voice_Cluster_04_turn02_global052_02h34m16s-02h34m18s.mp4",
+    "text_preview": "Okay. And I don't have a second yet."
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_11_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 9258.24,
+    "end": 9259.27,
+    "hms": "02h34m18s-02h34m19s",
+    "file_name": "Speaker_11_Voice_Cluster_05_turn01_global053_02h34m18s-02h34m19s.mp4",
+    "text_preview": "I second it."
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 9259.28,
+    "end": 9267.27,
+    "hms": "02h34m19s-02h34m27s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn13_global054_02h34m19s-02h34m27s.mp4",
+    "text_preview": "Okay. It's been moved and seconded. Any further discussion? Commissioner Trip."
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 23,
+    "start": 9267.28,
+    "end": 9305.11,
+    "hms": "02h34m27s-02h35m05s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn23_global055_02h34m27s-02h35m05s.mp4",
+    "text_preview": "Yes, Chairman. My only concern putting this language in there is each property is different. So, if you have a short, you know, I don't know. I have concerns with putting five 5T in there just because I don't want to lim"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_10_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 9305.12,
+    "end": 9311.03,
+    "hms": "02h35m05s-02h35m11s",
+    "file_name": "Speaker_10_Voice_Cluster_04_turn03_global056_02h35m05s-02h35m11s.mp4",
+    "text_preview": "um point of order. I think we're discussing the the amendment. Then we can talk about the main motion. Let's stay on the amendment."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 9311.04,
+    "end": 9332.23,
+    "hms": "02h35m11s-02h35m32s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn14_global057_02h35m11s-02h35m32s.mp4",
+    "text_preview": "I withdraw my comment. with different setbacks? Anything from commissioners on Zoom roll"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 9332.24,
+    "end": 9333.51,
+    "hms": "02h35m32s-02h35m34s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn07_global058_02h35m32s-02h35m34s.mp4",
+    "text_preview": "on the amendment."
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 24,
+    "start": 9333.52,
+    "end": 9338.15,
+    "hms": "02h35m34s-02h35m38s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn24_global059_02h35m34s-02h35m38s.mp4",
+    "text_preview": "Yes, I was going to clarify. We are on the amendment. Uh Justin Trip,"
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 15,
+    "start": 9338.16,
+    "end": 9351.59,
+    "hms": "02h35m38s-02h35m52s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn15_global060_02h35m38s-02h35m52s.mp4",
+    "text_preview": "no. Megan Connor. Hi. Bob Mati. Yes. Tony Lair. Hi. Amy Hernandez."
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 9351.6,
+    "end": 9363.91,
+    "hms": "02h35m52s-02h36m04s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn08_global061_02h35m52s-02h36m04s.mp4",
+    "text_preview": "No. Mr. Chair, that amendment does pass. motion. Commissioner Leard, you had some discussion."
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 25,
+    "start": 9363.92,
+    "end": 9600.63,
+    "hms": "02h36m04s-02h40m01s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn25_global062_02h36m04s-02h40m01s.mp4",
+    "text_preview": "My discussion just is that I I agreed a lot with uh Commissioner Okconor or Connor's um comments earlier. I I'm going to vote no on the main motion. I just think aesthetically for our community and u this allowing these "
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_10_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 9600.64,
+    "end": 9601.91,
+    "hms": "02h40m01s-02h40m02s",
+    "file_name": "Speaker_10_Voice_Cluster_04_turn04_global063_02h40m01s-02h40m02s.mp4",
+    "text_preview": "okay, we've got that covered."
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 26,
+    "start": 9601.92,
+    "end": 9620.79,
+    "hms": "02h40m02s-02h40m21s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn26_global064_02h40m02s-02h40m21s.mp4",
+    "text_preview": "No matter what, they will have to be on the property. Now, if they're at zero ft, that might allow them to be at zero feet potentially, but to their property line, not to the sidewalk. You still got to be the distance fr"
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_02_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 9620.8,
+    "end": 9627.59,
+    "hms": "02h40m21s-02h40m28s",
+    "file_name": "Speaker_02_Voice_Cluster_09_turn05_global065_02h40m21s-02h40m28s.mp4",
+    "text_preview": "I just want to make sure. Thank you. Please call roll. Okay, so again, we are on the main motion. Tony Lair,"
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 16,
+    "start": 9627.6,
+    "end": 9642.47,
+    "hms": "02h40m28s-02h40m42s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn16_global066_02h40m28s-02h40m42s.mp4",
+    "text_preview": "no. Justin Trip, yes. [Bob Matio,] yes. Megan Connor, no. Amy Hernandez, yes."
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 27,
+    "start": 9642.48,
+    "end": 10042.39,
+    "hms": "02h40m42s-02h47m22s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn27_global067_02h40m42s-02h47m22s.mp4",
+    "text_preview": "Mr. Chair, that motion passes. Other business, staff announcements and chair, members of the commission, Charles Bloom, planning and development director. Um at the last meeting of the regular last regular meeting of the"
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 10042.4,
+    "end": 10051.67,
+    "hms": "02h47m22s-02h47m32s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn09_global068_02h47m22s-02h47m32s.mp4",
+    "text_preview": "Thank you. I'll accept a motion to adjurnn."
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 17,
+    "start": 10051.68,
+    "end": 10056.36,
+    "hms": "02h47m32s-02h47m36s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn17_global069_02h47m32s-02h47m36s.mp4",
+    "text_preview": "So moved. We adjourned."
+  }
+]
