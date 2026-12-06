@@ -1089,6 +1089,19 @@
       "speakers": 14,
       "clips": 471,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Data_Center_Panel": {
+      "identifier": "cochwy-Cheyenne_Data_Center_Panel",
+      "date": "2026-06-08",
+      "title": "Cheyenne Data Center Panel",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-06-08-enter_Panel",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-06-08-enter_Panel",
+      "index_path": "speaker-videos/2026-06-08_Cheyenne_Data_Center_Panel/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-06-08_Cheyenne_Data_Center_Panel/episode.json",
+      "speakers": 10,
+      "clips": 80,
+      "status": "published"
     }
   }
 }
