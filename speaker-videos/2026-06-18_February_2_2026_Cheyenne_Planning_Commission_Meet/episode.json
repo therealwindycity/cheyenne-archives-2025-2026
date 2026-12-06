@@ -1,0 +1,99 @@
+{
+  "identifier": "cochwy-February_2_2026_Cheyenne_Planning_Commission_Meeting",
+  "title": "February 2, 2026, Cheyenne Planning Commission Meeting",
+  "date": "2026-06-18",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-06-18-ion_Meeting",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-06-18-ion_Meeting",
+  "archive_embed_url": "https://archive.org/embed/cochwy-February_2_2026_Cheyenne_Planning_Commission_Meeting",
+  "archive_stream_url": "https://archive.org/download/cochwy-February_2_2026_Cheyenne_Planning_Commission_Meeting/February_2_2026_Cheyenne_Planning_Commission_Meeting.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 9,
+      "size_bytes": 14157065,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_01_Voice_Cluster_02_09_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 18,
+      "size_bytes": 34730443,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_02_Voice_Cluster_01_18_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_03",
+      "clips_count": 1,
+      "size_bytes": 213112,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_03_Voice_Cluster_03_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_09",
+      "clips_count": 1,
+      "size_bytes": 143759,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_04_Voice_Cluster_09_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_05",
+      "clips_count": 29,
+      "size_bytes": 496751782,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_05_Voice_Cluster_05_29_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_04",
+      "clips_count": 10,
+      "size_bytes": 23839224,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_06_Voice_Cluster_04_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_10",
+      "clips_count": 13,
+      "size_bytes": 36811176,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_07_Voice_Cluster_10_13_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Boyd_Wigum",
+      "clips_count": 1,
+      "size_bytes": 6986425,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_09_Boyd_Wigum_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Seth_Lloyd_Planning",
+      "clips_count": 1,
+      "size_bytes": 644375,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_10_Seth_Lloyd_Planning_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_07",
+      "clips_count": 1,
+      "size_bytes": 327939,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_11_Voice_Cluster_07_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_12_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 1358033,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_12_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_13_Meeting_Chair",
+      "clips_count": 2,
+      "size_bytes": 14190269,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_13_Meeting_Chair_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_15_Chelsea_Mc",
+      "clips_count": 1,
+      "size_bytes": 19513364,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_15_Chelsea_Mc_01_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 2168.56,
+      "hms": "00h36m09s",
+      "summary": "Item B, PUDC-25-272, agent. I"
+    }
+  ],
+  "turns_count": 88
+}
