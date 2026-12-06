@@ -1,0 +1,63 @@
+{
+  "identifier": "cochwy-May_18_2026_Cheyenne_Planning_Commission_Meeting",
+  "title": "May 18, 2026, Cheyenne Planning Commission Meeting",
+  "date": "2026-06-18",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-06-18-ion_Meeting",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-06-18-ion_Meeting",
+  "archive_embed_url": "https://archive.org/embed/cochwy-May_18_2026_Cheyenne_Planning_Commission_Meeting",
+  "archive_stream_url": "https://archive.org/download/cochwy-May_18_2026_Cheyenne_Planning_Commission_Meeting/May_18_2026_Cheyenne_Planning_Commission_Meeting.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_03",
+      "clips_count": 9,
+      "size_bytes": 15208150,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_01_Voice_Cluster_03_09_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_09",
+      "clips_count": 5,
+      "size_bytes": 12676467,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_02_Voice_Cluster_09_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 17,
+      "size_bytes": 22862010,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_03_Voice_Cluster_01_17_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_07",
+      "clips_count": 27,
+      "size_bytes": 732229126,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_04_Voice_Cluster_07_27_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Hot_Springs",
+      "clips_count": 1,
+      "size_bytes": 34005719,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_07_Hot_Springs_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_08",
+      "clips_count": 5,
+      "size_bytes": 5945547,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_08_Voice_Cluster_08_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_04",
+      "clips_count": 4,
+      "size_bytes": 3425730,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_10_Voice_Cluster_04_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_05",
+      "clips_count": 1,
+      "size_bytes": 580932,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-06-18-ion_Meeting/Speaker_11_Voice_Cluster_05_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 69
+}
