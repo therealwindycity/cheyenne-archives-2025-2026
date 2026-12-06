@@ -1,0 +1,802 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 9.76,
+    "end": 391.35,
+    "hms": "00h00m10s-00h06m31s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn01_global001_00h00m10s-00h06m31s.mp4",
+    "text_preview": "sorry. Good afternoon and thank you for joining us today for this important discussion on data center development. My name is Tom Crave and I serve as the president of the Cheyenne City Council. Over the past several mon"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 391.36,
+    "end": 509.35,
+    "hms": "00h06m31s-00h08m29s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn01_global002_00h06m31s-00h08m29s.mp4",
+    "text_preview": "Thank you, Councelor Crave, and thank you uh everyone who's attending today. This is a great uh turnout and it's a very important topic. So to answer that question, why what is attracting data centers here? Well, number "
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 509.36,
+    "end": 641.03,
+    "hms": "00h08m29s-00h10m41s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn01_global003_00h08m29s-00h10m41s.mp4",
+    "text_preview": "Thank you, Betsy. Dan, go please. nationally, um who has a smartwatch on? Who has a smart TV at home? Who's got laptops, phones, Ring doorbells, uh, garage doors, lights connected to Wi-Fi? My oven's actually connected t"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 641.04,
+    "end": 679.91,
+    "hms": "00h10m41s-00h11m20s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn02_global004_00h10m41s-00h11m20s.mp4",
+    "text_preview": "Thank you Dan. Our second question will be for uh Charles Bloom and Betsy and the question is what is the accurate real number of data centers being proposed and or considered in our city and county? How many actual appl"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_04_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 679.92,
+    "end": 681.51,
+    "hms": "00h11m20s-00h11m22s",
+    "file_name": "Speaker_04_Voice_Cluster_08_turn01_global005_00h11m20s-00h11m22s.mp4",
+    "text_preview": "actually, I think you gonna do it first."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 681.52,
+    "end": 880.07,
+    "hms": "00h11m22s-00h14m40s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn02_global006_00h11m22s-00h14m40s.mp4",
+    "text_preview": "I think Charles is going to let me go first on this one. Um, and so I'm going to try to explain this without making it too confusing. So at Cheyenne Leads, we count locations. We don't count buildings. So you could say w"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 881.28,
+    "end": 890.31,
+    "hms": "00h14m41s-00h14m50s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn01_global007_00h14m41s-00h14m50s.mp4",
+    "text_preview": "Well, Tom, I'd just like to add that Betsy did a really really complete job answering that, so I have nothing else to add on that on that matter."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 890.32,
+    "end": 1179.91,
+    "hms": "00h14m50s-00h19m40s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn01_global008_00h14m50s-00h19m40s.mp4",
+    "text_preview": "Thank you. Um, our third question, and this is directed to Mayor Collins and uh, Director Bloom. How are city officials making decisions about data center proposals? Mayor Collins? Well, I tell you, I think most of the u"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 1179.92,
+    "end": 1279.91,
+    "hms": "00h19m40s-00h21m20s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn02_global009_00h19m40s-00h21m20s.mp4",
+    "text_preview": "Thank you both. Our next question is for uh Director Bloom and Betsy. The question is, \"What transparency measures exist for applications and proposals? How can the public find out about projects?\" Thank you. The mayor t"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1279.92,
+    "end": 1387.67,
+    "hms": "00h21m20s-00h23m08s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn03_global010_00h21m20s-00h23m08s.mp4",
+    "text_preview": "If I can add a little bit to that and you answered that very well. Uh a couple things. The connect Cheyenne piece I think is very unique. Uh it's not something that you find in a lot of municipalities. We've been talking"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 1387.68,
+    "end": 1507.03,
+    "hms": "00h23m08s-00h25m07s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn03_global011_00h23m08s-00h25m07s.mp4",
+    "text_preview": "Thank you. Uh the next question is for Charles and Betsy again. What is the approval process before construction begins? Who approves these projects? I'll go ahead and start and and tackle this one first. Um there's ther"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 1507.04,
+    "end": 1618.71,
+    "hms": "00h25m07s-00h26m59s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn04_global012_00h25m07s-00h26m59s.mp4",
+    "text_preview": "Thank you. I'm just excuse me. I'm just going to talk a little bit about what happens long before the company makes a decision on a location and that is sometimes we'll be contacted by one of their land development folks"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 1618.72,
+    "end": 1759.75,
+    "hms": "00h26m59s-00h29m20s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn04_global013_00h26m59s-00h29m20s.mp4",
+    "text_preview": "Thank you both. Uh Charles, this next question is for you. Where are data centers allowed to be built and are there setbacks? Yes, there there are setbacks and that is a kind of a a tricky question because there's a lot "
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 1759.76,
+    "end": 1773.59,
+    "hms": "00h29m20s-00h29m34s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn03_global014_00h29m20s-00h29m34s.mp4",
+    "text_preview": "Thank you. Uh, this next question is for the mayor, Betsy and Dan, and the question is, \"What incentives or subsidies exist for data centers? What taxes do they pay and how much, Mr. Mayor?\""
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 2,
+    "start": 1773.6,
+    "end": 1906.15,
+    "hms": "00h29m34s-00h31m46s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn02_global015_00h29m34s-00h31m46s.mp4",
+    "text_preview": "All right. I'm aware of two incentives for um data centers currently. One is a sales tax exemption on the servers themselves. The data centers, they replace those every few years. um 30 uh over 30 I think I heard earlier"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 1906.56,
+    "end": 2082.39,
+    "hms": "00h31m47s-00h34m42s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn05_global016_00h31m47s-00h34m42s.mp4",
+    "text_preview": "If I could if I can follow on on that. So um again the question was what incentives or subsidies exist for data centers? So um Cheyenne Leads is a 501c6 private nonprofit. that we were formed in 1986 because the Walmart "
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 2082.4,
+    "end": 2083.99,
+    "hms": "00h34m42s-00h34m44s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn01_global017_00h34m42s-00h34m44s.mp4",
+    "text_preview": "Thank you, Dan."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 2084.0,
+    "end": 2183.99,
+    "hms": "00h34m44s-00h36m24s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn02_global018_00h34m44s-00h36m24s.mp4",
+    "text_preview": "Let's take a step back and understand why there is a sales tax exemption on server equipment. 41 states have a sales tax exemption on manufacturing equipment. Uh the philosophy being we're not going to tax the inputs but"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 3,
+    "start": 2184.0,
+    "end": 2328.23,
+    "hms": "00h36m24s-00h38m48s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn03_global019_00h36m24s-00h38m48s.mp4",
+    "text_preview": "Thank you. Thank thanks all of you. Uh Mr. Mayor, this uh next question is for you. Do local officials sign non-disclosure agreements or receive kickbacks for data centers? I love that question. Thank you. Okay. I have s"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 2328.24,
+    "end": 2335.83,
+    "hms": "00h38m48s-00h38m56s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn04_global020_00h38m48s-00h38m56s.mp4",
+    "text_preview": "Thank you. Uh Dan, this next question is for you. How do data centers affect property values?"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 2335.84,
+    "end": 2456.95,
+    "hms": "00h38m56s-00h40m57s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn03_global021_00h38m56s-00h40m57s.mp4",
+    "text_preview": "So there is no empirical evidence that data centers reduce property values. But what I will say is that there is very clear evidence that data centers can reduce the property tax burden for residents. Lowden County has l"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 2456.96,
+    "end": 2638.95,
+    "hms": "00h40m57s-00h43m59s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn05_global022_00h40m57s-00h43m59s.mp4",
+    "text_preview": "Thank you. Director Bloom, this one is for you. How does data center development affect future land use? and data centers, they can make land viable for development that wasn't viable before. For example, I look at the m"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 2638.96,
+    "end": 2647.91,
+    "hms": "00h43m59s-00h44m08s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn05_global023_00h43m59s-00h44m08s.mp4",
+    "text_preview": "Thank you. Uh this question is for Charles and Betsy. Are impact studies conducted before data centers are approved?"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 2647.92,
+    "end": 2915.75,
+    "hms": "00h44m08s-00h48m36s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn06_global024_00h44m08s-00h48m36s.mp4",
+    "text_preview": "Uh yes, Mr. Seagra, I'll answer that, but I wanted to wrap up on Charles as he he he brought the uh the discussion of bringing sewer and water and roads to other land so that it becomes developable. And I know there's be"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 2915.76,
+    "end": 2917.19,
+    "hms": "00h48m36s-00h48m37s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn02_global025_00h48m36s-00h48m37s.mp4",
+    "text_preview": "Thank you, Charles."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 2917.2,
+    "end": 3080.79,
+    "hms": "00h48m37s-00h51m21s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn06_global026_00h48m37s-00h51m21s.mp4",
+    "text_preview": "In regarding impact studies, um we we've tried to do tried to implement impact fees here in the community and it's been a challenge over the last couple of decades. Um impact fees are really limited to what the city uh c"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 4,
+    "start": 3080.8,
+    "end": 3218.15,
+    "hms": "00h51m21s-00h53m38s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn04_global027_00h51m21s-00h53m38s.mp4",
+    "text_preview": "I think Betsy would tell you we've probably turned away as many companies as we've accepted. um you know based on all the stuff that we've talked about earlier but specifically to data centers um I think one of the ones "
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 3218.16,
+    "end": 3453.99,
+    "hms": "00h53m38s-00h57m34s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn01_global028_00h53m38s-00h57m34s.mp4",
+    "text_preview": "Sure, I I can start there. Um so short story is we handle them like everybody else. Um there's no special evaluation that we do that's that's different than than any other uh potential new customer or housing development"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_09_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 3454.0,
+    "end": 3479.67,
+    "hms": "00h57m34s-00h58m00s",
+    "file_name": "Speaker_09_Voice_Cluster_05_turn01_global029_00h57m34s-00h58m00s.mp4",
+    "text_preview": "Uh to add to that, one of our main philosophy at the BOP right now is it's not our system. The system belongs to you, the water and sewer users. So, anytime anybody comes in, they always ask, you know, can you do this fo"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 3479.68,
+    "end": 3574.47,
+    "hms": "00h58m00s-00h59m34s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn07_global030_00h58m00s-00h59m34s.mp4",
+    "text_preview": "Yeah. Afternoon everyone. So from the electric utility side, we've been serving data centers in Cheyenne for over a decade now. Uh underneath our unique unique tariff format with Microsoft, our large power contract servi"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 3574.48,
+    "end": 3593.11,
+    "hms": "00h59m34s-00h59m53s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn03_global031_00h59m34s-00h59m53s.mp4",
+    "text_preview": "Thank you. Uh the next question is for Frank uh Jonathan from Microsoft and Dan. How much water do data centers use and do we have enough water? May have to get Boo back in this too, but let's start uh let's start with u"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_09_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 3593.12,
+    "end": 3677.59,
+    "hms": "00h59m53s-01h01m18s",
+    "file_name": "Speaker_09_Voice_Cluster_05_turn02_global032_00h59m53s-01h01m18s.mp4",
+    "text_preview": "Okay. Thank you. So that's been that question's been asked a lot. So we did hand out a fact sheet kind of showing what the city of Cheyenne's water use is right now. Last year, the data centers used around 93 million gal"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 3677.6,
+    "end": 3729.27,
+    "hms": "01h01m18s-01h02m09s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn02_global033_01h01m18s-01h02m09s.mp4",
+    "text_preview": "And I'll jump in there real quick uh before we pass it down the line. Um in terms of the water that's being used out of our system, I think Frank hit the nail on the head. We have it under control. So we have a very good"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 3729.28,
+    "end": 3953.99,
+    "hms": "01h02m09s-01h05m54s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn01_global034_01h02m09s-01h05m54s.mp4",
+    "text_preview": "Sure. Thank you. Uh, so once again, Jonathan Noble with Microsoft. Thank you so much for being here. Microsoft's been a long-term partner uh, member of this community 14 plus years now, and we take that very, very seriou"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 3954.0,
+    "end": 4123.03,
+    "hms": "01h05m54s-01h08m43s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn04_global035_01h05m54s-01h08m43s.mp4",
+    "text_preview": "Thank you so much. Sorry about that. All right, I'm going to round us out here and I'll try to do it quick. Um, data centers are amongst the most efficient water users in the economy. We use less water than semiconductor"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 4123.04,
+    "end": 4131.43,
+    "hms": "01h08m43s-01h08m51s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn06_global036_01h08m43s-01h08m51s.mp4",
+    "text_preview": "Thank you very much, Frank. Uh technical question for you. How is water use measured and monitored?"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_09_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 4131.44,
+    "end": 4243.35,
+    "hms": "01h08m51s-01h10m43s",
+    "file_name": "Speaker_09_Voice_Cluster_05_turn03_global037_01h08m51s-01h10m43s.mp4",
+    "text_preview": "Uh yes. So every connection going into a data center is metered including the fire loops because we have no control over that facility. Therefore we meter everything to ensure that we can record every drop of water they "
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 4243.36,
+    "end": 4331.35,
+    "hms": "01h10m43s-01h12m11s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn03_global038_01h10m43s-01h12m11s.mp4",
+    "text_preview": "Yeah. I I think the only thing that I that I'll add to that um is that we we don't live in a silo. We we pay attention to everything that's going on around us from national trends, uh especially the stuff in the west wit"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 5,
+    "start": 4331.36,
+    "end": 4545.27,
+    "hms": "01h12m11s-01h15m45s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn05_global039_01h12m11s-01h15m45s.mp4",
+    "text_preview": "Thank you both. Uh, this question is for the mayor, Frank Bryce, and Jonathan. Are data centers required to use closed loop systems? How much water does that take? Well, I can start off um as you've heard earlier um our "
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 4545.28,
+    "end": 4547.27,
+    "hms": "01h15m45s-01h15m47s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn04_global040_01h15m45s-01h15m47s.mp4",
+    "text_preview": "Thank you,"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 4547.28,
+    "end": 4650.71,
+    "hms": "01h15m47s-01h17m31s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn02_global041_01h15m47s-01h17m31s.mp4",
+    "text_preview": "Jonathan. As I mentioned earlier, we're committed to being more and more efficient with our water use. We've talked about the strategies involved. Um, closed loop is definitely part of the strategy we're using moving for"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 4650.72,
+    "end": 4653.35,
+    "hms": "01h17m31s-01h17m33s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn05_global042_01h17m31s-01h17m33s.mp4",
+    "text_preview": "Uh guys from BOPU any additions?"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 4653.36,
+    "end": 4698.55,
+    "hms": "01h17m33s-01h18m19s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn04_global043_01h17m33s-01h18m19s.mp4",
+    "text_preview": "Something real quick. Um I I will echo the the closed loop system is not something that's new and fancy and cutting edge. Um I'll admit that when I first heard it I didn't know what it was. Um, so, uh, a little bit of, u"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_09_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 4698.56,
+    "end": 4731.35,
+    "hms": "01h18m19s-01h18m51s",
+    "file_name": "Speaker_09_Voice_Cluster_05_turn04_global044_01h18m19s-01h18m51s.mp4",
+    "text_preview": "um you know the question is is how much water they going to use right now with the domestic demand and then you know potentially have to flush the water every six years is kind of a number we've been hearing. Um we reall"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 4731.36,
+    "end": 4773.35,
+    "hms": "01h18m51s-01h19m33s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn05_global045_01h18m51s-01h19m33s.mp4",
+    "text_preview": "Yeah. And just one thing to add on to that real quick. So, the the six-year maintenance cycle flush thing, we've heard uh variations of what that can be, 3 to six years. Just so you all know, and when we put these number"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 7,
+    "start": 4773.36,
+    "end": 4782.63,
+    "hms": "01h19m33s-01h19m43s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn07_global046_01h19m33s-01h19m43s.mp4",
+    "text_preview": "Thank you. The next question is for Frank and Bryce. How is wastewater being addressed and monitored?"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 4782.64,
+    "end": 4914.15,
+    "hms": "01h19m43s-01h21m54s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn06_global047_01h19m43s-01h21m54s.mp4",
+    "text_preview": "So, on the wastewater side, um there's really two ways that we've looked at this. uh the evaporative cooling piece. Uh we talked about the attenuation and the potential capacity and maximizing our systems as much as we c"
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_09_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 4914.16,
+    "end": 5121.83,
+    "hms": "01h21m54s-01h25m22s",
+    "file_name": "Speaker_09_Voice_Cluster_05_turn05_global048_01h21m54s-01h25m22s.mp4",
+    "text_preview": "And when it comes to monitoring, we actually have a whole group that is dedicated to that. We have an industrial pre-treatment program that monitors all industrial users in Cheyenne. So they go out and collect samples. T"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 5121.84,
+    "end": 5391.35,
+    "hms": "01h25m22s-01h29m51s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn05_global049_01h25m22s-01h29m51s.mp4",
+    "text_preview": "I I think you covered it. Uh data centers do use a significant amount of energy. There's no question about that. It takes a lot of energy to power the critical infrastructure we all rely on. I know Dan kind of outlined u"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 5391.36,
+    "end": 5559.11,
+    "hms": "01h29m51s-01h32m39s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn08_global050_01h29m51s-01h32m39s.mp4",
+    "text_preview": "Thank you all. The next question is for uh Austin and Jonathan. Do we have enough electricity for data centers? Yeah, one of the unique things about our LPCS service which we utilize to serve data centers is that it requ"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 5559.12,
+    "end": 5730.95,
+    "hms": "01h32m39s-01h35m31s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn06_global051_01h32m39s-01h35m31s.mp4",
+    "text_preview": "and I'll just add and just build on this again which is that Wyoming has a commitment to energy infrastructure. It has the expertise. It has the workforce and it has the resources for energy infrastructure that sends a l"
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 5730.96,
+    "end": 6104.39,
+    "hms": "01h35m31s-01h41m44s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn09_global052_01h35m31s-01h41m44s.mp4",
+    "text_preview": "Thank you, Austin. This is kind of a tag on there. Uh the question is, \"Will my electric rates go up? What protects my electric rates?\" Yeah, to to echo what Dan was saying there, uh data centers will not and do not incr"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 8,
+    "start": 6104.4,
+    "end": 6115.91,
+    "hms": "01h41m44s-01h41m56s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn08_global053_01h41m44s-01h41m56s.mp4",
+    "text_preview": "Thank you. This next question is for Frank, Bryce, Austin, Jonathan, and Dan. Uh, will there be public reporting of regulatory compliance?"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_09_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 6115.92,
+    "end": 6195.59,
+    "hms": "01h41m56s-01h43m16s",
+    "file_name": "Speaker_09_Voice_Cluster_05_turn06_global054_01h41m56s-01h43m16s.mp4",
+    "text_preview": "Um, yes. So, the Board of Public Utilities is a public drinking water system. We are required to provide public notification. Every year we send out a a uh consumer confidence report that talks about our w water quality "
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 6195.6,
+    "end": 6241.51,
+    "hms": "01h43m16s-01h44m02s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn07_global055_01h43m16s-01h44m02s.mp4",
+    "text_preview": "Uh the one thing that I'll add to that real quickly, um we kind of referenced the the copper issue earlier. Um if that does become something that is significant um Frank referenced the our industrial pre-treatment progra"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 6241.52,
+    "end": 6366.87,
+    "hms": "01h44m02s-01h46m07s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn03_global056_01h44m02s-01h46m07s.mp4",
+    "text_preview": "we we've heard just a touch upon how this industry is regulated. Dan spoke to it. We just heard about what's happening at the local level. That level of regulation happens at every single level. You know, we are subject "
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 9,
+    "start": 6366.88,
+    "end": 6379.27,
+    "hms": "01h46m07s-01h46m19s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn09_global057_01h46m07s-01h46m19s.mp4",
+    "text_preview": "Thank you all. Uh the next question is for Mayor Collins and Director Bloom. What would cause the city to issue a stop work order or halt a data center project?"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 6,
+    "start": 6379.28,
+    "end": 6419.59,
+    "hms": "01h46m19s-01h47m00s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn06_global058_01h46m19s-01h47m00s.mp4",
+    "text_preview": "That's a good question. I would tell you couple things that come to mind for me is uh some zoning violations. We have uh one that really comes to mind to me is a one I worked with Austin on on a crypto miner that was a l"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 7,
+    "start": 6419.6,
+    "end": 6559.91,
+    "hms": "01h47m00s-01h49m20s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn07_global059_01h47m00s-01h49m20s.mp4",
+    "text_preview": "No, mayor. I think you did a really good job summarizing there. Um, really all the the data center developers we've had in the community, they they're all rule players. They're asking for inspections on time, they're fol"
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 10,
+    "start": 6559.92,
+    "end": 6573.91,
+    "hms": "01h49m20s-01h49m34s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn10_global060_01h49m20s-01h49m34s.mp4",
+    "text_preview": "Thank you very much. Uh, this is for Jonathan and Dan. What happens to a site when a data center closes? How is it remediated? And I think basically they're asking when it's retired what what happens."
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 6573.92,
+    "end": 6576.95,
+    "hms": "01h49m34s-01h49m37s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn04_global061_01h49m34s-01h49m37s.mp4",
+    "text_preview": "Uh I'll let you know when I see it. Um I"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_08_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 6576.96,
+    "end": 6579.51,
+    "hms": "01h49m37s-01h49m40s",
+    "file_name": "Speaker_08_Voice_Cluster_02_turn08_global062_01h49m37s-01h49m40s.mp4",
+    "text_preview": "was going to ask have you ever retired one? I don't think you have. Right."
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 6579.52,
+    "end": 6709.51,
+    "hms": "01h49m40s-01h51m50s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn05_global063_01h49m40s-01h51m50s.mp4",
+    "text_preview": "Not not to my knowledge. I I mean I haven't been involved the whole 20 years we've been doing data centers, but I I haven't seen it yet. Uh to my experience. I think fundamentally it's important to note that when Microso"
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 8,
+    "start": 6709.52,
+    "end": 6839.11,
+    "hms": "01h51m50s-01h53m59s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn08_global064_01h51m50s-01h53m59s.mp4",
+    "text_preview": "yeah and you know this is essentially a building with power running into it I think let's not overthink exactly what is what is going on here. You know, this is not a building with highly, you know, toxic amounts of chem"
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 6839.12,
+    "end": 6845.03,
+    "hms": "01h53m59s-01h54m05s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn06_global065_01h53m59s-01h54m05s.mp4",
+    "text_preview": "Thank you both. Uh this question is for Betsy Jonathan and Truit. We're going to get you involved here."
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 6845.04,
+    "end": 6847.51,
+    "hms": "01h54m05s-01h54m08s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn07_global066_01h54m05s-01h54m08s.mp4",
+    "text_preview": "I'm I'm going to pass my minutes on to Truit."
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 11,
+    "start": 6847.52,
+    "end": 6862.87,
+    "hms": "01h54m08s-01h54m23s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn11_global067_01h54m08s-01h54m23s.mp4",
+    "text_preview": "Okay. Very good. Thank you. The question is what type of jobs at these centers are here are are for people here in Cheyenne Wyoming to build the centers people are worried these jobs will be outsourced."
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 6862.88,
+    "end": 7176.23,
+    "hms": "01h54m23s-01h59m36s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn06_global068_01h54m23s-01h59m36s.mp4",
+    "text_preview": "Wow. So I've been waiting patiently I guess. Um so yeah I'm part of the electricians union here in town. Um we've got over 200 people on a on a meta site. We're starting to man up a Microsoft site. Um, they're highly ski"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 12,
+    "start": 7176.24,
+    "end": 7197.11,
+    "hms": "01h59m36s-01h59m57s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn12_global069_01h59m36s-01h59m57s.mp4",
+    "text_preview": "Thank you. We're getting towards the end here. Uh this question is for Mayor Collins, Betsy, and Truit. The question is, I see so much oppositions to data centers lately, but I don't understand it because I see new indus"
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 7,
+    "start": 7197.12,
+    "end": 7441.59,
+    "hms": "01h59m57s-02h04m02s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn07_global070_01h59m57s-02h04m02s.mp4",
+    "text_preview": "I really love that question. Thank you. So, just in the last uh few weeks, we did the ribbon cutting for the gutter bins. Um the data centers paid for gutter bins. What these are, they're baskets that we put in our our d"
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 7441.6,
+    "end": 7625.67,
+    "hms": "02h04m02s-02h07m06s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn08_global071_02h04m02s-02h07m06s.mp4",
+    "text_preview": "I'm going to try to be brief, but two things I want to point out. If you didn't read Governor Gordon's executive order, data centers the Wyoming way, I think that's going to be really important for you to get a a copy of"
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 7625.68,
+    "end": 7690.71,
+    "hms": "02h07m06s-02h08m11s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn07_global072_02h07m06s-02h08m11s.mp4",
+    "text_preview": "Yeah, no pressure there. Uh and I'm the last one between us and the door. So, uh you know, part of our organization, we're trying to do uh quarterly community activities. Um you know, for the longest time, we've had the "
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 7690.72,
+    "end": 7692.39,
+    "hms": "02h08m11s-02h08m12s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn07_global073_02h08m11s-02h08m12s.mp4",
+    "text_preview": "Thank you, Mr. Mayor."
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 8,
+    "start": 7692.4,
+    "end": 7761.75,
+    "hms": "02h08m12s-02h09m22s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn08_global074_02h08m12s-02h09m22s.mp4",
+    "text_preview": "You know, there's just a couple more things that came to mind as I was sitting here. Um, you know, Austin talked about it earlier. The data centers are helping keep our electric rates lower. uh and that they're creating "
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 7761.76,
+    "end": 7771.67,
+    "hms": "02h09m22s-02h09m32s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn08_global075_02h09m22s-02h09m32s.mp4",
+    "text_preview": "Thank you all very much. Um, we're we're at the end of our questions. I want to give everybody an opportunity to to add a final thought if you'd like to. Dan, you want to start?"
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 9,
+    "start": 7771.68,
+    "end": 7864.31,
+    "hms": "02h09m32s-02h11m04s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn09_global076_02h09m32s-02h11m04s.mp4",
+    "text_preview": "Yeah. I I I've heard a lot lately about not everything can be sunshine and roses, right? You're you're telling me all the good stuff here, you know, but it can't all be 100% perfect. Um, and I think it isn't 100% perfect"
+  },
+  {
+    "global_idx": 77,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 7864.32,
+    "end": 7869.03,
+    "hms": "02h11m04s-02h11m09s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn09_global077_02h11m04s-02h11m09s.mp4",
+    "text_preview": "Anyone else? A final thought, Truett."
+  },
+  {
+    "global_idx": 78,
+    "speaker": "Speaker_10_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 7869.04,
+    "end": 7923.11,
+    "hms": "02h11m09s-02h12m03s",
+    "file_name": "Speaker_10_Voice_Cluster_06_turn08_global078_02h11m09s-02h12m03s.mp4",
+    "text_preview": "Yeah. So, real quick, I mean, we're we're we're talking about everything all fun and and everything. Um, another fun little fact that I've seen with all all the building trades is these apprentices being able to buy firs"
+  },
+  {
+    "global_idx": 79,
+    "speaker": "Speaker_07_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 7923.12,
+    "end": 7925.83,
+    "hms": "02h12m03s-02h12m06s",
+    "file_name": "Speaker_07_Voice_Cluster_01_turn10_global079_02h12m03s-02h12m06s.mp4",
+    "text_preview": "Thank you. Mayor Collins, do you have something?"
+  },
+  {
+    "global_idx": 80,
+    "speaker": "Speaker_06_Voice_Cluster_10",
+    "speaker_turn": 9,
+    "start": 7925.84,
+    "end": 8088.44,
+    "hms": "02h12m06s-02h14m48s",
+    "file_name": "Speaker_06_Voice_Cluster_10_turn09_global080_02h12m06s-02h14m48s.mp4",
+    "text_preview": "Yeah, I would like to pay a compliment to the board of public utilities. I uh was elected along with Mr. Crave, we were both elected to the city council November of 2000. And at that time, data centers or not data center"
+  }
+]
