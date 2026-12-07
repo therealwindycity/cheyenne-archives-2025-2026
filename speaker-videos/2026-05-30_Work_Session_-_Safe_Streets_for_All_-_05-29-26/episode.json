@@ -1,0 +1,51 @@
+{
+  "identifier": "cochwy-Work_Session_-_Safe_Streets_for_All_-_05-29-26",
+  "title": "Work Session - Safe Streets for All - 05-29-26",
+  "date": "2026-05-30",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-05-30-_-_05-29-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-05-30-_-_05-29-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Work_Session_-_Safe_Streets_for_All_-_05-29-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Work_Session_-_Safe_Streets_for_All_-_05-29-26/Work_Session_-_Safe_Streets_for_All_-_05-29-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_03",
+      "clips_count": 10,
+      "size_bytes": 28033992,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-05-30-_-_05-29-26/Speaker_01_Voice_Cluster_03_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 7,
+      "size_bytes": 157641430,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-05-30-_-_05-29-26/Speaker_02_Voice_Cluster_01_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_05",
+      "clips_count": 1,
+      "size_bytes": 1096385,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-05-30-_-_05-29-26/Speaker_03_Voice_Cluster_05_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_02",
+      "clips_count": 7,
+      "size_bytes": 46886979,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-05-30-_-_05-29-26/Speaker_04_Voice_Cluster_02_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Stephanie_Ball",
+      "clips_count": 1,
+      "size_bytes": 27254732,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-05-30-_-_05-29-26/Speaker_05_Stephanie_Ball_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 1962162,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-05-30-_-_05-29-26/Speaker_06_Voice_Cluster_04_02_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 28
+}
