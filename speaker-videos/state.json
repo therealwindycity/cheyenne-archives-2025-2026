@@ -1141,6 +1141,19 @@
       "speakers": 14,
       "clips": 118,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Safe_Streets_for_All_-_05-29-26": {
+      "identifier": "cochwy-Work_Session_-_Safe_Streets_for_All_-_05-29-26",
+      "date": "2026-05-30",
+      "title": "Work Session - Safe Streets for All - 05-29-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-05-30-_-_05-29-26",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-05-30-_-_05-29-26",
+      "index_path": "speaker-videos/2026-05-30_Work_Session_-_Safe_Streets_for_All_-_05-29-26/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-05-30_Work_Session_-_Safe_Streets_for_All_-_05-29-26/episode.json",
+      "speakers": 6,
+      "clips": 28,
+      "status": "published"
     }
   }
 }
