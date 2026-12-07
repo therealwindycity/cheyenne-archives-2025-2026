@@ -1,0 +1,282 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 39.44,
+    "end": 90.71,
+    "hms": "00h00m39s-00h01m31s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn01_global001_00h00m39s-00h01m31s.mp4",
+    "text_preview": "I'm trying to promote you guys to panelists, so just be looking for that. [Hi, Jennifer.] Thank you. We can hear you too. So, thanks. declining. I'm not sure if you mean to do that. I'm going to try one more time here to"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 155.52,
+    "end": 159.19,
+    "hms": "00h02m36s-00h02m39s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn01_global002_00h02m36s-00h02m39s.mp4",
+    "text_preview": "Yes, we can. No votes."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 159.2,
+    "end": 191.91,
+    "hms": "00h02m39s-00h03m12s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn02_global003_00h02m39s-00h03m12s.mp4",
+    "text_preview": "Good afternoon and welcome to the uh May 29th C uh Cheyenne City Council work session. Uh today we are going to talk about safe streets and we have our uh no folks here and our consultants and uh they've told me that we "
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 191.92,
+    "end": 218.79,
+    "hms": "00h03m12s-00h03m39s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn01_global004_00h03m12s-00h03m39s.mp4",
+    "text_preview": "Thank you chair. Uh this Christopher Yan with the Cheyenne Mo. I'm the director. Um, and I want to uh just let you know that the MO hired um FHU, Philsburg, Holt, and Yulvig um to do the safe streets for all comprehensiv"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 218.8,
+    "end": 221.59,
+    "hms": "00h03m39s-00h03m42s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn03_global005_00h03m39s-00h03m42s.mp4",
+    "text_preview": "Thank you very much. Welcome."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_05_Stephanie_Ball",
+    "speaker_turn": 1,
+    "start": 221.6,
+    "end": 672.39,
+    "hms": "00h03m42s-00h11m12s",
+    "file_name": "Speaker_05_Stephanie_Ball_turn01_global006_00h03m42s-00h11m12s.mp4",
+    "text_preview": "Yes, thank you. We're really pleased to be here. Um, thanks for having us to share a little bit of information about the safety action plan and and what we've come up with. And thank you to you, Christopher, and your tea"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 672.4,
+    "end": 1846.31,
+    "hms": "00h11m12s-00h30m46s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn01_global007_00h11m12s-00h30m46s.mp4",
+    "text_preview": "Yeah. So um really the first phase of engagement that we conducted which was this past fall was really critical to informing um some of the inputs that went into that datadriven analysis of safety. So we had our technica"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 1846.32,
+    "end": 1855.75,
+    "hms": "00h30m46s-00h30m56s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn04_global008_00h30m46s-00h30m56s.mp4",
+    "text_preview": "Thank you very much. very informative uh questions uh on online or on the dis uh Councilman Wolf."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 1855.76,
+    "end": 2020.15,
+    "hms": "00h30m56s-00h33m40s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn02_global009_00h30m56s-00h33m40s.mp4",
+    "text_preview": "Uh thank you Mr. Chairman through you. Um thank you Lyall and Stephanie. Um and uh first of all I wasn't here when you your firm was hired. Um could you tell me a little bit about you know who you are, what your backgrou"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_06_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 2020.16,
+    "end": 2022.63,
+    "hms": "00h33m40s-00h33m43s",
+    "file_name": "Speaker_06_Voice_Cluster_04_turn01_global010_00h33m40s-00h33m43s.mp4",
+    "text_preview": "thank you. Followup. Sure, Mr. Chairman."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 2022.64,
+    "end": 2040.87,
+    "hms": "00h33m43s-00h34m01s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn03_global011_00h33m43s-00h34m01s.mp4",
+    "text_preview": "Thank you. Uh, through you. Um, well that that's great. I I kind of assume that uh you you do planning through the whole process, but you're not involved in construction design and construction oversight and those kinds "
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 2040.88,
+    "end": 2067.67,
+    "hms": "00h34m01s-00h34m28s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn02_global012_00h34m01s-00h34m28s.mp4",
+    "text_preview": "We are to an extent. We do roadway design, bridge design, drainage design, all the elements needed to to build a road. Um, and we also have a construction management group that will conduct observation and management of "
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 2067.68,
+    "end": 2249.19,
+    "hms": "00h34m28s-00h37m29s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn04_global013_00h34m28s-00h37m29s.mp4",
+    "text_preview": "Follow up, Mr. Chairman. Um, so I I'm interested in how uh this all sort of all these pieces fit together because you you are working through the city and and with the MO um which is a vital part of all of the transporta"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 2249.2,
+    "end": 2353.35,
+    "hms": "00h37m29s-00h39m13s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn03_global014_00h37m29s-00h39m13s.mp4",
+    "text_preview": "Oh, that's a good question. I I think we always want to make recommendations considering the context of a given area and so that future outlook certainly is a part of the the context. So an intersection that looks a cert"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_06_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 2353.36,
+    "end": 2364.07,
+    "hms": "00h39m13s-00h39m24s",
+    "file_name": "Speaker_06_Voice_Cluster_04_turn02_global015_00h39m13s-00h39m24s.mp4",
+    "text_preview": "Uh thank you. That's great. I'll Mr. Chairman, I'll stop for a moment and and uh allow council to ask some questions or"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 2364.08,
+    "end": 2388.15,
+    "hms": "00h39m24s-00h39m48s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn05_global016_00h39m24s-00h39m48s.mp4",
+    "text_preview": "Okay. Um Tina online. Uh member Leburn, let me unmute him. Councilman. Oh."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 2391.92,
+    "end": 2677.35,
+    "hms": "00h39m52s-00h44m37s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn05_global017_00h39m52s-00h44m37s.mp4",
+    "text_preview": "Yes, I um of course find this fascinating and uh when you look at the entire picture, it really helps to focus on those problem areas. But um I'm not sure if we're looking at uh some improvements in some of our policies "
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 2677.36,
+    "end": 2773.83,
+    "hms": "00h44m37s-00h46m14s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn04_global018_00h44m37s-00h46m14s.mp4",
+    "text_preview": "through you through you chair. Um what what this plan is is to establish um the guidelines for city county and white dot to utilize. So once the plan has been adopted by policy committee, it's then the the point to where"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 2773.84,
+    "end": 2936.47,
+    "hms": "00h46m14s-00h48m56s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn06_global019_00h46m14s-00h48m56s.mp4",
+    "text_preview": "A followup, Mr. Chairman, please. Thank you. Um, this is I mean I one of the things I've learned on the council in my six months here. I mean this is an incredibly important part of what a city does and and its various i"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 2936.48,
+    "end": 2983.35,
+    "hms": "00h48m56s-00h49m43s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn06_global020_00h48m56s-00h49m43s.mp4",
+    "text_preview": "Great. Thank you. Thank you, Chris. Um, thank you. Thank you, Mr. Chairman. Sure. Anyone else? Uh, Tina, any followup? If you'll allow me, I just real quick in my day job, I am a insurance agent and I I didn't hear you t"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 2983.36,
+    "end": 3018.15,
+    "hms": "00h49m43s-00h50m18s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn05_global021_00h49m43s-00h50m18s.mp4",
+    "text_preview": "Yes, indeed. Um and I think your diagnosis is spot on. There are many crashes that occur there. They are of a lower severity level indeed. I we've come to understand through the process that the city is very well aware o"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 3018.16,
+    "end": 3026.87,
+    "hms": "00h50m18s-00h50m27s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn07_global022_00h50m18s-00h50m27s.mp4",
+    "text_preview": "Yes. um you know focus for this. So but yeah noted"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 3026.88,
+    "end": 3081.99,
+    "hms": "00h50m27s-00h51m22s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn06_global023_00h50m27s-00h51m22s.mp4",
+    "text_preview": "one final question for me is there any relevance between the high injury crash locations and the age of the design of those intersections. In other words, are our current designs we're implementing safer than they were p"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 3082.0,
+    "end": 3113.43,
+    "hms": "00h51m22s-00h51m53s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn08_global024_00h51m22s-00h51m53s.mp4",
+    "text_preview": "Okay. I mean you you picked out Yellowstone and Iron Mountain and that intersection has been there for ever compared to maybe some of our newer developments. I'm just I'm hoping that our that our newer developments are i"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 3113.44,
+    "end": 3163.51,
+    "hms": "00h51m53s-00h52m44s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn07_global025_00h51m53s-00h52m44s.mp4",
+    "text_preview": "I think it's certainly true in the case of something like access management. Um sometimes highways over time grow when there's a lot of land use development along those highways that access gets granted to it very short "
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 3163.52,
+    "end": 3172.79,
+    "hms": "00h52m44s-00h52m53s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn09_global026_00h52m44s-00h52m53s.mp4",
+    "text_preview": "Thank you. Final final goound. Tina, anyone? Mr. Chairman, I just one final final comment. Um,"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 3172.8,
+    "end": 3229.03,
+    "hms": "00h52m53s-00h53m49s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn07_global027_00h52m53s-00h53m49s.mp4",
+    "text_preview": "back hearkening back to Councilman Labor's uh question about uh speed tables. If you ever driven in northern um Mexico, uh, in the rural areas, speed tables are a really constant presence. And uh because you can be drivi"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 3229.04,
+    "end": 3238.95,
+    "hms": "00h53m49s-00h53m59s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn10_global028_00h53m49s-00h53m59s.mp4",
+    "text_preview": "With that uh we'll close the meeting. We thank you very much for being here and sharing and look forward to the final report. Thank you."
+  }
+]
