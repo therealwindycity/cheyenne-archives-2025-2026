@@ -1219,6 +1219,19 @@
       "speakers": 20,
       "clips": 168,
       "status": "published"
+    },
+    "cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_-_05-15-": {
+      "identifier": "cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_-_05-15-",
+      "date": "2026-05-16",
+      "title": "Fiscal Year Budget 2027 - Planning & Development and Downtown Development Authority - 05-15-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-05-16-ty_-_05-15",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-05-16-ty_-_05-15",
+      "index_path": "speaker-videos/2026-05-16_Fiscal_Year_Budget_2027_-_Planning_Development_an/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-05-16_Fiscal_Year_Budget_2027_-_Planning_Development_an/episode.json",
+      "speakers": 11,
+      "clips": 55,
+      "status": "published"
     }
   }
 }
