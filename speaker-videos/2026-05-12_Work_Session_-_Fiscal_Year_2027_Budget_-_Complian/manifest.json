@@ -1,0 +1,902 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 182.8,
+    "end": 275.19,
+    "hms": "00h03m03s-00h04m35s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h03m03s-00h04m35s.mp4",
+    "text_preview": "and Dr. Aldridge online. I'm also expecting Councilman White to join us online. I just haven't seen him yet. I do know that uh President Crave and I'm assuming Councilman Moody definitely won't be here. Uh and that's wha"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 275.2,
+    "end": 645.91,
+    "hms": "00h04m35s-00h10m46s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn01_global002_00h04m35s-00h10m46s.mp4",
+    "text_preview": "Good afternoon, Mr. Chairman. Thank you for the, uh, introduction, and we thank you all for your time as well, whether it be online or be in, uh, the chambers here with us today. Um, we're going to try to keep this reall"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 645.92,
+    "end": 672.87,
+    "hms": "00h10m46s-00h11m13s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn01_global003_00h10m46s-00h11m13s.mp4",
+    "text_preview": "Any questions from anyone on the dis for compliance administration? Anyone online for compliance administration? through you. Um, Eric, when you say civil rights components, are you talking about EEOC,"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 672.88,
+    "end": 701.51,
+    "hms": "00h11m13s-00h11m42s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn02_global004_00h11m13s-00h11m42s.mp4",
+    "text_preview": "Mr. Chairman? Through you. Um, yes and no. We we we there's responsibility to some of the grants here at the city of Cheyenne. And so, we needed to have somebody that was specifically responsible um for some of the guida"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 701.52,
+    "end": 702.63,
+    "hms": "00h11m42s-00h11m43s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn01_global005_00h11m42s-00h11m43s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 702.64,
+    "end": 706.87,
+    "hms": "00h11m43s-00h11m47s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global006_00h11m43s-00h11m47s.mp4",
+    "text_preview": "You bet, Mr. Director."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 706.88,
+    "end": 719.91,
+    "hms": "00h11m47s-00h12m00s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn01_global007_00h11m47s-00h12m00s.mp4",
+    "text_preview": "Mr. Director, Mr. Chairman, [Councilman Wolf,] thank you, Mr. Chairman. Uh, Mr. Director, thank you um very much. Uh, so how many parking appeals have you heard in your capacity?"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 719.92,
+    "end": 724.71,
+    "hms": "00h12m00s-00h12m05s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn03_global008_00h12m00s-00h12m05s.mp4",
+    "text_preview": "So, Mr. chairman through you to Councilman Wolf. We have had four."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 724.72,
+    "end": 726.87,
+    "hms": "00h12m05s-00h12m07s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global009_00h12m05s-00h12m07s.mp4",
+    "text_preview": "Four."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 726.88,
+    "end": 757.51,
+    "hms": "00h12m07s-00h12m38s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn02_global010_00h12m07s-00h12m38s.mp4",
+    "text_preview": "Great. Um and also um uh Mr. Chairman, if I might um Mr. Director of the additional money that you need for professional development. I assume these are conferences that that you're you or or others on your staff attend."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 757.52,
+    "end": 760.87,
+    "hms": "00h12m38s-00h12m41s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global011_00h12m38s-00h12m41s.mp4",
+    "text_preview": "Again, Mr. Chairman, through you to Councilman Wolf."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 760.88,
+    "end": 787.67,
+    "hms": "00h12m41s-00h13m08s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn04_global012_00h12m41s-00h13m08s.mp4",
+    "text_preview": "Yeah, the crystal ball says this is what we can afford and what we can do. And so, um, again, trying to keep it in line with, you know, what's a real ask and what's a real need and then applying it to what we really do. "
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 787.68,
+    "end": 790.71,
+    "hms": "00h13m08s-00h13m11s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global013_00h13m08s-00h13m11s.mp4",
+    "text_preview": "Thank you, Councilman Leburn."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 790.72,
+    "end": 1000.95,
+    "hms": "00h13m11s-00h16m41s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn05_global014_00h13m11s-00h16m41s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. Um, quite a while, Eric, on abandoned and dangerous buildings. And uh really the question is uh knowing your history both in the previous administration and in this one where you have quite a num"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 1000.96,
+    "end": 1239.27,
+    "hms": "00h16m41s-00h20m39s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn03_global015_00h16m41s-00h20m39s.mp4",
+    "text_preview": "thank you. Uh Mr. Chairman, can I ask a question of uh Mr. Brody, please? Go ahead. and you're familiar with uh this issue and the complexities that are involved uh as Mr. Fountain just alluded to. Um, do you believe it "
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 1239.28,
+    "end": 1250.39,
+    "hms": "00h20m39s-00h20m50s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn06_global016_00h20m39s-00h20m50s.mp4",
+    "text_preview": "Director Um, if it's okay with you folks, I'd like to wait, Mr. Chairman, um, until we get to the code enforcement piece and then we can take a little bit of a deeper dive at that point in time."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 1250.4,
+    "end": 1252.39,
+    "hms": "00h20m50s-00h20m52s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global017_00h20m50s-00h20m52s.mp4",
+    "text_preview": "Okay."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 1252.4,
+    "end": 1254.55,
+    "hms": "00h20m52s-00h20m55s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn01_global018_00h20m52s-00h20m55s.mp4",
+    "text_preview": "Who do we have online for a question?"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 1254.56,
+    "end": 1256.79,
+    "hms": "00h20m55s-00h20m57s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn01_global019_00h20m55s-00h20m57s.mp4",
+    "text_preview": "We'll go to Councilman White first."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 1256.8,
+    "end": 1259.75,
+    "hms": "00h20m57s-00h21m00s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global020_00h20m57s-00h21m00s.mp4",
+    "text_preview": "Go ahead, Councilman White."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 1259.76,
+    "end": 1453.83,
+    "hms": "00h21m00s-00h24m14s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn04_global021_00h21m00s-00h24m14s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Uh I just kind of had a followup from uh Councilman Leborn's question and either Eric uh or uh city attorney Brody um perhaps I don't know if you can give me an estimate but with regards to some of "
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 1457.04,
+    "end": 1501.19,
+    "hms": "00h24m17s-00h25m01s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn02_global022_00h24m17s-00h25m01s.mp4",
+    "text_preview": "Uh, thank you. Uh, Chairman Escoelt through you. Uh my question is along the same lines as u my colleague from board one and one of my questions for Mr. Brody is if we are if we decide to fund and go down the road of fun"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 1504.32,
+    "end": 1530.79,
+    "hms": "00h25m04s-00h25m31s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn05_global023_00h25m04s-00h25m31s.mp4",
+    "text_preview": "Mr. Chairman, I to answer that question, I think the answer is maybe. Um, again, it such a lawyer answer. Um but it it really will depend on the particular um uh foreclosure proceeding that we're that we're going after. "
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 1530.8,
+    "end": 1533.59,
+    "hms": "00h25m31s-00h25m34s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn08_global024_00h25m31s-00h25m34s.mp4",
+    "text_preview": "Follow up Dr. Aldrich."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 1533.6,
+    "end": 1535.67,
+    "hms": "00h25m34s-00h25m36s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn03_global025_00h25m34s-00h25m36s.mp4",
+    "text_preview": "No, that was good. Thank you."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 1535.68,
+    "end": 1542.39,
+    "hms": "00h25m36s-00h25m42s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn09_global026_00h25m36s-00h25m42s.mp4",
+    "text_preview": "Anyone else online? No. Okay. Proceed. director."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 7,
+    "start": 1542.4,
+    "end": 1610.87,
+    "hms": "00h25m42s-00h26m51s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn07_global027_00h25m42s-00h26m51s.mp4",
+    "text_preview": "Thank you, Mr. Brody. All right, we're going to turn to page uh 174 175. We're going to talk a little bit about information technology. Um again, provided the information to the mayor's office working with the city treas"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 1610.88,
+    "end": 1618.31,
+    "hms": "00h26m51s-00h26m58s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn10_global028_00h26m51s-00h26m58s.mp4",
+    "text_preview": "Any questions on it? Dr. Ready?"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 1618.32,
+    "end": 1633.11,
+    "hms": "00h26m58s-00h27m13s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn06_global029_00h26m58s-00h27m13s.mp4",
+    "text_preview": "If I'd read my note, I'd probably have the answer. If I read it on page 174, but the computer software maintenance, is that just open open gov and increases in contracts?"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 8,
+    "start": 1633.12,
+    "end": 1650.07,
+    "hms": "00h27m13s-00h27m30s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn08_global030_00h27m13s-00h27m30s.mp4",
+    "text_preview": "Mr. Chairman, through you too, Dr. Renie. Uh, primarily it is the increase within the So, we have no we have Ring Central, the new phone system. We have NetVault, um, Open Gov, and then Cclick Fix. Yes, those would all b"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 1650.08,
+    "end": 1662.87,
+    "hms": "00h27m30s-00h27m43s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn02_global031_00h27m30s-00h27m43s.mp4",
+    "text_preview": "Mr. Chairman, so then if those some of those are some of those costs first time costs or can we anticipate that increase every year?"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 9,
+    "start": 1662.88,
+    "end": 1676.23,
+    "hms": "00h27m43s-00h27m56s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn09_global032_00h27m43s-00h27m56s.mp4",
+    "text_preview": "Mr. Chairman, through you. I think some of this will be a one time you'll see it the for the first time and it'll be budgeted going forward. Um but then other ones will have increases as the time goes on and contracts re"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1676.24,
+    "end": 1677.11,
+    "hms": "00h27m56s-00h27m57s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn03_global033_00h27m56s-00h27m57s.mp4",
+    "text_preview": "Thank you, Mr. Chairman."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_09_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 1678.0,
+    "end": 1690.63,
+    "hms": "00h27m58s-00h28m11s",
+    "file_name": "Speaker_09_Voice_Cluster_08_turn01_global034_00h27m58s-00h28m11s.mp4",
+    "text_preview": "uh Mr. Chairman, also we have to pay for enterprise uh one more year. So we're paying for two systems in fiscal year 27 because we're going halfway through the year until we switch."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 10,
+    "start": 1691.84,
+    "end": 1727.11,
+    "hms": "00h28m12s-00h28m47s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn10_global035_00h28m12s-00h28m47s.mp4",
+    "text_preview": "Um thank you, Mr. Chairman. Through you. Um Director found, could you introduce your IT folks, please? Yes, I'd be happy to, Mr. Chairman, through you to everybody. We have Tyler Nelson who is our IT administrator. He's "
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 7,
+    "start": 1727.12,
+    "end": 1755.35,
+    "hms": "00h28m47s-00h29m15s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn07_global036_00h28m47s-00h29m15s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. a followup. [Go ahead.] Um, Director Fountain, um, do does your IT department have enough space? Um, and are you working, I assume, with the building planners for the renovation, our renovation o"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 11,
+    "start": 1755.76,
+    "end": 1798.31,
+    "hms": "00h29m16s-00h29m58s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn11_global037_00h29m16s-00h29m58s.mp4",
+    "text_preview": "Mr. Chairman through you to Councilman Wolf. Yes, we are. We are working with the folks on the building design. Um they will be having a significant move um with that renovation. I believe we're going to the third floor."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 11,
+    "start": 1798.32,
+    "end": 1800.15,
+    "hms": "00h29m58s-00h30m00s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn11_global038_00h29m58s-00h30m00s.mp4",
+    "text_preview": "Thank you. Thank you Mr."
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 1800.16,
+    "end": 1804.39,
+    "hms": "00h30m00s-00h30m04s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn02_global039_00h30m00s-00h30m04s.mp4",
+    "text_preview": "Any questions online for it?"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 1804.4,
+    "end": 1806.87,
+    "hms": "00h30m04s-00h30m07s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn01_global040_00h30m04s-00h30m07s.mp4",
+    "text_preview": "Oh okay go ahead doctor."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 12,
+    "start": 1806.88,
+    "end": 1936.71,
+    "hms": "00h30m07s-00h32m17s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn12_global041_00h30m07s-00h32m17s.mp4",
+    "text_preview": "If we join us on page 176 and 177 we'll jump over to the animal control division. items were all reduced based on actual expenses. And so we're very fortunate to be able to start dialing in the expenses, um and the reque"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 1936.72,
+    "end": 1941.59,
+    "hms": "00h32m17s-00h32m22s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn03_global042_00h32m17s-00h32m22s.mp4",
+    "text_preview": "Questions on the dis for animal control."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 8,
+    "start": 1943.44,
+    "end": 2014.79,
+    "hms": "00h32m23s-00h33m35s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn08_global043_00h32m23s-00h33m35s.mp4",
+    "text_preview": "Uh, go ahead, Councilman White. Um, Eric, I just wanted to commend you and the staff for doing such a tremendous job uh in this category. I I can't even imagine how difficult this job is. Um, the uh picture that you post"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 2015.36,
+    "end": 2022.07,
+    "hms": "00h33m35s-00h33m42s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn04_global044_00h33m35s-00h33m42s.mp4",
+    "text_preview": "Any other comments or questions on online? Okay, then go ahead and proceed. Director,"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 13,
+    "start": 2022.08,
+    "end": 2235.35,
+    "hms": "00h33m42s-00h37m15s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn13_global045_00h33m42s-00h37m15s.mp4",
+    "text_preview": "join us on page 178 and 179. We'll begin conversation about the building division. Um, lots to talk about here. uh lots of happening uh in the community, seeing lots of progressive growth, if you will. Um and then we're "
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 2235.36,
+    "end": 2239.59,
+    "hms": "00h37m15s-00h37m20s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn05_global046_00h37m15s-00h37m20s.mp4",
+    "text_preview": "Questions on the dice for the building division?"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 12,
+    "start": 2239.6,
+    "end": 2241.03,
+    "hms": "00h37m20s-00h37m21s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn12_global047_00h37m20s-00h37m21s.mp4",
+    "text_preview": "Councilman Wolf."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 14,
+    "start": 2241.04,
+    "end": 2401.59,
+    "hms": "00h37m21s-00h40m02s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn14_global048_00h37m21s-00h40m02s.mp4",
+    "text_preview": "Uh thank you, Mr. Chairman. Through you. Um, this is a big operation and a big part of of what you do, I gather. And um do you ever have a need to hire uh somebody in the your inspection function who may have a really pa"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 2401.6,
+    "end": 2404.87,
+    "hms": "00h40m02s-00h40m05s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn04_global049_00h40m02s-00h40m05s.mp4",
+    "text_preview": "Uh Dr. Aldridge, did you have a question?"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 2404.88,
+    "end": 2410.79,
+    "hms": "00h40m05s-00h40m11s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn04_global050_00h40m05s-00h40m11s.mp4",
+    "text_preview": "Uh no, it was answered by director Fountain. Thank you,"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 13,
+    "start": 2412.32,
+    "end": 2413.59,
+    "hms": "00h40m12s-00h40m14s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn13_global051_00h40m12s-00h40m14s.mp4",
+    "text_preview": "Oh, go ahead."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 9,
+    "start": 2413.6,
+    "end": 2437.59,
+    "hms": "00h40m14s-00h40m38s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn09_global052_00h40m14s-00h40m38s.mp4",
+    "text_preview": "Thank you. I just thought of a question. Um, if we continue to be short-handed, I mean, with all the development building going on around town, as we all know, when it comes to building, time is money, and they don't lik"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 15,
+    "start": 2437.6,
+    "end": 2535.75,
+    "hms": "00h40m38s-00h42m16s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn15_global053_00h40m38s-00h42m16s.mp4",
+    "text_preview": "Mr. Chairman, through you to uh Dr. Vinnie, yes, the simple answer is yes, we do. And I think that's what we're kind of looking at in in one of our um alternative options right now. And that is uh doing a contract possib"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 2535.76,
+    "end": 2537.19,
+    "hms": "00h42m16s-00h42m17s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn05_global054_00h42m16s-00h42m17s.mp4",
+    "text_preview": "Thank you Mr. Chairman."
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 14,
+    "start": 2537.2,
+    "end": 2538.87,
+    "hms": "00h42m17s-00h42m19s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn14_global055_00h42m17s-00h42m19s.mp4",
+    "text_preview": "Councilman Wolf."
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 10,
+    "start": 2538.88,
+    "end": 2568.55,
+    "hms": "00h42m19s-00h42m49s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn10_global056_00h42m19s-00h42m49s.mp4",
+    "text_preview": "Thank you Mr. Chairman through you. Uh, Director Fountain, for instance, when this Stencil apartment building gets built right a couple blocks from here, do you keep track of how much time your inspectors spend over the "
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 16,
+    "start": 2568.56,
+    "end": 3328.39,
+    "hms": "00h42m49s-00h55m28s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn16_global057_00h42m49s-00h55m28s.mp4",
+    "text_preview": "Mr. Chairman, again through you to uh Councilman Wolf. The simple answer is yes. Um Toner did a great job the other day. We broke it down on a data center and we talked about how long does it take to do a plans review an"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 11,
+    "start": 3328.4,
+    "end": 3422.71,
+    "hms": "00h55m28s-00h57m03s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn11_global058_00h55m28s-00h57m03s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. Um, I'm very familiar with the Westland Road Bridge and the uh box coververts under uh Missile Drive and particularly the wooded encampment there immediately next to Randon Concrete, which was ac"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 17,
+    "start": 3422.72,
+    "end": 3537.35,
+    "hms": "00h57m03s-00h58m57s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn17_global059_00h57m03s-00h58m57s.mp4",
+    "text_preview": "Mr. Mr. Chairman, through you to um Councilman Leburn. Absolutely. That that has helped significantly to keep them out from under the Westland Bridge. They're creative, so they'll haul supplied wood down every now and th"
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 12,
+    "start": 3537.36,
+    "end": 3770.87,
+    "hms": "00h58m57s-01h02m51s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn12_global060_00h58m57s-01h02m51s.mp4",
+    "text_preview": "Mr. chairman. So it well I believe that that there's a obviously a clear way we can improve the Westland Bridge and at least um not have that uh condominium situation you referred to. But uh of course that immediately ad"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 18,
+    "start": 3770.88,
+    "end": 3960.71,
+    "hms": "01h02m51s-01h06m01s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn18_global061_01h02m51s-01h06m01s.mp4",
+    "text_preview": "Councilman Wolf. Mr. Chairman, thank you through you. Um Director Fountain, uh as you well know, you can't serve very long on the city council with ha without having Councilman Labbornne drag you off to view all of these"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 13,
+    "start": 3960.72,
+    "end": 3979.35,
+    "hms": "01h06m01s-01h06m19s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn13_global062_01h06m01s-01h06m19s.mp4",
+    "text_preview": "Mr. Chairman, just one followup. How many how many folks do you think fall into that category of sort of the permanent resident homeless population that aren't really trying to to take advantage of these other kinds of o"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 19,
+    "start": 3979.36,
+    "end": 4006.15,
+    "hms": "01h06m19s-01h06m46s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn19_global063_01h06m19s-01h06m46s.mp4",
+    "text_preview": "Mr. Chairman, through you. This is what this is what we celebrate. This is one of our happier moments. It's about 20 people. Um, we can between the assistance of the Cheyenne Police Department, what we do, um, the the th"
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 15,
+    "start": 4006.16,
+    "end": 4008.15,
+    "hms": "01h06m46s-01h06m48s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn15_global064_01h06m46s-01h06m48s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 4008.16,
+    "end": 4010.15,
+    "hms": "01h06m48s-01h06m50s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn06_global065_01h06m48s-01h06m50s.mp4",
+    "text_preview": "Okay. Who do we have online?"
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 20,
+    "start": 4010.16,
+    "end": 4152.39,
+    "hms": "01h06m50s-01h09m12s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn20_global066_01h06m50s-01h09m12s.mp4",
+    "text_preview": "Uh, Dr. Aldridge, you can go ahead. Thank you. Uh, Chairman Eskiml through you. I'm wondering um if Director Fountain I know that several years ago we increased um some funding for code enforcement and I I've always been"
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 4152.4,
+    "end": 4162.47,
+    "hms": "01h09m12s-01h09m22s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn07_global067_01h09m12s-01h09m22s.mp4",
+    "text_preview": "Thank you. Anyone online have another question for the director and her code enforcement?"
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 21,
+    "start": 4165.76,
+    "end": 4321.11,
+    "hms": "01h09m26s-01h12m01s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn21_global068_01h09m26s-01h12m01s.mp4",
+    "text_preview": "Okay, we'll try to move quickly through this one. This is the safety division page 1841 185. And that would complete what we would uh offer for you guys in terms of requests and and thought processes. But we have profess"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 4321.12,
+    "end": 4338.31,
+    "hms": "01h12m01s-01h12m18s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn08_global069_01h12m01s-01h12m18s.mp4",
+    "text_preview": "Okay, questions from members on the dis for the safety division. Oh, go ahead."
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 4338.32,
+    "end": 4356.07,
+    "hms": "01h12m18s-01h12m36s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn02_global070_01h12m18s-01h12m36s.mp4",
+    "text_preview": "Uh, Mr. Chair, through you u director, would you at some point talk with me about fifth fit testing so that I can share some of the resources we have available at uh the public health department because we may also be ab"
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 16,
+    "start": 4356.08,
+    "end": 4359.83,
+    "hms": "01h12m36s-01h12m40s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn16_global071_01h12m36s-01h12m40s.mp4",
+    "text_preview": "Mr. Chairman, you would be happy to."
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 22,
+    "start": 4359.84,
+    "end": 4398.07,
+    "hms": "01h12m40s-01h13m18s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn22_global072_01h12m40s-01h13m18s.mp4",
+    "text_preview": "Okay. Mr. Chairman, no. I just think that uh it's important to know that the fiscal year 2027 budget increases are primarily driven by strategic investment in our staffing and in our safety and the essential uh capital r"
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 4398.08,
+    "end": 4402.07,
+    "hms": "01h13m18s-01h13m22s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn09_global073_01h13m18s-01h13m22s.mp4",
+    "text_preview": "Okay, I got another question from one of the members online."
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 4402.08,
+    "end": 4470.23,
+    "hms": "01h13m22s-01h14m30s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn05_global074_01h13m22s-01h14m30s.mp4",
+    "text_preview": "Dr. Aldridge, you can go ahead. Thank you, Jennifer. Uh, Chairman Esabel through you. I just wanted to before we wrap up say that I really appreciate um not only the responsiveness by Eric and his team, but the willingne"
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 4470.24,
+    "end": 4496.79,
+    "hms": "01h14m30s-01h14m57s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn10_global075_01h14m30s-01h14m57s.mp4",
+    "text_preview": "Thank you. Anything else from any of our members online? No. I guess finally, director, uh what's your take on dealing with warm on our depot roof where we've had uh them saying that it just needs some patching done wher"
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 23,
+    "start": 4496.8,
+    "end": 4572.31,
+    "hms": "01h14m57s-01h16m12s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn23_global076_01h14m57s-01h16m12s.mp4",
+    "text_preview": "To answer your question, Mr. Chairman, I think uh there's there's two thoughts here. one being that um information was shared with the pool um that indicated the roof had met its life expectancy. And I think that that's "
+  },
+  {
+    "global_idx": 77,
+    "speaker": "Speaker_10_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 4572.32,
+    "end": 4574.71,
+    "hms": "01h16m12s-01h16m15s",
+    "file_name": "Speaker_10_Voice_Cluster_10_turn01_global077_01h16m12s-01h16m15s.mp4",
+    "text_preview": "And so that's that's the simple on that."
+  },
+  {
+    "global_idx": 78,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 4574.72,
+    "end": 4584.15,
+    "hms": "01h16m15s-01h16m24s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn11_global078_01h16m15s-01h16m24s.mp4",
+    "text_preview": "So, if you were making the decision, would you go with that type of material on a on a new roof or something different?"
+  },
+  {
+    "global_idx": 79,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 24,
+    "start": 4584.16,
+    "end": 4646.23,
+    "hms": "01h16m24s-01h17m26s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn24_global079_01h16m24s-01h17m26s.mp4",
+    "text_preview": "Mr. Chairman, absolutely. I mean, I think, you know, that roof has had a good run. Um, you know, you have to you have to go back and look in time and say to yourself, what was the thought process when that particular typ"
+  },
+  {
+    "global_idx": 80,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 4646.24,
+    "end": 4650.79,
+    "hms": "01h17m26s-01h17m31s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn12_global080_01h17m26s-01h17m31s.mp4",
+    "text_preview": "And then the the figure 1.5 million."
+  },
+  {
+    "global_idx": 81,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 25,
+    "start": 4650.8,
+    "end": 4669.03,
+    "hms": "01h17m31s-01h17m49s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn25_global081_01h17m31s-01h17m49s.mp4",
+    "text_preview": "U Mr. Chairman, again, I I it was speculative about 1.5. Yes. I don't think there was anything uh solidified that said yes, it's we can do it for 1.5. I think that the estimate that was provided from the individual who s"
+  },
+  {
+    "global_idx": 82,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 13,
+    "start": 4669.04,
+    "end": 4673.43,
+    "hms": "01h17m49s-01h17m53s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn13_global082_01h17m49s-01h17m53s.mp4",
+    "text_preview": "and Worm would pay a percentage of that."
+  },
+  {
+    "global_idx": 83,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 26,
+    "start": 4673.44,
+    "end": 4712.55,
+    "hms": "01h17m53s-01h18m33s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn26_global083_01h17m53s-01h18m33s.mp4",
+    "text_preview": "Mr. Chairman, no. Worm's not going to No, sir. Worm is paying for the repair to the roof to get us through this summer. Um, you're also up against a time constraint. So, it was to get the roof repaired in order to get th"
+  },
+  {
+    "global_idx": 84,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 14,
+    "start": 4712.56,
+    "end": 4722.23,
+    "hms": "01h18m33s-01h18m42s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn14_global084_01h18m33s-01h18m42s.mp4",
+    "text_preview": "Yeah, we had that conversation with her. Okay. Any final comments or questions from any of the members?"
+  },
+  {
+    "global_idx": 85,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 17,
+    "start": 4722.24,
+    "end": 4726.95,
+    "hms": "01h18m42s-01h18m47s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn17_global085_01h18m42s-01h18m47s.mp4",
+    "text_preview": "Just Mr. Chairman, for you council,"
+  },
+  {
+    "global_idx": 86,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 14,
+    "start": 4726.96,
+    "end": 4735.59,
+    "hms": "01h18m47s-01h18m56s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn14_global086_01h18m47s-01h18m56s.mp4",
+    "text_preview": "can you leave up your uh displays for like tonight or a while so that other people can see them as well?"
+  },
+  {
+    "global_idx": 87,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 27,
+    "start": 4735.6,
+    "end": 4763.91,
+    "hms": "01h18m56s-01h19m24s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn27_global087_01h18m56s-01h19m24s.mp4",
+    "text_preview": "Mr. Chairman, through you. Yeah, our intention was to leave them up. I had had conversation with the chief of staff about leaving them uh until the next budget presentation, which would be tomorrow. we'd get them down in"
+  },
+  {
+    "global_idx": 88,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 18,
+    "start": 4763.92,
+    "end": 4765.75,
+    "hms": "01h19m24s-01h19m26s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn18_global088_01h19m24s-01h19m26s.mp4",
+    "text_preview": "Thank you. Thank you, Mr. Chairman."
+  },
+  {
+    "global_idx": 89,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 15,
+    "start": 4765.76,
+    "end": 4778.55,
+    "hms": "01h19m26s-01h19m39s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn15_global089_01h19m26s-01h19m39s.mp4",
+    "text_preview": "Yeah, that would be great. All right. Thank you. Uh with that we are adjourned and then tomorrow we have uh municipal court, fire department and police department. See everybody later on this afternoon."
+  },
+  {
+    "global_idx": 90,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 19,
+    "start": 4778.56,
+    "end": 4781.56,
+    "hms": "01h19m39s-01h19m42s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn19_global090_01h19m39s-01h19m42s.mp4",
+    "text_preview": "Thanks."
+  }
+]
