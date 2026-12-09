@@ -1,0 +1,1422 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 50.32,
+    "end": 137.51,
+    "hms": "00h00m50s-00h02m18s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h00m50s-00h02m18s.mp4",
+    "text_preview": "Crave and Chairman Esabel, we do have uh Councilwoman Aldridge, Councilman Moody, and Councilman White online. governing body to order. Uh today we have public works. Everybody in the room pretty much knows our policies "
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 137.52,
+    "end": 224.07,
+    "hms": "00h02m18s-00h03m44s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn01_global002_00h02m18s-00h03m44s.mp4",
+    "text_preview": "Thank you. Good afternoon. I'm Vicki Neichek, public works director. I've been with the city since 2001 and was appointed the public works director in 2014. Thank you for the opportunity to present our proposed budget fo"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 224.08,
+    "end": 333.91,
+    "hms": "00h03m44s-00h05m34s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global003_00h03m44s-00h05m34s.mp4",
+    "text_preview": "Good afternoon. I'm Craig Lavoy. I'm the deputy public works director. I have an office in this building and we share a shop. years. I've been in this current position for four years and we operate 110 place and offsite."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 333.92,
+    "end": 437.19,
+    "hms": "00h05m34s-00h07m17s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn02_global004_00h05m34s-00h07m17s.mp4",
+    "text_preview": "Bill Gonzalez, street alley, uh, manager. Been with the city 44 years. We operate out of 110 Cleveland Place. Brian Bell, fleet maintenance manager, 28 years, last seven years as manager. Two facilities, one at 2731 Old "
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 437.2,
+    "end": 440.95,
+    "hms": "00h07m17s-00h07m21s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn01_global005_00h07m17s-00h07m21s.mp4",
+    "text_preview": "Thank you everybody. You certainly have a lot of experience."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 440.96,
+    "end": 442.39,
+    "hms": "00h07m21s-00h07m22s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global006_00h07m21s-00h07m22s.mp4",
+    "text_preview": "Yes, we do."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 442.4,
+    "end": 615.59,
+    "hms": "00h07m22s-00h10m16s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn03_global007_00h07m22s-00h10m16s.mp4",
+    "text_preview": "Um, over the last year, this team has continued to improve the way we serve our customers. We're using more technology including fleet mind and sanitation cardigraph and fleet facilities street and alley and traffic. Tra"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 615.6,
+    "end": 618.95,
+    "hms": "00h10m16s-00h10m19s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global008_00h10m16s-00h10m19s.mp4",
+    "text_preview": "Mr. Chair,"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 620.08,
+    "end": 661.35,
+    "hms": "00h10m20s-00h11m01s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn04_global009_00h10m20s-00h11m01s.mp4",
+    "text_preview": "Oh, I did have a question before we moved on if that would be okay. [Okay. Sure.] Um, so with your your fleets parts and fuel um is new this year. Where was that at before? If you'll notice Oh, through you, chair. If you"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 661.36,
+    "end": 665.27,
+    "hms": "00h11m01s-00h11m05s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global010_00h11m01s-00h11m05s.mp4",
+    "text_preview": "Thank you. You're welcome. Proceed."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 665.28,
+    "end": 899.11,
+    "hms": "00h11m05s-00h14m59s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn05_global011_00h11m05s-00h14m59s.mp4",
+    "text_preview": "So, traffic maintenance pages 108 and 109. And the um the slides give a basic very very basic overview of what those the division does. The traffic division is made up of five employees. The manager Brian Stoner, a traff"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 900.4,
+    "end": 909.91,
+    "hms": "00h15m00s-00h15m10s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn02_global012_00h15m00s-00h15m10s.mp4",
+    "text_preview": "So after each uh section since your budget's so extensive we'll take questions as we go. Oh, President Crave."
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 909.92,
+    "end": 923.99,
+    "hms": "00h15m10s-00h15m24s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn01_global013_00h15m10s-00h15m24s.mp4",
+    "text_preview": "Mr. Chair, through you director, you indicated you never have enough money. In a perfect world, what would you what would you include in this budget to help help with your cause here?"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 924.0,
+    "end": 945.91,
+    "hms": "00h15m24s-00h15m46s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn06_global014_00h15m24s-00h15m46s.mp4",
+    "text_preview": "Some an account for emergency situations. That is what we've had in the past. We've had what was it about 100,000? We've had $100,000 sitting aside in an emergency account. that's totally separate that we use only on thi"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 945.92,
+    "end": 948.71,
+    "hms": "00h15m46s-00h15m49s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global015_00h15m46s-00h15m49s.mp4",
+    "text_preview": "Thank you, Dr. Emmens."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 7,
+    "start": 948.72,
+    "end": 974.47,
+    "hms": "00h15m49s-00h16m14s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn07_global016_00h15m49s-00h16m14s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Um, I don't want to nickel and dime you, but um, I do have a question. With the FOBs being so expensive, would it not be cheaper to just use your badge and a key code, understand. The fobs are for e"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 974.48,
+    "end": 975.67,
+    "hms": "00h16m14s-00h16m16s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn01_global017_00h16m14s-00h16m16s.mp4",
+    "text_preview": "Got it. Thank you."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 976.64,
+    "end": 981.83,
+    "hms": "00h16m17s-00h16m22s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn03_global018_00h16m17s-00h16m22s.mp4",
+    "text_preview": "Any questions online for facilities maintenance?"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 981.84,
+    "end": 986.47,
+    "hms": "00h16m22s-00h16m26s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global019_00h16m22s-00h16m26s.mp4",
+    "text_preview": "No. Okay, Mr. Chairman, if I might, Councilman Wolf."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 8,
+    "start": 986.48,
+    "end": 1167.99,
+    "hms": "00h16m26s-00h19m28s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn08_global020_00h16m26s-00h19m28s.mp4",
+    "text_preview": "Um, thank you, Mr. Chairman, through you. Um, thank you, Director Nichek. Thanks. This is really helpful. Um and and and this may apply to as you as we go further into this, but um are there some some of your positions t"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 1168.0,
+    "end": 1172.15,
+    "hms": "00h19m28s-00h19m32s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn08_global021_00h19m28s-00h19m32s.mp4",
+    "text_preview": "Thank you Mr. Chair. Mr. President Craver,"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 1172.16,
+    "end": 1191.35,
+    "hms": "00h19m32s-00h19m51s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn02_global022_00h19m32s-00h19m51s.mp4",
+    "text_preview": "just to follow up on Councilman Wolf's discussion, um yesterday we heard from um HR that they were interested in a uh an additional person to specifically for these hard to hire jobs. Are you supportive of that? Would yo"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 9,
+    "start": 1191.36,
+    "end": 1197.75,
+    "hms": "00h19m51s-00h19m58s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn09_global023_00h19m51s-00h19m58s.mp4",
+    "text_preview": "through you chair? Absolutely. That would be that answer. That would be huge for us. Huge."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 1197.76,
+    "end": 1201.75,
+    "hms": "00h19m58s-00h20m02s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn09_global024_00h19m58s-00h20m02s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 10,
+    "start": 1204.96,
+    "end": 1271.91,
+    "hms": "00h20m05s-00h21m12s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn10_global025_00h20m05s-00h21m12s.mp4",
+    "text_preview": "Okay, we will go to the last uh section of the general fund budget which is street. Uh street maintenance division is on page pages 112 and 113. We have 25 employees in street which consists of a manager, two supervisors"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 1271.92,
+    "end": 1275.27,
+    "hms": "00h21m12s-00h21m15s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn04_global026_00h21m12s-00h21m15s.mp4",
+    "text_preview": "Any questions on street and alley?"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 11,
+    "start": 1275.28,
+    "end": 1625.27,
+    "hms": "00h21m15s-00h27m05s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn11_global027_00h21m15s-00h27m05s.mp4",
+    "text_preview": "Anything from our four members that are online on street and alley? And then I did have one on the Bellevore with the trail system opening up this summer. Do you anticipate that you'll need any more employees working the"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 1625.28,
+    "end": 1631.03,
+    "hms": "00h27m05s-00h27m11s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn05_global028_00h27m05s-00h27m11s.mp4",
+    "text_preview": "Okay. Questions on the DIA for transit program or any of the line item funds? President C. Grave."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1631.04,
+    "end": 1646.15,
+    "hms": "00h27m11s-00h27m26s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn03_global029_00h27m11s-00h27m26s.mp4",
+    "text_preview": "Just two quick questions. As I recall, a couple of years ago, we were having trouble getting buses. Has that improved? And my second question is what is fuel cost doing to you today? And how are we going to deal with tha"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 1646.16,
+    "end": 1647.99,
+    "hms": "00h27m26s-00h27m28s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn06_global030_00h27m26s-00h27m28s.mp4",
+    "text_preview": "director? Or are we"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 1648.0,
+    "end": 1678.95,
+    "hms": "00h27m28s-00h27m59s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn02_global031_00h27m28s-00h27m59s.mp4",
+    "text_preview": "do you chair? along some stuff on the uh fuel costs and they are exorbitant right now. We're paying over $5 for a gallon of diesel and how much for $415 to$430 for um for a gallon of"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 12,
+    "start": 1678.96,
+    "end": 1723.19,
+    "hms": "00h27m59s-00h28m43s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn12_global032_00h27m59s-00h28m43s.mp4",
+    "text_preview": "unled. Um so the fuel is absolutely affecting things but and when we put this budget together we did not uh forecast an increase in fuel because we did it in January February so we didn't foresee that increase. Um so far"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 1724.32,
+    "end": 1727.03,
+    "hms": "00h28m44s-00h28m47s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn10_global033_00h28m44s-00h28m47s.mp4",
+    "text_preview": "And buses they are getting"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 13,
+    "start": 1727.04,
+    "end": 1753.67,
+    "hms": "00h28m47s-00h29m14s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn13_global034_00h28m47s-00h29m14s.mp4",
+    "text_preview": "they are getting better according to our fleet manager. They we they're not taking I I know we had some that were over two well over two years. Um but it did help to have uh we contracted for 10 buses um all at one time "
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 11,
+    "start": 1753.68,
+    "end": 1761.75,
+    "hms": "00h29m14s-00h29m22s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn11_global035_00h29m14s-00h29m22s.mp4",
+    "text_preview": "Thank you. Okay, Councilman Wolf, Mr. Labour, I think Go ahead. Oh,"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 14,
+    "start": 1761.76,
+    "end": 1802.39,
+    "hms": "00h29m22s-00h30m02s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn14_global036_00h29m22s-00h30m02s.mp4",
+    "text_preview": "all right. Thank Thank you, Mr. Chairman. Through you. Um the transit system as I understand it uh at at this point isn't that we don't charge anybody to to ride it. Is that right? We have free route service. We have fre"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 12,
+    "start": 1802.4,
+    "end": 1803.75,
+    "hms": "00h30m02s-00h30m04s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn12_global037_00h30m02s-00h30m04s.mp4",
+    "text_preview": "50."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 1803.76,
+    "end": 1812.63,
+    "hms": "00h30m04s-00h30m13s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn01_global038_00h30m04s-00h30m13s.mp4",
+    "text_preview": "That charge is $150 per ride. And um a followup um sir um"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 15,
+    "start": 1812.64,
+    "end": 1891.59,
+    "hms": "00h30m13s-00h31m32s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn15_global039_00h30m13s-00h31m32s.mp4",
+    "text_preview": "from everything I have heard that's a terrific service. I mean that and that you what you're doing and um what um uh Miss Johnson are doing and is just amazing. Um, and I guess my question is I I hope you can continue th"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_08_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 1891.6,
+    "end": 1894.31,
+    "hms": "00h31m32s-00h31m34s",
+    "file_name": "Speaker_08_Voice_Cluster_10_turn01_global040_00h31m32s-00h31m34s.mp4",
+    "text_preview": "Great. Thank you, Mr. Chair. Okay, Dr. Emmens."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 16,
+    "start": 1894.32,
+    "end": 1975.67,
+    "hms": "00h31m34s-00h32m56s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn16_global041_00h31m34s-00h32m56s.mp4",
+    "text_preview": "Thank you, Mr. Chair. I have a couple questions. Um, with your match, is it all cash or is any of it indirect? You know, like in kind? In kind? Yes. neither is Aaron of any inind match that we that we use. Um, and then I"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 13,
+    "start": 1975.68,
+    "end": 1977.67,
+    "hms": "00h32m56s-00h32m58s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn13_global042_00h32m56s-00h32m58s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 1977.68,
+    "end": 1989.03,
+    "hms": "00h32m58s-00h33m09s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn07_global043_00h32m58s-00h33m09s.mp4",
+    "text_preview": "Okay. Questions online for any of our members on transit? No. Okay. Move on. [No,] Mr. Chairman. Uh, Dr. Aldrich raised her hand."
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 14,
+    "start": 1989.04,
+    "end": 1991.59,
+    "hms": "00h33m09s-00h33m12s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn14_global044_00h33m09s-00h33m12s.mp4",
+    "text_preview": "Okay. Dr. Aldridge."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 17,
+    "start": 1991.6,
+    "end": 2154.79,
+    "hms": "00h33m12s-00h35m55s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn17_global045_00h33m12s-00h35m55s.mp4",
+    "text_preview": "Uh, thank you, um, Chairman Esel through you. I did have a question and unfortunately I was having a heavy load message and got kicked out of the Zoom. But, um, I did want to go back and just ask about the CDLs. I know t"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 18,
+    "start": 2155.6,
+    "end": 2283.99,
+    "hms": "00h35m56s-00h38m04s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn18_global046_00h35m56s-00h38m04s.mp4",
+    "text_preview": "And then on Saturdays from 10:00 to 5:00. Yeah. And for people who work um a 2 to 10 shift for instance and especially a lot of our entry level positions at as CNAs at nursing homes and things like that um that it it can"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_09_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 2284.4,
+    "end": 2285.51,
+    "hms": "00h38m04s-00h38m06s",
+    "file_name": "Speaker_09_Voice_Cluster_09_turn01_global047_00h38m04s-00h38m06s.mp4",
+    "text_preview": "figure out the best way."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 15,
+    "start": 2285.52,
+    "end": 2297.27,
+    "hms": "00h38m06s-00h38m17s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn15_global048_00h38m06s-00h38m17s.mp4",
+    "text_preview": "Steel. Well, any other questions from any of our members online? All right, let's move on."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 19,
+    "start": 2297.28,
+    "end": 2383.03,
+    "hms": "00h38m17s-00h39m43s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn19_global049_00h38m17s-00h39m43s.mp4",
+    "text_preview": "Next is fifth penny sales tax. a 1% sales tax fund is covered on pages 230 to 236. um 1% sales tax, this is the last year of the four-year tax. The fifth penny differentiates from the sixth penny because it is a set, it "
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 2383.04,
+    "end": 2424.07,
+    "hms": "00h39m43s-00h40m24s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn04_global050_00h39m43s-00h40m24s.mp4",
+    "text_preview": "Questions on the 1% President Crave through you. Um Mr. Chairman, so we are looking at asking the voters to support this again uh this year, I believe in November. You chair? Yes, that's correct. I'm just wondering if if"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 20,
+    "start": 2424.08,
+    "end": 2429.35,
+    "hms": "00h40m24s-00h40m29s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn20_global051_00h40m24s-00h40m29s.mp4",
+    "text_preview": "through you chair? We are going to estimate I believe 80 million"
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 2429.36,
+    "end": 2436.07,
+    "hms": "00h40m29s-00h40m36s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn05_global052_00h40m29s-00h40m36s.mp4",
+    "text_preview": "and primarily this tax is for road I believe about 80% of the taxes for road"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 21,
+    "start": 2436.08,
+    "end": 2507.51,
+    "hms": "00h40m36s-00h41m48s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn21_global053_00h40m36s-00h41m48s.mp4",
+    "text_preview": "absolutely through you chair 80% of this tax goes to directly to street road maintenance and construction also 80% of any overage we collect the right now the um the estimate for overage is $40 million so 40% of The $40 "
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 16,
+    "start": 2507.52,
+    "end": 2509.27,
+    "hms": "00h41m48s-00h41m49s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn16_global054_00h41m48s-00h41m49s.mp4",
+    "text_preview": "Mr. Chairman,"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 2509.28,
+    "end": 2554.55,
+    "hms": "00h41m49s-00h42m35s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn06_global055_00h41m49s-00h42m35s.mp4",
+    "text_preview": "go ahead. This is a huge benefit to our community that that unfortunately uh we don't talk about. Um this industry is uh under some fire at this point and uh I I think we just need to educate ourselves and our community "
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 17,
+    "start": 2554.56,
+    "end": 2560.47,
+    "hms": "00h42m35s-00h42m40s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn17_global056_00h42m35s-00h42m40s.mp4",
+    "text_preview": "Okay. Any questions from members online? Yes, Dr. Aldrich."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 22,
+    "start": 2560.48,
+    "end": 2815.03,
+    "hms": "00h42m40s-00h46m55s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn22_global057_00h42m40s-00h46m55s.mp4",
+    "text_preview": "Go ahead, Dr. Aldrich. Thank you, Chairman Esel. Um, Director Nimichek, you just noted that you didn't believe the airport leases would be included in the new fifth penny tax. Why would that be through you, chair, uh, my"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 2815.04,
+    "end": 2820.47,
+    "hms": "00h46m55s-00h47m00s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn03_global058_00h46m55s-00h47m00s.mp4",
+    "text_preview": "to you, Chair. That that is in the draft."
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 2821.6,
+    "end": 2827.43,
+    "hms": "00h47m02s-00h47m07s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn08_global059_00h47m02s-00h47m07s.mp4",
+    "text_preview": "Thank you. Any other members online? Councilman Moody."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 23,
+    "start": 2827.44,
+    "end": 2864.55,
+    "hms": "00h47m07s-00h47m45s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn23_global060_00h47m07s-00h47m45s.mp4",
+    "text_preview": "Uh thank you, Mr. Chairman, for you. Uh thank you Mr. Deichek. Uh just a clarification question for the estimate of data center collection is that with the currently 12 that are in operations differentiating between uh c"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 18,
+    "start": 2864.56,
+    "end": 2866.79,
+    "hms": "00h47m45s-00h47m47s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn18_global061_00h47m45s-00h47m47s.mp4",
+    "text_preview": "Right. Thank you."
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 2866.8,
+    "end": 2880.39,
+    "hms": "00h47m47s-00h48m00s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn09_global062_00h47m47s-00h48m00s.mp4",
+    "text_preview": "Any others online? going to try and pursue a new location for the compost facility"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 24,
+    "start": 2880.4,
+    "end": 2918.95,
+    "hms": "00h48m00s-00h48m39s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn24_global063_00h48m00s-00h48m39s.mp4",
+    "text_preview": "to you, chair. Yes, we would very much like to have a new uh facility located next to our trans current transfer station. Okay, proceed. He is the solid waste as well as uh serving as the deputy director. He is also the "
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 2918.96,
+    "end": 3137.59,
+    "hms": "00h48m39s-00h52m18s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn02_global064_00h48m39s-00h52m18s.mp4",
+    "text_preview": "Um, good afternoon again. My name is Craig Lavoy and I thought I'd reintroduce myself a little bit. I did arrive at the city 18 years ago as an engineer to help um solve the transfer station and the disposal needs for th"
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 3137.6,
+    "end": 3166.31,
+    "hms": "00h52m18s-00h52m46s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn07_global065_00h52m18s-00h52m46s.mp4",
+    "text_preview": "questions on solid waste president first of all I just want to compliment you it's a very complicated system and you do it very well um I think the obvious question is you converted your pickup schedule um from five at l"
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 3166.32,
+    "end": 3196.15,
+    "hms": "00h52m46s-00h53m16s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn03_global066_00h52m46s-00h53m16s.mp4",
+    "text_preview": "I I would think it I believe it's a success. Of course, we always have growing pains in the beginning and everybody scratched their heads why we were doing it, but as we've progressed through, I think the drivers love it"
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 3196.16,
+    "end": 3237.27,
+    "hms": "00h53m16s-00h53m57s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn08_global067_00h53m16s-00h53m57s.mp4",
+    "text_preview": "sure, we went through them and I think we're still working through them, but our mis stops are down. Everything's improved. I'd also like as a as a user of the compost facility, the staff out there, I think they're very "
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 3237.28,
+    "end": 3277.11,
+    "hms": "00h53m57s-00h54m37s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn04_global068_00h53m57s-00h54m37s.mp4",
+    "text_preview": "Um currently we do a integrated cell waste master plan that does a full cost accounting every 10 years. Um, so that's what you'll see a fee schedule come through here soon in the next couple weeks through council. And I "
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 3277.12,
+    "end": 3286.15,
+    "hms": "00h54m37s-00h54m46s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn10_global069_00h54m37s-00h54m46s.mp4",
+    "text_preview": "Great. Thank you, Mr. Chairman. Okay. Any of our members online have questions on solid waste?"
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 25,
+    "start": 3286.16,
+    "end": 3304.47,
+    "hms": "00h54m46s-00h55m04s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn25_global070_00h54m46s-00h55m04s.mp4",
+    "text_preview": "Yes, Dr. Aldridge. Go ahead. [Okay.] Thank you. Uh, Chairman Esabel for you. Um I wondering how long we believe the current um landfill cell will last when and when you anticipate we're going to need to open the next cel"
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 3304.48,
+    "end": 3462.47,
+    "hms": "00h55m04s-00h57m42s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn05_global071_00h55m04s-00h57m42s.mp4",
+    "text_preview": "U through you chairman. Uh we are currently on cells one and two of course and I would guess they cells one and two won't completely fill before we have to move into three and four because they kind of overlap on top of "
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 26,
+    "start": 3462.48,
+    "end": 3688.31,
+    "hms": "00h57m42s-01h01m28s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn26_global072_00h57m42s-01h01m28s.mp4",
+    "text_preview": "Chairman, through you. Yes, they are. And then uh chairman Eco my last question is about uh we've been doing uh very successfully some partnership days with ward one on community trash um I don't know what you call it co"
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 3689.36,
+    "end": 3692.71,
+    "hms": "01h01m29s-01h01m33s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn11_global073_01h01m29s-01h01m33s.mp4",
+    "text_preview": "Any other members online have questions on solid waste?"
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 27,
+    "start": 3692.72,
+    "end": 3694.23,
+    "hms": "01h01m33s-01h01m34s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn27_global074_01h01m33s-01h01m34s.mp4",
+    "text_preview": "Yes, member Moody."
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 19,
+    "start": 3694.24,
+    "end": 3704.79,
+    "hms": "01h01m34s-01h01m45s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn19_global075_01h01m34s-01h01m45s.mp4",
+    "text_preview": "Councilman Moody, go ahead."
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 20,
+    "start": 3719.68,
+    "end": 3723.43,
+    "hms": "01h02m00s-01h02m03s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn20_global076_01h02m00s-01h02m03s.mp4",
+    "text_preview": "I do online."
+  },
+  {
+    "global_idx": 77,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 3723.44,
+    "end": 3752.31,
+    "hms": "01h02m03s-01h02m32s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn09_global077_01h02m03s-01h02m32s.mp4",
+    "text_preview": "Oh, yeah. Sorry. Sorry. My uh microphone is muted. Thank you, Mr. Chairman, for you. Um, just want to say your transfer station really professionally do a really good job. Um, I just wanted to uh ask what are the weekend"
+  },
+  {
+    "global_idx": 78,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 28,
+    "start": 3752.32,
+    "end": 3753.99,
+    "hms": "01h02m32s-01h02m34s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn28_global078_01h02m32s-01h02m34s.mp4",
+    "text_preview": "Okay. Follow Mr. Chairman."
+  },
+  {
+    "global_idx": 79,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 21,
+    "start": 3754.0,
+    "end": 3755.83,
+    "hms": "01h02m34s-01h02m36s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn21_global079_01h02m34s-01h02m36s.mp4",
+    "text_preview": "Go ahead."
+  },
+  {
+    "global_idx": 80,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 3755.84,
+    "end": 3765.19,
+    "hms": "01h02m36s-01h02m45s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn12_global080_01h02m36s-01h02m45s.mp4",
+    "text_preview": "Thank weekday hours again."
+  },
+  {
+    "global_idx": 81,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 22,
+    "start": 3771.12,
+    "end": 3776.87,
+    "hms": "01h02m51s-01h02m57s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn22_global081_01h02m51s-01h02m57s.mp4",
+    "text_preview": "2:30. [Uh follow Mr. Chairman.] Go ahead."
+  },
+  {
+    "global_idx": 82,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 29,
+    "start": 3776.88,
+    "end": 3801.59,
+    "hms": "01h02m57s-01h03m22s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn29_global082_01h02m57s-01h03m22s.mp4",
+    "text_preview": "All right. Thank you. Um so seeing that the I had a constituent literally just reach out to me asking about the hours. That's why I was asking this questions for the weekday hours. Is there any way to extend because 2:30"
+  },
+  {
+    "global_idx": 83,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 3801.6,
+    "end": 3839.91,
+    "hms": "01h03m22s-01h04m00s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn06_global083_01h03m22s-01h04m00s.mp4",
+    "text_preview": "Um through you chairman the hours what a lot of people don't understand is based on the availability of the landfill. If we collect we have to take it to the landfill and dispose of it. So the reason why we quit at 230 i"
+  },
+  {
+    "global_idx": 84,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 10,
+    "start": 3839.92,
+    "end": 3846.07,
+    "hms": "01h04m00s-01h04m06s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn10_global084_01h04m00s-01h04m06s.mp4",
+    "text_preview": "Any followup on the hours? Uh, no, Mr. Chairman. Thank you."
+  },
+  {
+    "global_idx": 85,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 3846.08,
+    "end": 3864.15,
+    "hms": "01h04m06s-01h04m24s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn13_global085_01h04m06s-01h04m24s.mp4",
+    "text_preview": "Then I had one another one. We had a constituent ask about the landfill hours. Uh, they were waiting at the gate for an hour is what they said before they could get in. So, it's 9:00. It's when we open."
+  },
+  {
+    "global_idx": 86,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 3864.16,
+    "end": 3929.35,
+    "hms": "01h04m24s-01h05m29s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn07_global086_01h04m24s-01h05m29s.mp4",
+    "text_preview": "Uh, through you, chairman, or to you, chairman. Yes, we open at 9ine. But again, it it's behind the scenes. What's going on is the land val there, pull that cover off there and prep it for the day's waste. Um, barring us"
+  },
+  {
+    "global_idx": 87,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 23,
+    "start": 3929.36,
+    "end": 3931.35,
+    "hms": "01h05m29s-01h05m31s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn23_global087_01h05m29s-01h05m31s.mp4",
+    "text_preview": "below that rate."
+  },
+  {
+    "global_idx": 88,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 3931.36,
+    "end": 3955.51,
+    "hms": "01h05m31s-01h05m56s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn14_global088_01h05m31s-01h05m56s.mp4",
+    "text_preview": "So since recycle is every other week and weekly trash course weekly the numbers. So do we have residents that aren't in the recycle program at all? I guess that does add up."
+  },
+  {
+    "global_idx": 89,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 3955.52,
+    "end": 3966.79,
+    "hms": "01h05m56s-01h06m07s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn08_global089_01h05m56s-01h06m07s.mp4",
+    "text_preview": "Yes, it does. But but the truth of it is is everybody is given a container. It's part of the package. There there is a few out there. There's not a lot that refuse to take the the recycling container."
+  },
+  {
+    "global_idx": 90,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 15,
+    "start": 3967.92,
+    "end": 3989.67,
+    "hms": "01h06m08s-01h06m30s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn15_global090_01h06m08s-01h06m30s.mp4",
+    "text_preview": "So there there could be some differences and they just refuse to take it and participate and sometimes they just but those numbers that the ones that take it are counted in that. So on with the followup with the cameras,"
+  },
+  {
+    "global_idx": 91,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 9,
+    "start": 3989.68,
+    "end": 4014.39,
+    "hms": "01h06m30s-01h06m54s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn09_global091_01h06m30s-01h06m54s.mp4",
+    "text_preview": "Through you, chairman. Yes. Um we we do catch some through the cameras. There there is AI systems that we could put on the system that would, you know, be quickly looking at that material. We have not I haven't felt comf"
+  },
+  {
+    "global_idx": 92,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 16,
+    "start": 4014.4,
+    "end": 4020.15,
+    "hms": "01h06m54s-01h07m00s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn16_global092_01h06m54s-01h07m00s.mp4",
+    "text_preview": "Okay. Um any other Okay, let's go to Dr. Edmonds. She been waiting over there for a while."
+  },
+  {
+    "global_idx": 93,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 30,
+    "start": 4020.16,
+    "end": 4118.15,
+    "hms": "01h07m00s-01h08m38s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn30_global093_01h07m00s-01h08m38s.mp4",
+    "text_preview": "Um thank you, Mr. Chair. Uh I wanted to thank you for um the issues with the trash cans because I was one of those people that did call and say, \"I think my trash got missed.\" and they were very polite and said, \"No, we "
+  },
+  {
+    "global_idx": 94,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 4118.16,
+    "end": 4121.99,
+    "hms": "01h08m38s-01h08m42s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn04_global094_01h08m38s-01h08m42s.mp4",
+    "text_preview": "Absolutely. You're okay."
+  },
+  {
+    "global_idx": 95,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 24,
+    "start": 4122.0,
+    "end": 4124.07,
+    "hms": "01h08m42s-01h08m44s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn24_global095_01h08m42s-01h08m44s.mp4",
+    "text_preview": "Okay. Councilman Wolf."
+  },
+  {
+    "global_idx": 96,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 31,
+    "start": 4124.08,
+    "end": 4150.07,
+    "hms": "01h08m44s-01h09m10s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn31_global096_01h08m44s-01h09m10s.mp4",
+    "text_preview": "Uh, thank you, Mr. Chairman. Through you, um, how do you handle the waste from a really large construction project? And if you have several of those going on at the same time, what kind of additional burdens do those pla"
+  },
+  {
+    "global_idx": 97,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 10,
+    "start": 4150.08,
+    "end": 4263.43,
+    "hms": "01h09m10s-01h11m03s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn10_global097_01h09m10s-01h11m03s.mp4",
+    "text_preview": "through you chairman. We we don't provide rolloff services. We do have those but we generally do not provide rolloff services to construction companies. Those are done um privately. Other companies do it and then there's"
+  },
+  {
+    "global_idx": 98,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 17,
+    "start": 4263.44,
+    "end": 4266.63,
+    "hms": "01h11m03s-01h11m07s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn17_global098_01h11m03s-01h11m07s.mp4",
+    "text_preview": "Questions on the disaster fleet maintenance. Councilman Wolf."
+  },
+  {
+    "global_idx": 99,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 32,
+    "start": 4266.64,
+    "end": 4278.87,
+    "hms": "01h11m07s-01h11m19s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn32_global099_01h11m07s-01h11m19s.mp4",
+    "text_preview": "Uh thank you Mr. Chairman through you. Um uh director or or Mr. Lavoy. Do you need more space out at your fleet maintenance uh facility"
+  },
+  {
+    "global_idx": 100,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 11,
+    "start": 4278.88,
+    "end": 4332.71,
+    "hms": "01h11m19s-01h12m13s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn11_global100_01h11m19s-01h12m13s.mp4",
+    "text_preview": "through you chairman? Uh short answer yes. Um, we do have some money set aside to start the design of an of an oil and loop shop. If you know the history of Cheyenne, we used to have a loop shop located down at the end o"
+  },
+  {
+    "global_idx": 101,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 18,
+    "start": 4332.72,
+    "end": 4338.71,
+    "hms": "01h12m13s-01h12m19s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn18_global101_01h12m13s-01h12m19s.mp4",
+    "text_preview": "Thank you. Any questions from our members online on fleet maintenance?"
+  },
+  {
+    "global_idx": 102,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 33,
+    "start": 4338.72,
+    "end": 4339.99,
+    "hms": "01h12m19s-01h12m20s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn33_global102_01h12m19s-01h12m20s.mp4",
+    "text_preview": "Yes, Dr. Aldridge."
+  },
+  {
+    "global_idx": 103,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 25,
+    "start": 4340.0,
+    "end": 4342.79,
+    "hms": "01h12m20s-01h12m23s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn25_global103_01h12m20s-01h12m23s.mp4",
+    "text_preview": "Go ahead, Dr. Aldridge."
+  },
+  {
+    "global_idx": 104,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 34,
+    "start": 4342.8,
+    "end": 4491.59,
+    "hms": "01h12m23s-01h14m52s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn34_global104_01h12m23s-01h14m52s.mp4",
+    "text_preview": "Thank you, Mr. Esel. Um, I would just like to, um, give a shout out, I think, to Mr. Bell and his staff out at Fleet Maintenance. Um, I've had the opportunity to tour out there. I will tell you that, um, they definitely "
+  },
+  {
+    "global_idx": 105,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 26,
+    "start": 4491.6,
+    "end": 4495.75,
+    "hms": "01h14m52s-01h14m56s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn26_global105_01h14m52s-01h14m56s.mp4",
+    "text_preview": "I agree. Member Moody."
+  },
+  {
+    "global_idx": 106,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 12,
+    "start": 4495.76,
+    "end": 4562.47,
+    "hms": "01h14m56s-01h16m02s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn12_global106_01h14m56s-01h16m02s.mp4",
+    "text_preview": "Councilman Moody. Mr. Chairman, through you. Uh, thanks for that report. Um, I do have several questions. I know I brought this up at our goals a while back. Um, the Ford diagnostic, uh, program, is there any talks about"
+  },
+  {
+    "global_idx": 107,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 35,
+    "start": 4563.36,
+    "end": 4585.99,
+    "hms": "01h16m03s-01h16m26s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn35_global107_01h16m03s-01h16m26s.mp4",
+    "text_preview": "Follow up, Mr. Chairman. [Go ahead.] Um, thank Mr. Chairman through you. And then another question. Um, have you uh talked to anyone out there about getting rotary two more rotary wheel lifts or even two more uh Canva oi"
+  },
+  {
+    "global_idx": 108,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 27,
+    "start": 4586.0,
+    "end": 4589.35,
+    "hms": "01h16m26s-01h16m29s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn27_global108_01h16m26s-01h16m29s.mp4",
+    "text_preview": "Um, you chairman."
+  },
+  {
+    "global_idx": 109,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 36,
+    "start": 4589.36,
+    "end": 4609.11,
+    "hms": "01h16m29s-01h16m49s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn36_global109_01h16m29s-01h16m49s.mp4",
+    "text_preview": "Just go ahead and turn on the mic and answer the question. This year we received six new rotary lifts at both fleet and sanitation and they have given me an estimate for uh those canerary lube systems that we got to look"
+  },
+  {
+    "global_idx": 110,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 13,
+    "start": 4609.12,
+    "end": 4614.55,
+    "hms": "01h16m49s-01h16m55s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn13_global110_01h16m49s-01h16m55s.mp4",
+    "text_preview": "Thank you. And I don't know in the past we've always those are what 90"
+  },
+  {
+    "global_idx": 111,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 11,
+    "start": 4615.28,
+    "end": 4618.79,
+    "hms": "01h16m55s-01h16m59s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn11_global111_01h16m55s-01h16m59s.mp4",
+    "text_preview": "that's last set of six each were"
+  },
+  {
+    "global_idx": 112,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 14,
+    "start": 4618.8,
+    "end": 4622.71,
+    "hms": "01h16m59s-01h17m03s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn14_global112_01h16m59s-01h17m03s.mp4",
+    "text_preview": "yes and we need six to lift for example a sanitation traffic"
+  },
+  {
+    "global_idx": 113,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 19,
+    "start": 4622.72,
+    "end": 4624.55,
+    "hms": "01h17m03s-01h17m05s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn19_global113_01h17m03s-01h17m05s.mp4",
+    "text_preview": "six lifts at 98,000"
+  },
+  {
+    "global_idx": 114,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 37,
+    "start": 4624.56,
+    "end": 4625.75,
+    "hms": "01h17m05s-01h17m06s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn37_global114_01h17m05s-01h17m06s.mp4",
+    "text_preview": "for this set"
+  },
+  {
+    "global_idx": 115,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 28,
+    "start": 4626.16,
+    "end": 4629.11,
+    "hms": "01h17m06s-01h17m09s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn28_global115_01h17m06s-01h17m09s.mp4",
+    "text_preview": "set to lift one truck yes"
+  },
+  {
+    "global_idx": 116,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 20,
+    "start": 4629.12,
+    "end": 4630.95,
+    "hms": "01h17m09s-01h17m11s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn20_global116_01h17m09s-01h17m11s.mp4",
+    "text_preview": "wow okay"
+  },
+  {
+    "global_idx": 117,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 15,
+    "start": 4630.96,
+    "end": 4638.31,
+    "hms": "01h17m11s-01h17m18s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn15_global117_01h17m11s-01h17m18s.mp4",
+    "text_preview": "so so they are we we try to we yes we try to they are expensive and"
+  },
+  {
+    "global_idx": 118,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 38,
+    "start": 4638.32,
+    "end": 4692.07,
+    "hms": "01h17m18s-01h18m12s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn38_global118_01h17m18s-01h18m12s.mp4",
+    "text_preview": "uh follow up Councilman Moody Uh yes, Mr. Chair. Thank you. And then also I visited there and they really do need a self-propelled manlet for the fire uh apparatus and I was still cost around $20,000. Have you guys looke"
+  },
+  {
+    "global_idx": 119,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 16,
+    "start": 4692.08,
+    "end": 4699.91,
+    "hms": "01h18m12s-01h18m20s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn16_global119_01h18m12s-01h18m20s.mp4",
+    "text_preview": "through you, chairman? No, that has not been presented to me currently. Yeah, we just clean the shop like normal. Okay."
+  },
+  {
+    "global_idx": 120,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 39,
+    "start": 4699.92,
+    "end": 4703.35,
+    "hms": "01h18m20s-01h18m23s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn39_global120_01h18m20s-01h18m23s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. No more questions."
+  },
+  {
+    "global_idx": 121,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 29,
+    "start": 4703.36,
+    "end": 4728.95,
+    "hms": "01h18m23s-01h18m49s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn29_global121_01h18m23s-01h18m49s.mp4",
+    "text_preview": "Anything from Councilman White or Councilman Renie? Well, I'd like to kick it back to the director. I know she has a nice finale for you. So, thank you for your time. more questions."
+  },
+  {
+    "global_idx": 122,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 40,
+    "start": 4730.32,
+    "end": 4785.19,
+    "hms": "01h18m50s-01h19m45s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn40_global122_01h18m50s-01h19m45s.mp4",
+    "text_preview": "Oh, wait. Sorry, my mistake. We have the challenges. We were going to discuss. We've t talked about this a little bit, but we do have the challenges slide. Um staffing. We've talked about um hiring and retaining CDL driv"
+  },
+  {
+    "global_idx": 123,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 21,
+    "start": 4785.2,
+    "end": 4788.23,
+    "hms": "01h19m45s-01h19m48s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn21_global123_01h19m45s-01h19m48s.mp4",
+    "text_preview": "we'll put that in the budget that she can't."
+  },
+  {
+    "global_idx": 124,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 41,
+    "start": 4788.24,
+    "end": 5073.35,
+    "hms": "01h19m48s-01h24m33s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn41_global124_01h19m48s-01h24m33s.mp4",
+    "text_preview": "That works for me. Um, and we have to deal with uh competition at uh at all kinds of different places. Shift work. Um, they're they're out there plowing the plowing the streets at um 2 in the morning. So, three in the mo"
+  },
+  {
+    "global_idx": 125,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 17,
+    "start": 5073.36,
+    "end": 5075.91,
+    "hms": "01h24m33s-01h24m36s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn17_global125_01h24m33s-01h24m36s.mp4",
+    "text_preview": "Um Mr. chairman. Um,"
+  },
+  {
+    "global_idx": 126,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 42,
+    "start": 5075.92,
+    "end": 5137.59,
+    "hms": "01h24m36s-01h25m38s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn42_global126_01h24m36s-01h25m38s.mp4",
+    "text_preview": "well, thank you. Um, that's kind of exactly the kind of information we need. So, and I I would just like to close by saying I I've had the privilege of visiting a number of your locations. Um, I want to first thank you f"
+  },
+  {
+    "global_idx": 127,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 12,
+    "start": 5137.6,
+    "end": 5181.67,
+    "hms": "01h25m38s-01h26m22s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn12_global127_01h25m38s-01h26m22s.mp4",
+    "text_preview": "President Crave, I want to echo my colleague. Um, we don't hear a lot about your department. That's a good thing. Honestly, y'all do y'all do great work. Um, I would like to talk with my colleagues during the next week, "
+  },
+  {
+    "global_idx": 128,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 22,
+    "start": 5181.68,
+    "end": 5241.67,
+    "hms": "01h26m22s-01h27m22s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn22_global128_01h26m22s-01h27m22s.mp4",
+    "text_preview": "U, I talked with, uh, my insurance expert over here afterwards, too. Uh, so when we put that roof on, we were trying to keep the historical significance of the depot. That's why it's made out of the type of tile that it "
+  },
+  {
+    "global_idx": 129,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 43,
+    "start": 5241.68,
+    "end": 5289.67,
+    "hms": "01h27m22s-01h28m10s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn43_global129_01h27m22s-01h28m10s.mp4",
+    "text_preview": "and Jason um uh Sanchez, the director of C C. We are working on putting together a plan that will uh that will design the roof. In the meantime, Warm is going to patch the parts of the roof that were damaged in the um ha"
+  },
+  {
+    "global_idx": 130,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 23,
+    "start": 5289.68,
+    "end": 5334.71,
+    "hms": "01h28m10s-01h28m55s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn23_global130_01h28m10s-01h28m55s.mp4",
+    "text_preview": "Okay. Uh I'm going to give your staff and the managers an opportunity if there's anything that you want to tell us because you got the mic. This is a rare occasion. You're in front of the governing body. We hold the purs"
+  },
+  {
+    "global_idx": 131,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 44,
+    "start": 5334.72,
+    "end": 5345.03,
+    "hms": "01h28m55s-01h29m05s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn44_global131_01h28m55s-01h29m05s.mp4",
+    "text_preview": "But that way I could expand, add more technicians in the main shop, move the loop guys out for with the growing fleet we have right now."
+  },
+  {
+    "global_idx": 132,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 24,
+    "start": 5345.04,
+    "end": 5352.95,
+    "hms": "01h29m05s-01h29m13s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn24_global132_01h29m05s-01h29m13s.mp4",
+    "text_preview": "Then then you could find some people the the hieries, the the mechanics to to work it to. Okay."
+  },
+  {
+    "global_idx": 133,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 45,
+    "start": 5353.76,
+    "end": 5369.67,
+    "hms": "01h29m14s-01h29m30s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn45_global133_01h29m14s-01h29m30s.mp4",
+    "text_preview": "Well, I guess and Mr. Chairman, um uh through you, Mr. propell have you have you had a chance to actually try to price that out or estimate the cost? I understand you have a space for it there. Um but"
+  },
+  {
+    "global_idx": 134,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 18,
+    "start": 5369.68,
+    "end": 5424.71,
+    "hms": "01h29m30s-01h30m25s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn18_global134_01h29m30s-01h30m25s.mp4",
+    "text_preview": "we're hoping it would fit them our in our space. Do we have an estimate yet? educated guess it's probably about $4 million to be able to do that. I mean, there's some things over there. We'd be able to put more lifts in "
+  },
+  {
+    "global_idx": 135,
+    "speaker": "Speaker_06_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 5424.72,
+    "end": 5427.03,
+    "hms": "01h30m25s-01h30m27s",
+    "file_name": "Speaker_06_Voice_Cluster_01_turn05_global135_01h30m25s-01h30m27s.mp4",
+    "text_preview": "Mr. Chair long."
+  },
+  {
+    "global_idx": 136,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 30,
+    "start": 5427.04,
+    "end": 5429.91,
+    "hms": "01h30m27s-01h30m30s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn30_global136_01h30m27s-01h30m30s.mp4",
+    "text_preview": "Yeah, Mr. Chair, Mr. President,"
+  },
+  {
+    "global_idx": 137,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 13,
+    "start": 5429.92,
+    "end": 5440.95,
+    "hms": "01h30m30s-01h30m41s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn13_global137_01h30m30s-01h30m41s.mp4",
+    "text_preview": "is this something perhaps you can work on? And I don't think you're going to get it in this budget. We've got two weeks. Um, is this something you could look at in the this next cycle and"
+  },
+  {
+    "global_idx": 138,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 19,
+    "start": 5440.96,
+    "end": 5457.59,
+    "hms": "01h30m41s-01h30m58s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn19_global138_01h30m41s-01h30m58s.mp4",
+    "text_preview": "through your chair? Yes, there there is funding in there for the design. Um, [okay.] And that's where it all starts is we start making our wish list and pairing it down to what we can afford and get estimates and that's "
+  },
+  {
+    "global_idx": 139,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 31,
+    "start": 5457.6,
+    "end": 5468.39,
+    "hms": "01h30m58s-01h31m08s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn31_global139_01h30m58s-01h31m08s.mp4",
+    "text_preview": "Okay. Well, great. bring bring it bring it to us and we'll do what we can. How's that? Thank you."
+  },
+  {
+    "global_idx": 140,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 25,
+    "start": 5468.4,
+    "end": 5480.31,
+    "hms": "01h31m08s-01h31m20s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn25_global140_01h31m08s-01h31m20s.mp4",
+    "text_preview": "Any members online have any final comments or questions. Go ahead, Dr. Aldrich."
+  },
+  {
+    "global_idx": 141,
+    "speaker": "Speaker_02_Voice_Cluster_07",
+    "speaker_turn": 46,
+    "start": 5480.32,
+    "end": 5539.67,
+    "hms": "01h31m20s-01h32m20s",
+    "file_name": "Speaker_02_Voice_Cluster_07_turn46_global141_01h31m20s-01h32m20s.mp4",
+    "text_preview": "Thank you, Chairman Esel. Um, I agree with my colleague from Ward, too, that um, it is a good thing when we don't hear and have constituents calling about trash or um, streets and potholes and things like that. Appreciat"
+  },
+  {
+    "global_idx": 142,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 26,
+    "start": 5540.4,
+    "end": 5570.12,
+    "hms": "01h32m20s-01h32m50s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn26_global142_01h32m20s-01h32m50s.mp4",
+    "text_preview": "Any other members online have any final comments? And none of your other managers got anything else? So, no. Okay. Thank you very much, director. [Thank you for your time.] With that, we are adjourned. See you tomorrow. "
+  }
+]
