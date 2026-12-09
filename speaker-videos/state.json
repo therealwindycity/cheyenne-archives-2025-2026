@@ -1310,6 +1310,19 @@
       "speakers": 8,
       "clips": 142,
       "status": "published"
+    },
+    "cochwy-Magic_City_Minute_-_Conservatory_of_Lights-YeMo6HZjfsk": {
+      "identifier": "cochwy-Magic_City_Minute_-_Conservatory_of_Lights-YeMo6HZjfsk",
+      "date": "2026-12-09",
+      "title": "Magic City Minute - Conservatory of Lights",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-12-09-YeMo6HZjfsk",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-09-YeMo6HZjfsk",
+      "index_path": "speaker-videos/2026-12-09_Magic_City_Minute_-_Conservatory_of_Lights/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-12-09_Magic_City_Minute_-_Conservatory_of_Lights/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
