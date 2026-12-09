@@ -1297,6 +1297,19 @@
       "speakers": 10,
       "clips": 57,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Fiscal_Year_2027_Budget_-_Public_Works": {
+      "identifier": "cochwy-Work_Session_-_Fiscal_Year_2027_Budget_-_Public_Works",
+      "date": "2026-05-08",
+      "title": "Work Session - Fiscal Year 2027 Budget - Public Works",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-05-08-ublic_Works",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-05-08-ublic_Works",
+      "index_path": "speaker-videos/2026-05-08_Work_Session_-_Fiscal_Year_2027_Budget_-_Public_W/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-05-08_Work_Session_-_Fiscal_Year_2027_Budget_-_Public_W/episode.json",
+      "speakers": 8,
+      "clips": 142,
+      "status": "published"
     }
   }
 }
