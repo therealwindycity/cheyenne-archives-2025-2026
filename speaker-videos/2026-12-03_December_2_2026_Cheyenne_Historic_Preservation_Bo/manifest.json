@@ -1,0 +1,312 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 925.1,
+    "end": 931.89,
+    "hms": "00h15m25s-00h15m32s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h15m25s-00h15m32s.mp4",
+    "text_preview": "ahead and call the meeting to order. I'll start with roll roll call. Gary Sims. [Present.] David Benner."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 932.5,
+    "end": 940.89,
+    "hms": "00h15m33s-00h15m41s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global002_00h15m33s-00h15m41s.mp4",
+    "text_preview": "Josh Chrysler. [Here.] Elizabeth DeGroot Here. Patrick Bustos. Kelly Severe."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 941.6,
+    "end": 945.39,
+    "hms": "00h15m42s-00h15m45s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global003_00h15m42s-00h15m45s.mp4",
+    "text_preview": "Patrick Vaughn. [Here.] Chuck Chuck Aburdene."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 945.9,
+    "end": 950.89,
+    "hms": "00h15m46s-00h15m51s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global004_00h15m46s-00h15m51s.mp4",
+    "text_preview": "Josephine Carlson. [Here.] Uh Steven Hanlin."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_06_Mike_Castle",
+    "speaker_turn": 1,
+    "start": 952.2,
+    "end": 1511.9,
+    "hms": "00h15m52s-00h25m12s",
+    "file_name": "Speaker_06_Mike_Castle_turn01_global005_00h15m52s-00h25m12s.mp4",
+    "text_preview": "Okay, that is everyone. I believe we have a quorum. Um are there any disclosures, conflicts of interest, or anything that anyone needs to report before we move forward? No? Okay, so this is a special meeting um in regard"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 1511.91,
+    "end": 1519.6,
+    "hms": "00h25m12s-00h25m20s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global006_00h25m12s-00h25m20s.mp4",
+    "text_preview": "Thank you. Are there any questions for Mike Castle before he sits down? No."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 1519.61,
+    "end": 1528.5,
+    "hms": "00h25m20s-00h25m28s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn01_global007_00h25m20s-00h25m28s.mp4",
+    "text_preview": "No, but I just wanted to say thank you for that history lesson. Although I've heard a lot of it before, some of it was new, and I like your tie. So thanks for coming tonight."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 1528.51,
+    "end": 1532.8,
+    "hms": "00h25m29s-00h25m33s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn01_global008_00h25m29s-00h25m33s.mp4",
+    "text_preview": "My pleasure. [Thank you.] Thank you."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 1532.81,
+    "end": 1874.3,
+    "hms": "00h25m33s-00h31m14s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn02_global009_00h25m33s-00h31m14s.mp4",
+    "text_preview": "Okay, is there a member from Alliance for Historic Wyoming that could come and speak? speak tonight. My name is Megan Stanfill. I'm the executive director of the Alliance for Historic Wyoming. We are the statewide nonpro"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_08_Cheryl_Bean",
+    "speaker_turn": 1,
+    "start": 1874.31,
+    "end": 2137.8,
+    "hms": "00h31m14s-00h35m38s",
+    "file_name": "Speaker_08_Cheryl_Bean_turn01_global010_00h31m14s-00h35m38s.mp4",
+    "text_preview": "Questions for Maren? No? Thank you so much. Um uh Cheryl did are you wanting to speak on half of one of the entities? And honestly Mike is a hard act to follow. [laughter] But I'm um my name is Cheryl Bean. I'm here with"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 2137.81,
+    "end": 2138.6,
+    "hms": "00h35m38s-00h35m39s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn01_global011_00h35m38s-00h35m39s.mp4",
+    "text_preview": "You're you're okay."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 2138.61,
+    "end": 2388.71,
+    "hms": "00h35m39s-00h39m49s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn03_global012_00h35m39s-00h39m49s.mp4",
+    "text_preview": "Okay. Um they provided inspection and evaluation of hazardous materials which includes asbestos and lead paint, lead-based paint. They also provided cost estimates for removal, reports needed for the EPA application, a r"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 2388.72,
+    "end": 2391.51,
+    "hms": "00h39m49s-00h39m52s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn02_global013_00h39m49s-00h39m52s.mp4",
+    "text_preview": "Thank you. Any questions for Cheryl? Yes, Gary."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 2391.52,
+    "end": 2410.31,
+    "hms": "00h39m52s-00h40m10s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn01_global014_00h39m52s-00h40m10s.mp4",
+    "text_preview": "As a grant writer, I'm curious to know what does it do to the grant writing process when you're awarded a grant? And let's just talk about the roof of the airport. And then subsequently within a short period of time ther"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 2410.32,
+    "end": 2476.31,
+    "hms": "00h40m10s-00h41m16s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn04_global015_00h40m10s-00h41m16s.mp4",
+    "text_preview": "Well, in the in the case of the roof since it happened since the project went through and it wasn't um really delayed or anything, they were still within the they met all of the conditions of the grant um and the project"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 2476.32,
+    "end": 2505.31,
+    "hms": "00h41m16s-00h41m45s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn02_global016_00h41m16s-00h41m45s.mp4",
+    "text_preview": "So the question is though, does that affect future grants when you take the money, you finish the project, and then subsequently destroy it? way. If I was giving you money and found out you were wasting it like that, I w"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 2505.32,
+    "end": 2522.21,
+    "hms": "00h41m45s-00h42m02s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global017_00h41m45s-00h42m02s.mp4",
+    "text_preview": "Yes, I I don't disagree with that at all. Thank you so much. [Thank you.] And now we'll have City Council Pete Laybourn speak since he brought the resolution forth."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 2522.22,
+    "end": 2754.81,
+    "hms": "00h42m02s-00h45m55s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn05_global018_00h42m02s-00h45m55s.mp4",
+    "text_preview": "Thank you, Madam Chairman and members of the board. I sponsored this resolution for a reason. And the reason is we need good communication and understanding of the issues and the history that's been raised here tonight. "
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 2754.82,
+    "end": 3011.81,
+    "hms": "00h45m55s-00h50m12s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn03_global019_00h45m55s-00h50m12s.mp4",
+    "text_preview": "Any questions for Pete? Thank you so much. Okay, we are going to open it up to the public if there's anyone that would like to come forth and make comments. Uh please remember to state your name. Daly. My wife and I born"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 3013.72,
+    "end": 3028.21,
+    "hms": "00h50m14s-00h50m28s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn02_global020_00h50m14s-00h50m28s.mp4",
+    "text_preview": "Thank you. Would anyone else like to come up and make comments? please."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 3028.22,
+    "end": 3762.82,
+    "hms": "00h50m28s-01h02m43s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn06_global021_00h50m28s-01h02m43s.mp4",
+    "text_preview": "Good evening. My name is Marian Stalk. I've am 77 years old and I was born and raised here in Cheyenne. I remember only the terminal we're talking about. I remember when the roof collapsed my dad would take me to lunch t"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 3762.83,
+    "end": 3775.32,
+    "hms": "01h02m43s-01h02m55s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn03_global022_01h02m43s-01h02m55s.mp4",
+    "text_preview": "Thank you. yes."
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 3775.33,
+    "end": 4327.73,
+    "hms": "01h02m55s-01h12m08s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn07_global023_01h02m55s-01h12m08s.mp4",
+    "text_preview": "My name is Denise Patton. I live north of the airport, pretty much at the intersection of Yellowstone and Dell Range. And I work downtown at the Hinds. I have a studio gallery down there. But I drive back and forth or ri"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 4327.74,
+    "end": 4336.33,
+    "hms": "01h12m08s-01h12m16s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn04_global024_01h12m08s-01h12m16s.mp4",
+    "text_preview": "Any questions for Doug? comments. Thank you."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 4336.34,
+    "end": 4544.43,
+    "hms": "01h12m16s-01h15m44s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn08_global025_01h12m16s-01h15m44s.mp4",
+    "text_preview": "Any other comments from public? Kelsey. I live here in Cheyenne and I first used that airport in 1986. It was January and I got brought up from Denver on a commercial flight and got out of it and I thought how cold it wa"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 4544.44,
+    "end": 4556.63,
+    "hms": "01h15m44s-01h15m57s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global026_01h15m44s-01h15m57s.mp4",
+    "text_preview": "Thank you. Thank you for your comments. Any other audience comments? Nope. Okay. Um well Oh, sorry. Yeah. Mhm."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 4556.64,
+    "end": 4619.43,
+    "hms": "01h15m57s-01h16m59s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn09_global027_01h15m57s-01h16m59s.mp4",
+    "text_preview": "Uh good evening, board. My name is Stephanie Lowe. I'm vice chair of a lot of these boards here tonight. Um but I just wanted to do a real quick announcement. There's a lot of interest in this, a lot of public support. W"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 4619.44,
+    "end": 4716.73,
+    "hms": "01h16m59s-01h18m37s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn08_global028_01h16m59s-01h18m37s.mp4",
+    "text_preview": "Thank you, Stephanie. Okay. Um I guess just a a quick review and I think most of us have read the resolution, but basically the the purpose of the resolution is just to make sure that we're having open communication with"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 4716.74,
+    "end": 4736.23,
+    "hms": "01h18m37s-01h18m56s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn04_global029_01h18m37s-01h18m56s.mp4",
+    "text_preview": "So are are we looking for a motion that we would support the resolution with a a letter of support? Is that the the best way? I I would move that the Cheyenne historic preservation board um supports the proposed resoluti"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 4736.24,
+    "end": 4748.83,
+    "hms": "01h18m56s-01h19m09s",
+    "file_name": "Speaker_09_Meeting_Chair_turn01_global030_01h18m56s-01h19m09s.mp4",
+    "text_preview": "Second. There's been a motion and a second. Any discussion? There's no discussion. Uh we'll take a vote. All in favor say aye."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 4750.44,
+    "end": 4764.44,
+    "hms": "01h19m10s-01h19m24s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn09_global031_01h19m10s-01h19m24s.mp4",
+    "text_preview": "All opposed, same sign. Hey, motion passes. agenda today. I appreciate all of you coming and supporting um and meeting adjourned."
+  }
+]
