@@ -1,0 +1,242 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 118.6,
+    "end": 124.08,
+    "hms": "00h01m59s-00h02m04s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn01_global001_00h01m59s-00h02m04s.mp4",
+    "text_preview": "call the meeting to Mr. Bloom, will you do a roll call, please?"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 124.09,
+    "end": 131.78,
+    "hms": "00h02m04s-00h02m12s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn01_global002_00h02m04s-00h02m12s.mp4",
+    "text_preview": "Yes. Rob Graham. Present. Ken Douglas. Here. [Ryan Whitehead.] Present."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 131.79,
+    "end": 134.48,
+    "hms": "00h02m12s-00h02m14s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn01_global003_00h02m12s-00h02m14s.mp4",
+    "text_preview": "Katie Ames. [Here.] Okay."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 134.49,
+    "end": 137.68,
+    "hms": "00h02m14s-00h02m18s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn02_global004_00h02m14s-00h02m18s.mp4",
+    "text_preview": "Chantel Halverson, absent."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 137.69,
+    "end": 150.68,
+    "hms": "00h02m18s-00h02m31s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn02_global005_00h02m18s-00h02m31s.mp4",
+    "text_preview": "Looks like we have a quorum present. First item on our agenda is disclosures. Do we have any disclosures that have been made through you, Mr. Bloom, or that need to be made?"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 150.69,
+    "end": 155.48,
+    "hms": "00h02m31s-00h02m35s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn01_global006_00h02m31s-00h02m35s.mp4",
+    "text_preview": "Um chair, I believe we do have one who has expressed a conflict of interest. If you want to provide"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 155.49,
+    "end": 176.28,
+    "hms": "00h02m35s-00h02m56s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn03_global007_00h02m35s-00h02m56s.mp4",
+    "text_preview": "Yep. Chair, through you, I have a conflict on item number five and will not be voting. Hearing none. Let's go to the minutes. the minutes from November 5th?"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 179.69,
+    "end": 181.98,
+    "hms": "00h03m00s-00h03m02s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn03_global008_00h03m00s-00h03m02s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_05_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 181.99,
+    "end": 188.98,
+    "hms": "00h03m02s-00h03m09s",
+    "file_name": "Speaker_05_Meeting_Chair_turn01_global009_00h03m02s-00h03m09s.mp4",
+    "text_preview": "Uh any discussion on the minutes? Hearing none, we'll go to the vote. All those in favor?"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 190.39,
+    "end": 206.68,
+    "hms": "00h03m10s-00h03m27s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn04_global010_00h03m10s-00h03m27s.mp4",
+    "text_preview": "Minutes are approved. is the Is it the Fort? Am I saying it The Forte? Can't read. The Forte tax increment financing application. Mr. Bloom."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 206.69,
+    "end": 1080.69,
+    "hms": "00h03m27s-00h18m01s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn02_global011_00h03m27s-00h18m01s.mp4",
+    "text_preview": "Chair members of the of the the board, thank you very much for your patience with uh this coming out. We had a whole host of different um errors that plagued this meeting, so I'm really excited to see that 80% of you wer"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 1080.7,
+    "end": 1093.99,
+    "hms": "00h18m01s-00h18m14s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn05_global012_00h18m01s-00h18m14s.mp4",
+    "text_preview": "Thank you, Mr. Bloom. I do have one question. Um looking through the occupancy rates, this says that the air is at 70% and Weston Flats is at 51%. Is that current?"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 1094.0,
+    "end": 1114.49,
+    "hms": "00h18m14s-00h18m34s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn03_global013_00h18m14s-00h18m34s.mp4",
+    "text_preview": "I defer I would defer that to the applicant's agent. I believe it's not, but I [Okay.] defer that to them. Mr. Christensen. board, Mark Christenson with AVIPC. Uh I believe those numbers were accurate when the applicatio"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 1114.5,
+    "end": 1115.59,
+    "hms": "00h18m35s-00h18m36s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn06_global014_00h18m35s-00h18m36s.mp4",
+    "text_preview": "Okay, that's what I had down."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 1115.6,
+    "end": 1149.19,
+    "hms": "00h18m36s-00h19m09s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn04_global015_00h18m36s-00h19m09s.mp4",
+    "text_preview": "the developer is on the the line as well. Oh, okay. hey, thank you all for for allowing us to present today. Appreciate it. Um today uh both of the projects um the air in West End are right around 90% least. Um occupancy"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 1149.2,
+    "end": 1160.29,
+    "hms": "00h19m09s-00h19m20s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn07_global016_00h19m09s-00h19m20s.mp4",
+    "text_preview": "Great. That's good good to hear. Okay, does anyone else have questions for Mr. Christensen or for the developer? I'm sorry, I don't is that Mr. Stencil? I don't know okay."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 1160.3,
+    "end": 1403.6,
+    "hms": "00h19m20s-00h23m24s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn05_global017_00h19m20s-00h23m24s.mp4",
+    "text_preview": "Chair through you Sorry, I could have introduced myself. Nathan Stencil, Stencil Group. Chair through you, one question on the I was trying to bring up the sources and uses on there. Can we just talk a little about the t"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 1403.61,
+    "end": 1405.8,
+    "hms": "00h23m24s-00h23m26s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn04_global018_00h23m24s-00h23m26s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_05_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 1405.81,
+    "end": 1411.6,
+    "hms": "00h23m26s-00h23m32s",
+    "file_name": "Speaker_05_Meeting_Chair_turn02_global019_00h23m26s-00h23m32s.mp4",
+    "text_preview": "Any further discussion on the motion? Okay, take a vote. All those in favor?"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_06_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 1411.61,
+    "end": 1412.9,
+    "hms": "00h23m32s-00h23m33s",
+    "file_name": "Speaker_06_Voice_Cluster_04_turn01_global020_00h23m32s-00h23m33s.mp4",
+    "text_preview": "Aye. [Aye.] Aye."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_04_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 1412.91,
+    "end": 1787.5,
+    "hms": "00h23m33s-00h29m48s",
+    "file_name": "Speaker_04_Voice_Cluster_05_turn06_global021_00h23m33s-00h29m48s.mp4",
+    "text_preview": "Those opposed? Motion carries. business. Mr. Bloom, do we have any other business? all, I want to thank you all for coming on short notice again. I was a little bit worried about that today [snorts] yesterday when that c"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 1787.51,
+    "end": 1798.5,
+    "hms": "00h29m48s-00h29m58s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn08_global022_00h29m48s-00h29m58s.mp4",
+    "text_preview": "Thank you Mr. Bloom. Any other other business for anybody? Okay. Hearing none, I will make a motion to adjourn."
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_05_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 1799.21,
+    "end": 1800.7,
+    "hms": "00h29m59s-00h30m01s",
+    "file_name": "Speaker_05_Meeting_Chair_turn03_global023_00h29m59s-00h30m01s.mp4",
+    "text_preview": "All those in favor?"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_05_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 1802.01,
+    "end": 1804.71,
+    "hms": "00h30m02s-00h30m05s",
+    "file_name": "Speaker_05_Meeting_Chair_turn04_global024_00h30m02s-00h30m05s.mp4",
+    "text_preview": "Meeting is adjourned."
+  }
+]
