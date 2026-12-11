@@ -1,0 +1,762 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 73.2,
+    "end": 143.51,
+    "hms": "00h01m13s-00h02m24s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn01_global001_00h01m13s-00h02m24s.mp4",
+    "text_preview": "Councilman White and Dr. Emmens online. here uh to the May 1st uh city county work or city county city work session. Uh today, uh the mayor and staff are going to talk to us about a city employee wage structure. Um I don"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 143.52,
+    "end": 159.59,
+    "hms": "00h02m24s-00h02m40s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn01_global002_00h02m24s-00h02m40s.mp4",
+    "text_preview": "Mr. President. Any I ask the questions when you when they come up. We'll do our best to answer them. [All right. if we have] I don't know about you guys as I get older I forget things when I wait till the end and so I wo"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 159.6,
+    "end": 171.83,
+    "hms": "00h02m40s-00h02m52s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn01_global003_00h02m40s-00h02m52s.mp4",
+    "text_preview": "Okay, if we have questions, we'll ask them as we go. And we do have uh two council folks uh Dr. Emmens and Councilman White online joining us today as well. With that, Mr. Mayor, take it away."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 171.84,
+    "end": 1238.07,
+    "hms": "00h02m52s-00h20m38s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn01_global004_00h02m52s-00h20m38s.mp4",
+    "text_preview": "Um President Crave, members of the city council, for the record, I'm Mayor Patrick Collins. You know, I appreciate the opportunity to talk about our city employees and our efforts to make the city of Cheyenne an employer"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 1238.08,
+    "end": 1281.43,
+    "hms": "00h20m38s-00h21m21s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn01_global005_00h20m38s-00h21m21s.mp4",
+    "text_preview": "Mr. President, questions. Uh Dr. Renie, go ahead. Yeah, starting off going back to the professional development reimbursement program um obviously is one where in my career things changed dramatically from when I graduat"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 1281.44,
+    "end": 1290.55,
+    "hms": "00h21m21s-00h21m31s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn02_global006_00h21m21s-00h21m31s.mp4",
+    "text_preview": "Sorry, Robin. repeat the question, please?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 1290.56,
+    "end": 1305.43,
+    "hms": "00h21m31s-00h21m45s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn02_global007_00h21m31s-00h21m45s.mp4",
+    "text_preview": "Yes, Mr. President, through you. I just I I realize there are some employees that are in positions where they have to maintain an annual certification to do their job. Are are we currently not paying for those certificat"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_07_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 1305.44,
+    "end": 1331.19,
+    "hms": "00h21m45s-00h22m11s",
+    "file_name": "Speaker_07_Voice_Cluster_10_turn01_global008_00h21m45s-00h22m11s.mp4",
+    "text_preview": "Um Mr. President, through you um this is what I I believe we are paying for um um they receive an increase based on certifications. Um, for instance, if somebody is a certified pesticide applicator, um, they receive an i"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 1331.2,
+    "end": 1340.47,
+    "hms": "00h22m11s-00h22m20s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn02_global009_00h22m11s-00h22m20s.mp4",
+    "text_preview": "Robin. How about when like for you, you have certain requirements you have to pay for uh to keep your CPA license. How do you handle that your CE for that?"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_07_Voice_Cluster_10",
+    "speaker_turn": 2,
+    "start": 1340.48,
+    "end": 1349.67,
+    "hms": "00h22m20s-00h22m30s",
+    "file_name": "Speaker_07_Voice_Cluster_10_turn02_global010_00h22m20s-00h22m30s.mp4",
+    "text_preview": "Um, the city, Mr. president through you. The city pays for my CPA license annual um fees [and then your ongoing education] and also that"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 1350.08,
+    "end": 1372.39,
+    "hms": "00h22m30s-00h22m52s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn03_global011_00h22m30s-00h22m52s.mp4",
+    "text_preview": "okay so then how does this if because I assumed you were kind of doing that whether it be re if there's a requirement to renew a CDL license or you know that you have to go back every three years or something. I assume t"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_07_Voice_Cluster_10",
+    "speaker_turn": 3,
+    "start": 1372.4,
+    "end": 1443.67,
+    "hms": "00h22m52s-00h24m04s",
+    "file_name": "Speaker_07_Voice_Cluster_10_turn03_global012_00h22m52s-00h24m04s.mp4",
+    "text_preview": "Um Mr. Chairman through you Amber Ash chief of staff. So the program that's proposed before you um this professional development reimbursement program it's actually intended to allow our staff to progress in the city. Um"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 1443.68,
+    "end": 1455.35,
+    "hms": "00h24m04s-00h24m15s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn04_global013_00h24m04s-00h24m15s.mp4",
+    "text_preview": "Okay. Thank you miss thank you chief of staff hash. So Mr. President and then as I understand you're still developing the program so we'll get more information on that once it's fully"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_07_Voice_Cluster_10",
+    "speaker_turn": 4,
+    "start": 1455.36,
+    "end": 1489.27,
+    "hms": "00h24m15s-00h24m49s",
+    "file_name": "Speaker_07_Voice_Cluster_10_turn04_global014_00h24m15s-00h24m49s.mp4",
+    "text_preview": "rolled out Mr. Chairman through you um to Dr. Renie. Yes. Um so part of this this is kind of a pilot a start program um and then um we'll kind of get a feel for how this is going to work um and see what our employee enga"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 1489.28,
+    "end": 1517.11,
+    "hms": "00h24m49s-00h25m17s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn05_global015_00h24m49s-00h25m17s.mp4",
+    "text_preview": "Okay. Thank you. Right, Mr. President. Then going back to working backwards because I took notes as we went along. Going back to the merit increases. Um increase? My per I just because my perception is that it's awarded "
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 1517.12,
+    "end": 1538.07,
+    "hms": "00h25m17s-00h25m38s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn03_global016_00h25m17s-00h25m38s.mp4",
+    "text_preview": "Dr. Renie, we're going to through you, Mr. President. Uh Dr. Renie, uh we're treating it just like we did with the fire department. It was a a 3% merit raise we gave the fire department and we're we're matching that for "
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 1538.08,
+    "end": 1574.87,
+    "hms": "00h25m38s-00h26m15s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn06_global017_00h25m38s-00h26m15s.mp4",
+    "text_preview": "Okay. Um thank you Mr. Mayor. Thank you Mr. President on the um on the 25 year the 25-y year instead of the 35-year program. You had noted that the annual yearly step increase would go from 425 to 595. Um and yet your ex"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 1574.88,
+    "end": 1588.71,
+    "hms": "00h26m15s-00h26m29s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn02_global018_00h26m15s-00h26m29s.mp4",
+    "text_preview": "Do you, Mr. President? This example was was pulled from a sanitation worker. The other was another position. We're just trying to show some different scenarios there. The other the other ones were in a higher pay grade. "
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 7,
+    "start": 1588.72,
+    "end": 1605.19,
+    "hms": "00h26m29s-00h26m45s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn07_global019_00h26m29s-00h26m45s.mp4",
+    "text_preview": "All right. And then on the um so if I understand it, if we go to a 25-y year step increase, currently the way we're set up at 35 years is that somebody will max out in their position after 35 years. Now, we're saying the"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 1605.2,
+    "end": 1614.95,
+    "hms": "00h26m45s-00h26m55s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn04_global020_00h26m45s-00h26m55s.mp4",
+    "text_preview": "m Mr. President, through you. That would be correct. If they if they got no promotions or anything like that, if they stayed in the exact same job for the full time they were in their career in 25 years, they would max o"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 8,
+    "start": 1614.96,
+    "end": 1624.31,
+    "hms": "00h26m55s-00h27m04s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn08_global021_00h26m55s-00h27m04s.mp4",
+    "text_preview": "So, if somebody's maxed out after 25 years, is there not a fear that we will start losing senior staff members because they can't go any further?"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 1624.32,
+    "end": 1638.23,
+    "hms": "00h27m04s-00h27m18s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn05_global022_00h27m04s-00h27m18s.mp4",
+    "text_preview": "Mr. President, through you, I I I don't know that a lot of people would stay in the exact same job for 25 years. like you'd be a a heavy equipment operator and then down the road you would get a promotion to a higher lev"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_04_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 1638.24,
+    "end": 1639.99,
+    "hms": "00h27m18s-00h27m20s",
+    "file_name": "Speaker_04_Voice_Cluster_06_turn02_global023_00h27m18s-00h27m20s.mp4",
+    "text_preview": "that was my question. Does it reset the clock?"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 1640.0,
+    "end": 1641.75,
+    "hms": "00h27m20s-00h27m22s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn03_global024_00h27m20s-00h27m22s.mp4",
+    "text_preview": "It does. Okay,"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 1641.76,
+    "end": 1683.27,
+    "hms": "00h27m22s-00h28m03s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn03_global025_00h27m22s-00h28m03s.mp4",
+    "text_preview": "Mr. President, may may I also add a piece? We also every two years when we look at those pay grades, those pay grades most likely are going to move up. So, we're going to those pay grades are always going to be moving up"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 1683.28,
+    "end": 1686.71,
+    "hms": "00h28m03s-00h28m07s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn04_global026_00h28m03s-00h28m07s.mp4",
+    "text_preview": "through you, Mr. President? That's City of Cheyenne employees."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_03_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 1686.72,
+    "end": 1688.15,
+    "hms": "00h28m07s-00h28m08s",
+    "file_name": "Speaker_03_Voice_Cluster_08_turn01_global027_00h28m07s-00h28m08s.mp4",
+    "text_preview": "Yeah. But"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 9,
+    "start": 1688.16,
+    "end": 1690.55,
+    "hms": "00h28m08s-00h28m11s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn09_global028_00h28m08s-00h28m11s.mp4",
+    "text_preview": "92nd percentile compared to our what?"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_03_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 1690.56,
+    "end": 1692.95,
+    "hms": "00h28m11s-00h28m13s",
+    "file_name": "Speaker_03_Voice_Cluster_08_turn02_global029_00h28m11s-00h28m13s.mp4",
+    "text_preview": "Compared to our our midpoint."
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 1692.96,
+    "end": 1694.71,
+    "hms": "00h28m13s-00h28m15s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn01_global030_00h28m13s-00h28m15s.mp4",
+    "text_preview": "Okay. And we're just saying"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 1694.72,
+    "end": 1698.63,
+    "hms": "00h28m15s-00h28m19s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn04_global031_00h28m15s-00h28m19s.mp4",
+    "text_preview": "we we run a report average salary for all all our employees."
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 1698.64,
+    "end": 1703.83,
+    "hms": "00h28m19s-00h28m24s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn05_global032_00h28m19s-00h28m24s.mp4",
+    "text_preview": "Okay. Yes, sir. All right. Thank you, Mr. President. Yes, Councilman."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_03_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 1703.84,
+    "end": 1708.47,
+    "hms": "00h28m24s-00h28m28s",
+    "file_name": "Speaker_03_Voice_Cluster_08_turn03_global033_00h28m24s-00h28m28s.mp4",
+    "text_preview": "Uh thank you, Mr. President. Through you, I have a number of questions,"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 1708.48,
+    "end": 1802.15,
+    "hms": "00h28m28s-00h30m02s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn06_global034_00h28m28s-00h30m02s.mp4",
+    "text_preview": "please. So, um I guess uh just because I'm have never been through this process before, does does this whole discussion get repeated over the next month as we actually deal with each of the the decisions uh for um for th"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 1802.16,
+    "end": 1834.79,
+    "hms": "00h30m02s-00h30m35s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn01_global035_00h30m02s-00h30m35s.mp4",
+    "text_preview": "Um Mr. President um through you um Mr. house. Are are there um are there sort of information sources for municipalities like uh uh Cheyenne of our size um in which you can go and look and see okay what's a sort of compar"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 1834.8,
+    "end": 1896.55,
+    "hms": "00h30m35s-00h31m37s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn05_global036_00h30m35s-00h31m37s.mp4",
+    "text_preview": "through you Mr. President, I wouldn't say we have something like that built internally for turnover, but uh the treasuries group has developed a really nice wage calculator that an employee can go in there, punch in thei"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 1896.56,
+    "end": 1902.95,
+    "hms": "00h31m37s-00h31m43s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn02_global037_00h31m37s-00h31m43s.mp4",
+    "text_preview": "Uh, Mr. President, I mean cities that question"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 1902.96,
+    "end": 1920.79,
+    "hms": "00h31m43s-00h32m01s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn06_global038_00h31m43s-00h32m01s.mp4",
+    "text_preview": "through you, Mr. President. Yeah, there's the n there's a national number that comes out out of Sherm, which is society of human resource. That's kind of our ultimate guide. And uh other city cities are at about 13.5% tu"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1920.8,
+    "end": 1973.19,
+    "hms": "00h32m01s-00h32m53s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn03_global039_00h32m01s-00h32m53s.mp4",
+    "text_preview": "Yeah. And that m Mr. President, I mean that that that's was really my question, which is I mean, if we want to be an employer of choice, how do we know what the choices are? uh and and what information sources do we have"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 1973.2,
+    "end": 2048.23,
+    "hms": "00h32m53s-00h34m08s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn07_global040_00h32m53s-00h34m08s.mp4",
+    "text_preview": "Through you, Mr. President. We we do we do have a very robust program with uh with Y retirement deferred compensation and pension. Uh that's pretty much regulated by the W retirement systems. We we do see on occasion som"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 2048.24,
+    "end": 2202.87,
+    "hms": "00h34m08s-00h36m43s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn07_global041_00h34m08s-00h36m43s.mp4",
+    "text_preview": "Mr. President, through you to Mr. Wolf, um retirement is really dictated by the state. They tell us a percentage that the city needs to pay or a percentage that the uh uh that has to be paid and then that split between t"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 2202.88,
+    "end": 2212.87,
+    "hms": "00h36m43s-00h36m53s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn06_global042_00h36m43s-00h36m53s.mp4",
+    "text_preview": "Councilman, Mr. Mayor, but in addition to the merit, there are performance individual performance evaluations and raises available. Is that what you were getting at?"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 2212.88,
+    "end": 2247.99,
+    "hms": "00h36m53s-00h37m28s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn04_global043_00h36m53s-00h37m28s.mp4",
+    "text_preview": "Well, um I I guess I guess that yeah, that's sort of part of part of my question and and Mr. Mayor and Mr. I'm not at all critical of of your recommendation on that. I mean, I I think uh you know, in my short time here, "
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 2248.0,
+    "end": 2290.47,
+    "hms": "00h37m28s-00h38m10s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn08_global044_00h37m28s-00h38m10s.mp4",
+    "text_preview": "through you, Mr. President. Uh I I think you're speaking or I know the pres president was speaking more to a pay for performance model. We do not have that in place at this time. We would love to get there. I I don't kno"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 2290.48,
+    "end": 2332.95,
+    "hms": "00h38m10s-00h38m53s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn08_global045_00h38m10s-00h38m53s.mp4",
+    "text_preview": "Mr. President, through you, one thing that maybe does a little bit of that is um as our employees become, you know, more seasoned and they become more experienced, they can handle more work. And what we've been doing is "
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 2332.96,
+    "end": 2398.55,
+    "hms": "00h38m53s-00h39m59s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn05_global046_00h38m53s-00h39m59s.mp4",
+    "text_preview": "Um, Mr. President, thank you. uh through you um well that's exactly as I understood our system to be and not a pay for performance system um uh but one in which we actually do evaluations and we do as Mr. Mayor described"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 2398.56,
+    "end": 2452.55,
+    "hms": "00h39m59s-00h40m53s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn09_global047_00h39m59s-00h40m53s.mp4",
+    "text_preview": "Mr. President, through you and maybe Darren has a different answer to this, but we we're addressing it in a couple of different ways. I I think uh with our upcoming u compensation uh study uh we we'll probably find some "
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 2452.56,
+    "end": 2488.39,
+    "hms": "00h40m53s-00h41m28s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn09_global048_00h40m53s-00h41m28s.mp4",
+    "text_preview": "Anything through you, Mr. President? I just wanted to add uh thanks for bringing it up Mr. Wolf. I hope you bring that up during my presentation in HR because I am asking for a full-time for a recruiting person to to mee"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 2488.4,
+    "end": 2528.47,
+    "hms": "00h41m28s-00h42m08s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn06_global049_00h41m28s-00h42m08s.mp4",
+    "text_preview": "Mr. President, just one final comment and then I'll I'll be quiet. Um, well, I really appreciate that. I I think that, you know, for uh a a a city as complex as this is that relies on uh as many people as specialized peo"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 2528.48,
+    "end": 2532.39,
+    "hms": "00h42m08s-00h42m12s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn07_global050_00h42m08s-00h42m12s.mp4",
+    "text_preview": "gentlemen. Uh Councilman Escoel."
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 2532.4,
+    "end": 2645.11,
+    "hms": "00h42m12s-00h44m05s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn10_global051_00h42m12s-00h44m05s.mp4",
+    "text_preview": "Thank you, Mr. President. Through you, Director, then how often do uh our part-time employees move up to full-time? a a number of part-time that do move up. Uh one one example I I think that I that I really like is in pu"
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 2645.12,
+    "end": 2658.79,
+    "hms": "00h44m05s-00h44m19s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn07_global052_00h44m05s-00h44m19s.mp4",
+    "text_preview": "Now follow up Mr. president. Then would you say on a percentage basis one out of every four uh full-time employees will not do an exit interview?"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 2658.8,
+    "end": 2711.59,
+    "hms": "00h44m19s-00h45m12s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn11_global053_00h44m19s-00h45m12s.mp4",
+    "text_preview": "To you, Mr. President. I I would say no. I think we have a real high success rate of of meeting with our voluntary terms. Uh no, we will not if I could just take a step back, we typically won't meet with a voluntary term"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 2711.6,
+    "end": 2721.59,
+    "hms": "00h45m12s-00h45m22s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn08_global054_00h45m12s-00h45m22s.mp4",
+    "text_preview": "and then a final followup Mr. President uh through you would be on exit interviews with part-time employees. How are we not doing that"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 2721.6,
+    "end": 2731.75,
+    "hms": "00h45m22s-00h45m32s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn12_global055_00h45m22s-00h45m32s.mp4",
+    "text_preview": "through you Mr. President? Correct. We typically aren't doing the part-time. Right now, we're just doing the full-time employees, but that is something we probably should be doing."
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 2731.76,
+    "end": 2734.55,
+    "hms": "00h45m32s-00h45m35s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn09_global056_00h45m32s-00h45m35s.mp4",
+    "text_preview": "Yep. I agree. Thank you,"
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 2734.56,
+    "end": 2737.27,
+    "hms": "00h45m35s-00h45m37s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn08_global057_00h45m35s-00h45m37s.mp4",
+    "text_preview": "Mr. Labour."
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 2737.28,
+    "end": 2797.75,
+    "hms": "00h45m37s-00h46m38s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn02_global058_00h45m37s-00h46m38s.mp4",
+    "text_preview": "Thank you, Mr. President. Um, this is good information and I'm glad to see the improvements we've made over the past few years. um they be really significant and uh I think that certainly it's uh more understandable to m"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_07_Voice_Cluster_10",
+    "speaker_turn": 5,
+    "start": 2797.76,
+    "end": 2801.75,
+    "hms": "00h46m38s-00h46m42s",
+    "file_name": "Speaker_07_Voice_Cluster_10_turn05_global059_00h46m38s-00h46m42s.mp4",
+    "text_preview": "Uh both Dr. Emmens and Councilman White have their hands raised."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 2801.76,
+    "end": 2890.39,
+    "hms": "00h46m42s-00h48m10s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn03_global060_00h46m42s-00h48m10s.mp4",
+    "text_preview": "Dr. Emmens, why don't you go ahead first? Okay. Thank you, Mr. President. Um, so Darren, I have a several questions. First of all, with the analysis, um, I'm assuming you're using Mountain States or an outside contractor"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 2890.4,
+    "end": 2946.55,
+    "hms": "00h48m10s-00h49m07s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn13_global061_00h48m10s-00h49m07s.mp4",
+    "text_preview": "Thank you, Mr. President. Yes, Dr. Evans, that is correct. Now, we will in our entry level positions. We will also we want to be competitive with, you know, our Walmart distribution center, Burger King, Wendy's. There wa"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 2946.56,
+    "end": 2960.07,
+    "hms": "00h49m07s-00h49m20s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn04_global062_00h49m07s-00h49m20s.mp4",
+    "text_preview": "Right. Okay. And um these inter or these uh this data set is completed by professionals in the field um in compensation analysis not done by your group right"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 2960.08,
+    "end": 3028.63,
+    "hms": "00h49m20s-00h50m29s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn14_global063_00h49m20s-00h50m29s.mp4",
+    "text_preview": "through Mr. President that that is correct. We have a they we we engage into a peer compensation consultant that's that works for employers council and what we do is we feed we feed them our current job descriptions our "
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 3028.64,
+    "end": 3094.39,
+    "hms": "00h50m29s-00h51m34s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn05_global064_00h50m29s-00h51m34s.mp4",
+    "text_preview": "Great. I think that's really important for everybody to understand because this is a a scientific process. It's not just a throw darts at the wall. It's it's very complex and complicated. So, I'm really glad we're doing "
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 3094.4,
+    "end": 3107.11,
+    "hms": "00h51m34s-00h51m47s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn10_global065_00h51m34s-00h51m47s.mp4",
+    "text_preview": "Mr. President, if I could, one example of that is our CDL program. We put people through the CDL and then they have to stay driving for us. So, if they leave early, they have to pay back part of that or all of that depen"
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 3107.12,
+    "end": 3108.47,
+    "hms": "00h51m47s-00h51m48s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn09_global066_00h51m47s-00h51m48s.mp4",
+    "text_preview": "Okay. Great."
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 3108.48,
+    "end": 3325.91,
+    "hms": "00h51m48s-00h55m26s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn06_global067_00h51m48s-00h55m26s.mp4",
+    "text_preview": "And Mr. president through you. I think that that's a that's very much a um typical process through organi in organizations throughout Cheyenne and you know uh around the country that if we're going to give you the resour"
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 15,
+    "start": 3325.92,
+    "end": 3360.71,
+    "hms": "00h55m26s-00h56m01s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn15_global068_00h55m26s-00h56m01s.mp4",
+    "text_preview": "Director, through you, Mr. President. That that is correct, Councilman White. The uh before they're even entered into the program, they they submit an application and they have to have some really nice high they got to b"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 3360.72,
+    "end": 3409.43,
+    "hms": "00h56m01s-00h56m49s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn07_global069_00h56m01s-00h56m49s.mp4",
+    "text_preview": "thank you and one more question Mr. president for you. [Um,] and I would assume that that uh requirement, the good performance evaluations would be across the board really for any uh employee trying to access uh professi"
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 16,
+    "start": 3409.44,
+    "end": 3420.31,
+    "hms": "00h56m49s-00h57m00s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn16_global070_00h56m49s-00h57m00s.mp4",
+    "text_preview": "to you, Mr. President. Yes, that's that is exemplified in in the policy that's currently written. We're still developing but yes they have to have they have to be in good standards throughout."
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_08_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 3420.32,
+    "end": 3524.55,
+    "hms": "00h57m00s-00h58m45s",
+    "file_name": "Speaker_08_Voice_Cluster_01_turn08_global071_00h57m00s-00h58m45s.mp4",
+    "text_preview": "Okay. Thank you. Um uh Mr. president through you the uh the recruitment piece. I think one thing we all have to remember is just by virtue of our location where we are trying to um keep up with up and down the front rang"
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 3524.56,
+    "end": 3537.19,
+    "hms": "00h58m45s-00h58m57s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn10_global072_00h58m45s-00h58m57s.mp4",
+    "text_preview": "Thank you, Councilman White. Um any other follow-up questions from the uh council? anything you you'd like to add?"
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 11,
+    "start": 3537.2,
+    "end": 3540.07,
+    "hms": "00h58m57s-00h59m00s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn11_global073_00h58m57s-00h59m00s.mp4",
+    "text_preview": "You're going to let us off the hook with no questions, Mr. President?"
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 3540.08,
+    "end": 3544.47,
+    "hms": "00h59m00s-00h59m04s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn11_global074_00h59m00s-00h59m04s.mp4",
+    "text_preview": "Oh, I I don't ask questions. I just run the meeting. Thank you, sir."
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 12,
+    "start": 3544.48,
+    "end": 3559.91,
+    "hms": "00h59m04s-00h59m20s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn12_global075_00h59m04s-00h59m20s.mp4",
+    "text_preview": "No, we just really appreciate the opportunity uh before the budget. We thought this might be uh something that would take a little bit more time that wouldn't fit into those discussions. And we appreciate everybody givin"
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_01_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 3559.92,
+    "end": 3568.76,
+    "hms": "00h59m20s-00h59m29s",
+    "file_name": "Speaker_01_Voice_Cluster_03_turn12_global076_00h59m20s-00h59m29s.mp4",
+    "text_preview": "Thank you. And with that, uh we'll be adjourned. Thank you both very much. Um really helpful. So,"
+  }
+]
