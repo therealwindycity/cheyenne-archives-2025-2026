@@ -1,0 +1,3272 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 69.2,
+    "end": 107.99,
+    "hms": "00h01m09s-00h01m48s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn01_global001_00h01m09s-00h01m48s.mp4",
+    "text_preview": "20th, 2026 Public Service Committee. Please turn off or silence your cell phones and mute your devices if you're online. To make a com a public comment online, please use the raised hand function. To make a comment, a pu"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 108.0,
+    "end": 137.67,
+    "hms": "00h01m48s-00h02m18s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn01_global002_00h01m48s-00h02m18s.mp4",
+    "text_preview": "Number 13, ordinance third reading amending section 13.20.050 general prohibitions and section and section 13.20.070 local limits of chapter 13.20 20 wastewater treatment and disposal of the code of the city of Cheyenne,"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 137.68,
+    "end": 179.51,
+    "hms": "00h02m18s-00h03m00s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn01_global003_00h02m18s-00h03m00s.mp4",
+    "text_preview": "Hey, do we have a staff report? Matt Bulo shine board public utilities water recognition division manager. Uh Minnesota should have supplied all of you with the newest limits. they changes a couple thousands just updatin"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 181.76,
+    "end": 185.67,
+    "hms": "00h03m02s-00h03m06s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn01_global004_00h03m02s-00h03m06s.mp4",
+    "text_preview": "Yep. And other than that, be happy to answer any questions."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 185.68,
+    "end": 187.83,
+    "hms": "00h03m06s-00h03m08s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn02_global005_00h03m06s-00h03m08s.mp4",
+    "text_preview": "Oh, I'm sorry, Dr. Aldridge."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 187.84,
+    "end": 230.47,
+    "hms": "00h03m08s-00h03m50s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn02_global006_00h03m08s-00h03m50s.mp4",
+    "text_preview": "Uh, chairman Emmanu. So, if we So, the initial set that we were given had already been through the 30-day EPA review. They It had not either. So, we were going to act on that without it having been through that process. "
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 230.48,
+    "end": 238.39,
+    "hms": "00h03m50s-00h03m58s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn01_global007_00h03m50s-00h03m58s.mp4",
+    "text_preview": "Okay. Thank you. Okay. Are there any other questions? Okay. Um, thank you."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 238.4,
+    "end": 239.91,
+    "hms": "00h03m58s-00h04m00s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn02_global008_00h03m58s-00h04m00s.mp4",
+    "text_preview": "Yep. Thank you."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 239.92,
+    "end": 255.59,
+    "hms": "00h04m00s-00h04m16s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn03_global009_00h04m00s-00h04m16s.mp4",
+    "text_preview": "Is there public comment online or in person on this item? yourself."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 255.6,
+    "end": 257.27,
+    "hms": "00h04m16s-00h04m17s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn01_global010_00h04m16s-00h04m17s.mp4",
+    "text_preview": "Can you hear me?"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 257.28,
+    "end": 258.87,
+    "hms": "00h04m17s-00h04m19s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn02_global011_00h04m17s-00h04m19s.mp4",
+    "text_preview": "Yes."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_07_Charles_Miller",
+    "speaker_turn": 1,
+    "start": 258.88,
+    "end": 351.83,
+    "hms": "00h04m19s-00h05m52s",
+    "file_name": "Speaker_07_Charles_Miller_turn01_global012_00h04m19s-00h05m52s.mp4",
+    "text_preview": "Oh, okay. Um, regarding item 13. Oh, sorry. For the record, sorry. For the record, this is Charles Miller. Um, sorry, one second here. control. Um engineering evaluations attached to this ordinance indicate a legal incre"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 351.84,
+    "end": 357.67,
+    "hms": "00h05m52s-00h05m58s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn03_global013_00h05m52s-00h05m58s.mp4",
+    "text_preview": "I would move to postpone. [Motion to confirm.] I'm sorry. I would move to approve."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 357.68,
+    "end": 363.27,
+    "hms": "00h05m58s-00h06m03s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn01_global014_00h05m58s-00h06m03s.mp4",
+    "text_preview": "Second. And I would move to postpone. Second."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 363.28,
+    "end": 384.23,
+    "hms": "00h06m03s-00h06m24s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn04_global015_00h06m03s-00h06m24s.mp4",
+    "text_preview": "Okay. We have Dr. um Aldrich has moved to approve and uh postpone. Dr. Renie seconded to approve and um Councilman Laburn uh motion to or seconded to postpone. Is there any discussion from the committee?"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 384.24,
+    "end": 399.19,
+    "hms": "00h06m24s-00h06m39s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn03_global016_00h06m24s-00h06m39s.mp4",
+    "text_preview": "Madam Chairwoman, I do have a question. [Dr. Renie,] according to our action report, we were supposed to amend by substitute. Do we want to make that amendment before postponing."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 400.8,
+    "end": 403.91,
+    "hms": "00h06m41s-00h06m44s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn02_global017_00h06m41s-00h06m44s.mp4",
+    "text_preview": "Matt,"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 406.08,
+    "end": 412.23,
+    "hms": "00h06m46s-00h06m52s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn04_global018_00h06m46s-00h06m52s.mp4",
+    "text_preview": "Okay. So, Madam Chairwoman, I would recommend we vote no on postponement until we make the requested amendment."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 412.24,
+    "end": 465.67,
+    "hms": "00h06m52s-00h07m46s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn04_global019_00h06m52s-00h07m46s.mp4",
+    "text_preview": "I have a question of clarification. Dr. Aldridge. Um, if we are postpon I mean we're postponing this to hopefully have the EPA have time to review this. Wouldn't it be more prudent to wait until they've reviewed it to ma"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 465.68,
+    "end": 470.79,
+    "hms": "00h07m46s-00h07m51s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn03_global020_00h07m46s-00h07m51s.mp4",
+    "text_preview": "okay"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 471.52,
+    "end": 489.35,
+    "hms": "00h07m52s-00h08m09s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn05_global021_00h07m52s-00h08m09s.mp4",
+    "text_preview": "I'm not sure that answer the C answered the council woman's question so our our so the required um substitute gives new figures or updated figures if I'm correct correct you mad all right and those have those been submit"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 489.36,
+    "end": 497.67,
+    "hms": "00h08m09s-00h08m18s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn05_global022_00h08m09s-00h08m18s.mp4",
+    "text_preview": "yes you madam chair those have been submitted to EPA as well so you're getting the same thing they're getting it's just running it through the city council and EPA at the same time you guys are a little bit ahead of the "
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 497.68,
+    "end": 500.31,
+    "hms": "00h08m18s-00h08m20s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn04_global023_00h08m18s-00h08m20s.mp4",
+    "text_preview": "Thank you madam chair one"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 500.32,
+    "end": 511.27,
+    "hms": "00h08m20s-00h08m31s",
+    "file_name": "Speaker_10_Meeting_Chair_turn01_global024_00h08m20s-00h08m31s.mp4",
+    "text_preview": "okay So, we have a motion to to postpone and a second. Um, any more discussion? All those in favor?"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 511.28,
+    "end": 512.87,
+    "hms": "00h08m31s-00h08m33s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn06_global025_00h08m31s-00h08m33s.mp4",
+    "text_preview": "Councilman Labour."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 512.88,
+    "end": 515.43,
+    "hms": "00h08m33s-00h08m35s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn06_global026_00h08m33s-00h08m35s.mp4",
+    "text_preview": "Oh, I'm sorry. Go ahead, Dr. Councilman Leborn."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 515.44,
+    "end": 566.15,
+    "hms": "00h08m35s-00h09m26s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn07_global027_00h08m35s-00h09m26s.mp4",
+    "text_preview": "Uh, thank you, Madam Chairman. Um, I guess before I I vote, I'd like to understand I believe what I've just heard is that uh the substitute would be appropriate and that that would be the information that we should send "
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 566.16,
+    "end": 573.99,
+    "hms": "00h09m26s-00h09m34s",
+    "file_name": "Speaker_10_Meeting_Chair_turn02_global028_00h09m26s-00h09m34s.mp4",
+    "text_preview": "Okay. All those in favor of the postponement, please signify by saying I. Those opposed?"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 574.0,
+    "end": 578.39,
+    "hms": "00h09m34s-00h09m38s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn05_global029_00h09m34s-00h09m38s.mp4",
+    "text_preview": "No. Okay. So, the amendment has failed."
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 578.4,
+    "end": 580.47,
+    "hms": "00h09m38s-00h09m40s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn05_global030_00h09m38s-00h09m40s.mp4",
+    "text_preview": "I would move. Go ahead."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 580.48,
+    "end": 590.79,
+    "hms": "00h09m40s-00h09m51s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn07_global031_00h09m40s-00h09m51s.mp4",
+    "text_preview": "The substitute uh and moved Yeah. to amend by substitution the substitution that was provided to us um that is dated"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_11_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 590.8,
+    "end": 594.23,
+    "hms": "00h09m51s-00h09m54s",
+    "file_name": "Speaker_11_Voice_Cluster_08_turn01_global032_00h09m51s-00h09m54s.mp4",
+    "text_preview": "April 7th. April 7th, whatever date."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 595.12,
+    "end": 607.27,
+    "hms": "00h09m55s-00h10m07s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn06_global033_00h09m55s-00h10m07s.mp4",
+    "text_preview": "Okay. So, Dr. um Aldridge has moved and it's been seconded by Dr. Renie to uh approve the substitution."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 615.68,
+    "end": 638.23,
+    "hms": "00h10m16s-00h10m38s",
+    "file_name": "Speaker_10_Meeting_Chair_turn03_global034_00h10m16s-00h10m38s.mp4",
+    "text_preview": "Okay. So, we're going to open that up for public comment. Is there anyone who would like to comment on the amendment either online or in person? seeing none, any other discussion? Okay, all those in favor of the amendmen"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_09_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 639.12,
+    "end": 644.55,
+    "hms": "00h10m39s-00h10m45s",
+    "file_name": "Speaker_09_Voice_Cluster_02_turn01_global035_00h10m39s-00h10m45s.mp4",
+    "text_preview": "And those opposed? Okay. I would move to postpone"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 644.56,
+    "end": 647.19,
+    "hms": "00h10m45s-00h10m47s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn06_global036_00h10m45s-00h10m47s.mp4",
+    "text_preview": "two weeks."
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_12_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 647.2,
+    "end": 649.91,
+    "hms": "00h10m47s-00h10m50s",
+    "file_name": "Speaker_12_Voice_Cluster_06_turn01_global037_00h10m47s-00h10m50s.mp4",
+    "text_preview": "Well, is two weeks going to be enough?"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 649.92,
+    "end": 651.51,
+    "hms": "00h10m50s-00h10m52s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn08_global038_00h10m50s-00h10m52s.mp4",
+    "text_preview": "Yeah, but I think a month,"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 651.52,
+    "end": 659.83,
+    "hms": "00h10m52s-00h11m00s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn08_global039_00h10m52s-00h11m00s.mp4",
+    "text_preview": "Madam Chair, to Dr. Eldridge, as long as you guys can. They were thinking two months is what we're thinking. So I don't know if you can do two months."
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 659.84,
+    "end": 666.07,
+    "hms": "00h11m00s-00h11m06s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn07_global040_00h11m00s-00h11m06s.mp4",
+    "text_preview": "I would move to postpone or so Jennifer"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 666.08,
+    "end": 682.23,
+    "hms": "00h11m06s-00h11m22s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn09_global041_00h11m06s-00h11m22s.mp4",
+    "text_preview": "point of point of order. Madam Chair, historically we had one of our attorneys rule several years ago that we can only postpone from one meeting to the next. So if we need a longer postponement, we just have to chain the"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 684.72,
+    "end": 766.39,
+    "hms": "00h11m25s-00h12m46s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn09_global042_00h11m25s-00h12m46s.mp4",
+    "text_preview": "Yes. Council members Brad Brooks, director of BOP. I apologize. This is so I'm I'm embarrassed just set and listening to it. The issue is EPA will not start their process until it goes before the city council. My prefere"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 766.4,
+    "end": 768.39,
+    "hms": "00h12m46s-00h12m48s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn08_global043_00h12m46s-00h12m48s.mp4",
+    "text_preview": "When do they start?"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 768.4,
+    "end": 796.31,
+    "hms": "00h12m48s-00h13m16s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn10_global044_00h12m48s-00h13m16s.mp4",
+    "text_preview": "Week, two weeks. So to you uh chair through Matt, they may start one or two weeks. So um let's let's just table it. Okay, we'll get with EPA, get back with you. Um but we've got to work something out on our end with them"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 10,
+    "start": 796.32,
+    "end": 826.79,
+    "hms": "00h13m16s-00h13m47s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn10_global045_00h13m16s-00h13m47s.mp4",
+    "text_preview": "we we'll we'll postpone for two weeks. will come back before you hopefully have some updated and we can get them advertising it. So, um I think one of the other things they don't realize the implication this creates for "
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 826.8,
+    "end": 828.71,
+    "hms": "00h13m47s-00h13m49s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn11_global046_00h13m47s-00h13m49s.mp4",
+    "text_preview": "I would move to postpone two weeks."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 829.36,
+    "end": 830.87,
+    "hms": "00h13m49s-00h13m51s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn09_global047_00h13m49s-00h13m51s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 830.88,
+    "end": 859.59,
+    "hms": "00h13m51s-00h14m20s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn07_global048_00h13m51s-00h14m20s.mp4",
+    "text_preview": "Uh so Dr. um Aldridge moved and Councilman Leborn seconded. Um so now we need to go back out for public comment. Is there any comment on this in person or online? Jennifer, yourself."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 859.6,
+    "end": 989.43,
+    "hms": "00h14m20s-00h16m29s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn12_global049_00h14m20s-00h16m29s.mp4",
+    "text_preview": "Okay, thank you. Um, I just want to uh My name is Tim Gbach. I work for and the owner of 403 Compliance LLC. Um, I was involved with the development of local limits um for a company called LS Pre-Treatment Consulting. An"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 11,
+    "start": 991.84,
+    "end": 1059.83,
+    "hms": "00h16m32s-00h17m40s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn11_global050_00h16m32s-00h17m40s.mp4",
+    "text_preview": "Uh, for the record, Charles Miller, I'm commenting on this amendment and the ongoing confusion regarding the discharge limits. This committee just spent the last 15 minutes debating the procedural sequence of the EPA's 3"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 1059.84,
+    "end": 1077.99,
+    "hms": "00h17m40s-00h17m58s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn10_global051_00h17m40s-00h17m58s.mp4",
+    "text_preview": "Thank you, Mr. Miller. unmute yourself."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 1081.12,
+    "end": 1296.87,
+    "hms": "00h18m01s-00h21m37s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn13_global052_00h18m01s-00h21m37s.mp4",
+    "text_preview": "Okay. Um, in response to Mr. Miller's uh, conversations regarding BEX and benzene, uh, this local limits evaluation does not make any changes to the current limitations in the municipal code for benzene and BEX. Any othe"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 12,
+    "start": 1296.88,
+    "end": 1301.19,
+    "hms": "00h21m37s-00h21m41s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn12_global053_00h21m37s-00h21m41s.mp4",
+    "text_preview": "Thank you m Thank you Councilman Lebornne Dr. Renie."
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 1301.2,
+    "end": 1318.23,
+    "hms": "00h21m41s-00h21m58s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn14_global054_00h21m41s-00h21m58s.mp4",
+    "text_preview": "Thank you Madam Chairman. I just want to point out that effectively this is be a recommendation on Monday night. Monday night will be postponed for two weeks. So it's really a three-week postponement before it gets back "
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 1318.24,
+    "end": 1329.67,
+    "hms": "00h21m58s-00h22m10s",
+    "file_name": "Speaker_10_Meeting_Chair_turn04_global055_00h21m58s-00h22m10s.mp4",
+    "text_preview": "Okay, we have a motion and a second on the table. Any further discussion? Okay. All those in favor of the postponement, please signify by saying I. I."
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 1329.68,
+    "end": 1345.83,
+    "hms": "00h22m10s-00h22m26s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn08_global056_00h22m10s-00h22m26s.mp4",
+    "text_preview": "Those opposed. Okay. So the recommendation um for the or uh ordinance at the next council meeting will be to approve [to postpone] postpone. I'm sorry to postpone after all that."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 1345.84,
+    "end": 1348.31,
+    "hms": "00h22m26s-00h22m28s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn11_global057_00h22m26s-00h22m28s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 13,
+    "start": 1348.32,
+    "end": 1367.99,
+    "hms": "00h22m28s-00h22m48s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn13_global058_00h22m28s-00h22m48s.mp4",
+    "text_preview": "Next ordinance third reading amending section 2.76.040 040 designation of downtown development district of chapter 2.76 downtown development authority of title 2 administration and personnel of the municipal code of the "
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 1368.0,
+    "end": 1370.79,
+    "hms": "00h22m48s-00h22m51s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn12_global059_00h22m48s-00h22m51s.mp4",
+    "text_preview": "Okay. And staff report."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 14,
+    "start": 1370.8,
+    "end": 1397.19,
+    "hms": "00h22m51s-00h23m17s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn14_global060_00h22m51s-00h23m17s.mp4",
+    "text_preview": "Good afternoon. Uh Sophia May, executive director of the downtown development authority for the record. There have been no updates to this item since um last council meeting. Do we have any questions for uh Miss Mazize? "
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 5,
+    "start": 1398.0,
+    "end": 1410.79,
+    "hms": "00h23m18s-00h23m31s",
+    "file_name": "Speaker_10_Meeting_Chair_turn05_global061_00h23m18s-00h23m31s.mp4",
+    "text_preview": "So we have a motion to approve and a second. Uh any discussion from the committee? Okay. Hearing none. All those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 1411.92,
+    "end": 1429.83,
+    "hms": "00h23m32s-00h23m50s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn09_global062_00h23m32s-00h23m50s.mp4",
+    "text_preview": "And those opposed. Okay. So, um the recommendation from the public service committee will be to adopt at the next governing board meeting or governing governing body meeting. Next item."
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 1429.84,
+    "end": 1449.19,
+    "hms": "00h23m50s-00h24m09s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn02_global063_00h23m50s-00h24m09s.mp4",
+    "text_preview": "Number 16. Ordinance second reading. Amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located south of ID, east of Southwest Drive from County Light, County LI Light I"
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 1449.2,
+    "end": 1451.27,
+    "hms": "00h24m09s-00h24m11s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn10_global064_00h24m09s-00h24m11s.mp4",
+    "text_preview": "Staff report, please."
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_13_Seth_Lloyd_Planning",
+    "speaker_turn": 1,
+    "start": 1451.28,
+    "end": 1621.19,
+    "hms": "00h24m11s-00h27m01s",
+    "file_name": "Speaker_13_Seth_Lloyd_Planning_turn01_global065_00h24m11s-00h27m01s.mp4",
+    "text_preview": "Madam Chair and members of the committee, my name is Seth Lloyd. I'm with the city of Cheyenne Planning and Development Department. The proposal in front of you proposes changing um the land located southeast of I80 and "
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 13,
+    "start": 1621.2,
+    "end": 1631.51,
+    "hms": "00h27m01s-00h27m12s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn13_global066_00h27m01s-00h27m12s.mp4",
+    "text_preview": "Correct. Yes, Dr. Aldridge."
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 15,
+    "start": 1631.52,
+    "end": 1794.71,
+    "hms": "00h27m12s-00h29m55s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn15_global067_00h27m12s-00h29m55s.mp4",
+    "text_preview": "Um, so first and foremost, I'm just curious. I see where we had notified neighbors um about this proposed change. Have we had any neighbors who have commented or reached out to your office? Madam Chair, we had one neighb"
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 14,
+    "start": 1794.72,
+    "end": 1799.59,
+    "hms": "00h29m55s-00h30m00s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn14_global068_00h29m55s-00h30m00s.mp4",
+    "text_preview": "Thank you. Other questions?"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_09_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 1799.6,
+    "end": 1801.67,
+    "hms": "00h30m00s-00h30m02s",
+    "file_name": "Speaker_09_Voice_Cluster_02_turn02_global069_00h30m00s-00h30m02s.mp4",
+    "text_preview": "Go ahead, Mr. Leborn."
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 15,
+    "start": 1801.68,
+    "end": 1839.75,
+    "hms": "00h30m02s-00h30m40s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn15_global070_00h30m02s-00h30m40s.mp4",
+    "text_preview": "Thank you, Madam Chairman. Um, Seth, what is the status of the uh corridor study on Southwest Drive? Um, I remember we began it a while back. I assume it's done by now, but uh that's really a narrow road and um I'm wonde"
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 16,
+    "start": 1839.76,
+    "end": 1916.95,
+    "hms": "00h30m40s-00h31m57s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn16_global071_00h30m40s-00h31m57s.mp4",
+    "text_preview": "Madam Chair, through you. The southwest drive corridor study was um um initiated by the metropolitan planning organization. It went through the metropolitan or planning organization's processes and the metropolitan organ"
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 16,
+    "start": 1918.88,
+    "end": 1965.27,
+    "hms": "00h31m59s-00h32m45s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn16_global072_00h31m59s-00h32m45s.mp4",
+    "text_preview": "Well, thank you, Seth. Yeah, that's uh brings up some interesting points here because as as it grows and as uh and this area has been uh this this particular parcel has been part of a lot of discussion going back many ye"
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 17,
+    "start": 1965.28,
+    "end": 2057.99,
+    "hms": "00h32m45s-00h34m18s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn17_global073_00h32m45s-00h34m18s.mp4",
+    "text_preview": "We need to resolve that. They're just more growth, more use and it's a very inadequate roadway for that kind of urban use. So, and I know it won't happen right away, but we definitely ought to be making uh uh use of that"
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 15,
+    "start": 2058.0,
+    "end": 2065.67,
+    "hms": "00h34m18s-00h34m26s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn15_global074_00h34m18s-00h34m26s.mp4",
+    "text_preview": "Thank you. Dr. Renie?"
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 17,
+    "start": 2065.68,
+    "end": 2078.71,
+    "hms": "00h34m26s-00h34m39s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn17_global075_00h34m26s-00h34m39s.mp4",
+    "text_preview": "Yeah, thank you, Madam Chairwoman. Um through you to Mr. Lloyd. So described are already light industrial. That's correct"
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 18,
+    "start": 2078.72,
+    "end": 2156.71,
+    "hms": "00h34m39s-00h35m57s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn18_global076_00h34m39s-00h35m57s.mp4",
+    "text_preview": "Madam Chair that is that is correct. The surrounding area on three sides is light industrial. Okay. And part of the problem if I read this on your criteria um for the eight says it does not comply but that's because of t"
+  },
+  {
+    "global_idx": 77,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 16,
+    "start": 2156.72,
+    "end": 2158.95,
+    "hms": "00h35m57s-00h35m59s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn16_global077_00h35m57s-00h35m59s.mp4",
+    "text_preview": "Thank you, Madam Chairwoman."
+  },
+  {
+    "global_idx": 78,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 19,
+    "start": 2159.84,
+    "end": 2178.47,
+    "hms": "00h36m00s-00h36m18s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn19_global078_00h36m00s-00h36m18s.mp4",
+    "text_preview": "Uh Chairwoman, uh just a quick question. Why is there a cutout um on this property uh that's not platted? It shows on our map is not platted. What? Why are we not Is that owned by a different entity? [Okay,] Madam Chair,"
+  },
+  {
+    "global_idx": 79,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 17,
+    "start": 2178.48,
+    "end": 2180.71,
+    "hms": "00h36m18s-00h36m21s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn17_global079_00h36m18s-00h36m21s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 80,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 2180.72,
+    "end": 2312.07,
+    "hms": "00h36m21s-00h38m32s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn01_global080_00h36m21s-00h38m32s.mp4",
+    "text_preview": "Okay. Thank you, Seth. Okay. Any public comments either in person or online? agent for true grid on this particular project as Seth pointed out with is obviously the LI questionable the AG the AR it's surrounded by LI we"
+  },
+  {
+    "global_idx": 81,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 2312.08,
+    "end": 2325.67,
+    "hms": "00h38m32s-00h38m46s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn11_global081_00h38m32s-00h38m46s.mp4",
+    "text_preview": "Okay. Thank you, Mr. Sers. Any other public comment? Okay. Hearing none, can I get a motion? Oh. Oh, I'm sorry."
+  },
+  {
+    "global_idx": 82,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 20,
+    "start": 2326.56,
+    "end": 2389.35,
+    "hms": "00h38m47s-00h39m49s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn20_global082_00h38m47s-00h39m49s.mp4",
+    "text_preview": "My name is Heather Madrid. I didn't come here to speak on this issue, but I just am curious if all of these traffic analyses and other things are operating in isolation and not taking into consideration the rapid influx "
+  },
+  {
+    "global_idx": 83,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 18,
+    "start": 2389.36,
+    "end": 2393.11,
+    "hms": "00h39m49s-00h39m53s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn18_global083_00h39m49s-00h39m53s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 84,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 21,
+    "start": 2401.68,
+    "end": 2479.83,
+    "hms": "00h40m02s-00h41m20s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn21_global084_00h40m02s-00h41m20s.mp4",
+    "text_preview": "David Nicely, 200 Walters. Um, yeah, as a resident of Walters Boulevard, looking at the what appears to be rapid expansion of residences and traffic, I agree with Mr. Leborn that uh um the city should be considering traf"
+  },
+  {
+    "global_idx": 85,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 2479.84,
+    "end": 2501.59,
+    "hms": "00h41m20s-00h41m42s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn12_global085_00h41m20s-00h41m42s.mp4",
+    "text_preview": "Thank you, Mr. Nicely. Anybody else? Can I get a motion and a second? I would move to approve. [Second.] Okay. Dr. Aldridge moved and uh Dr. Renie seconded. Um discussion from the committee."
+  },
+  {
+    "global_idx": 86,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 19,
+    "start": 2501.6,
+    "end": 2503.51,
+    "hms": "00h41m42s-00h41m44s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn19_global086_00h41m42s-00h41m44s.mp4",
+    "text_preview": "Yes."
+  },
+  {
+    "global_idx": 87,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 22,
+    "start": 2503.52,
+    "end": 2563.99,
+    "hms": "00h41m44s-00h42m44s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn22_global087_00h41m44s-00h42m44s.mp4",
+    "text_preview": "Go ahead, Dr. Aldrich. Uh Chairwoman Amens. I I'm going to be a yes vote on this today because I I believe that a light industrial is not going to change the use of what that property is currently being used for. I think"
+  },
+  {
+    "global_idx": 88,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 18,
+    "start": 2564.0,
+    "end": 2704.15,
+    "hms": "00h42m44s-00h45m04s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn18_global088_00h42m44s-00h45m04s.mp4",
+    "text_preview": "Mr. Liberal Thank you, Madam Chair. Um, I just point out that all of this development and all of the important work that we have to do, for instance, improving Southwest Drive is dependent on funding. And we would love t"
+  },
+  {
+    "global_idx": 89,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 6,
+    "start": 2704.16,
+    "end": 2711.59,
+    "hms": "00h45m04s-00h45m12s",
+    "file_name": "Speaker_10_Meeting_Chair_turn06_global089_00h45m04s-00h45m12s.mp4",
+    "text_preview": "Okay, we have a motion and a second on the floor. All those in favor, please signify by saying I. I."
+  },
+  {
+    "global_idx": 90,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 2711.6,
+    "end": 2721.75,
+    "hms": "00h45m12s-00h45m22s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn13_global090_00h45m12s-00h45m22s.mp4",
+    "text_preview": "And those opposed. Okay. So the recommendation from the public service committee will be to approve at the next meeting of the governing body. Next item"
+  },
+  {
+    "global_idx": 91,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 2721.76,
+    "end": 2753.11,
+    "hms": "00h45m22s-00h45m53s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn03_global091_00h45m22s-00h45m53s.mp4",
+    "text_preview": "number 17 ordinance second reading pursuant to section 2.2.2 plan development regulating plan or or development master plan and section 5.6.2 to PUD planned unit development district of the unified development code amend"
+  },
+  {
+    "global_idx": 92,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 2753.12,
+    "end": 2755.91,
+    "hms": "00h45m53s-00h45m56s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn14_global092_00h45m53s-00h45m56s.mp4",
+    "text_preview": "Do we have a staff report?"
+  },
+  {
+    "global_idx": 93,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 23,
+    "start": 2755.92,
+    "end": 2945.75,
+    "hms": "00h45m56s-00h49m06s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn23_global093_00h45m56s-00h49m06s.mp4",
+    "text_preview": "Chair um Connor W with the planning and development department. I know I'm mixing it up a little bit. Jennifer gave me a seat here up front because I've got quite a few items that are probably going to have some discussi"
+  },
+  {
+    "global_idx": 94,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 19,
+    "start": 2945.76,
+    "end": 2983.35,
+    "hms": "00h49m06s-00h49m43s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn19_global094_00h49m06s-00h49m43s.mp4",
+    "text_preview": "Thank you, Dr. Renie. Thank you, Madam Chairwoman. Um to through you to Mr. White. So we're going to have 60 65 acre park there. The city's going to maintain 45 acres of it. 15 to 20 acres are going to be maintained by S"
+  },
+  {
+    "global_idx": 95,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 24,
+    "start": 2983.36,
+    "end": 3093.59,
+    "hms": "00h49m43s-00h51m34s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn24_global095_00h49m43s-00h51m34s.mp4",
+    "text_preview": "Madam Chair, through you. So, it depends how So, I mean, the city park portion will be maintained at our city park levels. Um, so how we maintain Lion's Park and all of that, that's the maintenance for us with how it pri"
+  },
+  {
+    "global_idx": 96,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 20,
+    "start": 3093.6,
+    "end": 3166.15,
+    "hms": "00h51m34s-00h52m46s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn20_global096_00h51m34s-00h52m46s.mp4",
+    "text_preview": "Okay. Madam Chair, is again to Mr. white is um if it's if it's not open to the public then we're really just is the rationale did the request come from Sweetgrass to do this or did the city initiate the request madam cha"
+  },
+  {
+    "global_idx": 97,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 20,
+    "start": 3166.16,
+    "end": 3167.51,
+    "hms": "00h52m46s-00h52m48s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn20_global097_00h52m46s-00h52m48s.mp4",
+    "text_preview": "Dr. Aldrich."
+  },
+  {
+    "global_idx": 98,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 25,
+    "start": 3167.52,
+    "end": 3510.63,
+    "hms": "00h52m48s-00h58m31s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn25_global098_00h52m48s-00h58m31s.mp4",
+    "text_preview": "Uh thank you Dr. Emmens. Uh through you. So, Connor, um I know you and I have had correspondence about this development because believe it or not, this is part of W three. And I have had many residents out there contact "
+  },
+  {
+    "global_idx": 99,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 21,
+    "start": 3510.64,
+    "end": 3513.27,
+    "hms": "00h58m31s-00h58m33s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn21_global099_00h58m31s-00h58m33s.mp4",
+    "text_preview": "Okay. So, okay."
+  },
+  {
+    "global_idx": 100,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 26,
+    "start": 3513.28,
+    "end": 3541.27,
+    "hms": "00h58m33s-00h59m01s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn26_global100_00h58m33s-00h59m01s.mp4",
+    "text_preview": "Or five or six. We're around complete PUB for the complete. Yeah. For the PUD. They have done some minor PUD amendments uh that they have laid out as something they can do where just it's minor technical things that we d"
+  },
+  {
+    "global_idx": 101,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 22,
+    "start": 3541.28,
+    "end": 3542.87,
+    "hms": "00h59m01s-00h59m03s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn22_global101_00h59m01s-00h59m03s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 102,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 15,
+    "start": 3542.88,
+    "end": 3547.75,
+    "hms": "00h59m03s-00h59m08s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn15_global102_00h59m03s-00h59m08s.mp4",
+    "text_preview": "Hey, any other questions for staff? Councilman Labour."
+  },
+  {
+    "global_idx": 103,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 21,
+    "start": 3547.76,
+    "end": 3576.47,
+    "hms": "00h59m08s-00h59m36s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn21_global103_00h59m08s-00h59m36s.mp4",
+    "text_preview": "Thank you, Madam Chairman. Um, since we have other major park developments uh underway at Tijuana's and Rotary Parks. Um when is there some timeline we could look at in terms of when any development of this park is going"
+  },
+  {
+    "global_idx": 104,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 27,
+    "start": 3576.48,
+    "end": 3629.99,
+    "hms": "00h59m36s-01h00m30s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn27_global104_00h59m36s-01h00m30s.mp4",
+    "text_preview": "Madam Chair, through you. Yes. Currently the land's not even dedicated to the city at this point. Um it hasn't been fully platted, hasn't been dedicated. So, it is just vacant land. I don't know if I have a timeline I ca"
+  },
+  {
+    "global_idx": 105,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 23,
+    "start": 3630.0,
+    "end": 3650.15,
+    "hms": "01h00m30s-01h00m50s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn23_global105_01h00m30s-01h00m50s.mp4",
+    "text_preview": "Thank you. Okay. Um let's move on to public comment. Is there any public comment either online or in person?"
+  },
+  {
+    "global_idx": 106,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 3653.44,
+    "end": 3654.63,
+    "hms": "01h00m53s-01h00m55s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn02_global106_01h00m53s-01h00m55s.mp4",
+    "text_preview": "Can you hear me?"
+  },
+  {
+    "global_idx": 107,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 28,
+    "start": 3655.76,
+    "end": 3716.79,
+    "hms": "01h00m56s-01h01m57s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn28_global107_01h00m56s-01h01m57s.mp4",
+    "text_preview": "Um, uh, hi, Charles Miller. Regarding item number 17, the sweet sweetg grass PUD amendment. The testimony from staff today is a stunning admission of administrative retreat. You are moving to slash the city's maintained "
+  },
+  {
+    "global_idx": 108,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 16,
+    "start": 3716.8,
+    "end": 3739.35,
+    "hms": "01h01m57s-01h02m19s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn16_global108_01h01m57s-01h02m19s.mp4",
+    "text_preview": "Thank you, Mr. Miller. Any other comments either online or in person? comment. Um, can I get a motion and a second? [So, move.] Okay. Dr. I'm Dr. Mr. Dr. Leborn moved"
+  },
+  {
+    "global_idx": 109,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 17,
+    "start": 3740.16,
+    "end": 3743.99,
+    "hms": "01h02m20s-01h02m24s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn17_global109_01h02m20s-01h02m24s.mp4",
+    "text_preview": "and Dr. Renie seconded."
+  },
+  {
+    "global_idx": 110,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 24,
+    "start": 3744.0,
+    "end": 3754.63,
+    "hms": "01h02m24s-01h02m35s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn24_global110_01h02m24s-01h02m35s.mp4",
+    "text_preview": "Do we have discussion from the committee? Okay. All those in No. Oh, I'm"
+  },
+  {
+    "global_idx": 111,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 7,
+    "start": 3754.64,
+    "end": 3760.39,
+    "hms": "01h02m35s-01h02m40s",
+    "file_name": "Speaker_10_Meeting_Chair_turn07_global111_01h02m35s-01h02m40s.mp4",
+    "text_preview": "okay. Okay. All those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 112,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 18,
+    "start": 3760.4,
+    "end": 3777.19,
+    "hms": "01h02m40s-01h02m57s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn18_global112_01h02m40s-01h02m57s.mp4",
+    "text_preview": "Opposed. No. [No.] Okay. So that a uh fails the recommend there will be no recommendation from the public service committee on that item at the next governing board meeting. Next item"
+  },
+  {
+    "global_idx": 113,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 4,
+    "start": 3777.2,
+    "end": 3786.55,
+    "hms": "01h02m57s-01h03m07s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn04_global113_01h02m57s-01h03m07s.mp4",
+    "text_preview": "number 18 ordinance second reading annexing to the city of Cheyenne Wyoming land west of Round Top Road and adjacent to HappyJack Road."
+  },
+  {
+    "global_idx": 114,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 19,
+    "start": 3786.56,
+    "end": 3788.63,
+    "hms": "01h03m07s-01h03m09s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn19_global114_01h03m07s-01h03m09s.mp4",
+    "text_preview": "Okay. staff report."
+  },
+  {
+    "global_idx": 115,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 29,
+    "start": 3788.64,
+    "end": 4343.11,
+    "hms": "01h03m09s-01h12m23s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn29_global115_01h03m09s-01h12m23s.mp4",
+    "text_preview": "And madam chair, if you just give me one second, I'll get my screen shared. Conor White, Planning and Development Department. So, the annexation before you, um, this is for roughly 1,259.91 acres of land that is west of "
+  },
+  {
+    "global_idx": 116,
+    "speaker": "Speaker_15_Tom_Galissmeer",
+    "speaker_turn": 1,
+    "start": 4343.12,
+    "end": 4608.23,
+    "hms": "01h12m23s-01h16m48s",
+    "file_name": "Speaker_15_Tom_Galissmeer_turn01_global116_01h12m23s-01h16m48s.mp4",
+    "text_preview": "Okay, questions for staff. representative? Mr. Emmens. and city council. Uh Brad Emmens, AVI agent for the uh applicant, which is William S. Revocable Trust. William S. Cox Revocable Trust. Um this is just wanted to conf"
+  },
+  {
+    "global_idx": 117,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 30,
+    "start": 4608.24,
+    "end": 4930.79,
+    "hms": "01h16m48s-01h22m11s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn30_global117_01h16m48s-01h22m11s.mp4",
+    "text_preview": "Good afternoon. Um, first off, thank you all everyone for the time and thanks everyone for coming out and uh appreciate all the effort that city staff has put into this as well. Um, so my name is Jack O'Neal. I'm from Da"
+  },
+  {
+    "global_idx": 118,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 25,
+    "start": 4930.8,
+    "end": 4932.87,
+    "hms": "01h22m11s-01h22m13s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn25_global118_01h22m11s-01h22m13s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 119,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 4932.88,
+    "end": 4935.91,
+    "hms": "01h22m13s-01h22m16s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn03_global119_01h22m13s-01h22m16s.mp4",
+    "text_preview": "Any other questions? Thank you."
+  },
+  {
+    "global_idx": 120,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 26,
+    "start": 4935.92,
+    "end": 4945.35,
+    "hms": "01h22m16s-01h22m25s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn26_global120_01h22m16s-01h22m25s.mp4",
+    "text_preview": "Thank you very much. Okay, let's open it up to public comment."
+  },
+  {
+    "global_idx": 121,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 31,
+    "start": 4947.12,
+    "end": 5324.47,
+    "hms": "01h22m27s-01h28m44s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn31_global121_01h22m27s-01h28m44s.mp4",
+    "text_preview": "Good afternoon, Madam Chair, council members. Uh Betsy Hail, I'm the CEO of Cheyenne Leads. Um just for edification of those online in the room, Cheyenne Leads is a 40-year-old economic development nonprofit. So, I do no"
+  },
+  {
+    "global_idx": 122,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 20,
+    "start": 5324.48,
+    "end": 5888.63,
+    "hms": "01h28m44s-01h38m09s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn20_global122_01h28m44s-01h38m09s.mp4",
+    "text_preview": "Thank you, M. Thank you. So I do want to say to the group this issue is not about data centers. This is about the the annexation. So please keep your comments to the issue that that the um resolution or the ordinance is "
+  },
+  {
+    "global_idx": 123,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 32,
+    "start": 5888.64,
+    "end": 6299.91,
+    "hms": "01h38m09s-01h45m00s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn32_global123_01h38m09s-01h45m00s.mp4",
+    "text_preview": "Thank you. I like where I am and that's quick and I have a bunch more Thank you. live in Rolling Hills and um I am asking the city of Cheyenne to please not annex this area. Um the sale of the property is determined on p"
+  },
+  {
+    "global_idx": 124,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 27,
+    "start": 6299.92,
+    "end": 6303.19,
+    "hms": "01h45m00s-01h45m03s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn27_global124_01h45m00s-01h45m03s.mp4",
+    "text_preview": "Mr. Galotus."
+  },
+  {
+    "global_idx": 125,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 33,
+    "start": 6303.2,
+    "end": 6623.51,
+    "hms": "01h45m03s-01h50m24s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn33_global125_01h45m03s-01h50m24s.mp4",
+    "text_preview": "Good afternoon, Sam Gallotus. Thank you for the opportunity. Um, for the record, um, Madame Chair, you know, mentioning data centers is the intended purpose of this annexation. So, I think it's a little unfair for not le"
+  },
+  {
+    "global_idx": 126,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 22,
+    "start": 6623.52,
+    "end": 6742.87,
+    "hms": "01h50m24s-01h52m23s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn22_global126_01h50m24s-01h52m23s.mp4",
+    "text_preview": "Um, thank you for your time. I hope that clarifies a few things. Sir, Johnson. I'm a resident of uh Laram County. And there's a few things that I'd like to bring to your knowledge. One is life safety. You say knife life "
+  },
+  {
+    "global_idx": 127,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 2,
+    "start": 6742.88,
+    "end": 6872.87,
+    "hms": "01h52m23s-01h54m33s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn02_global127_01h52m23s-01h54m33s.mp4",
+    "text_preview": "Thank you, sir. Any other public comments in the room, Mr. White? Michael White. Um, I'm a sixth generation member of uh, resident of Lurman County. I've lived in this county for almost eight decades. I say no to annexat"
+  },
+  {
+    "global_idx": 128,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 28,
+    "start": 6872.88,
+    "end": 6878.71,
+    "hms": "01h54m33s-01h54m39s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn28_global128_01h54m33s-01h54m39s.mp4",
+    "text_preview": "Thank you, Mr. White."
+  },
+  {
+    "global_idx": 129,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 34,
+    "start": 6881.28,
+    "end": 7270.95,
+    "hms": "01h54m41s-02h01m11s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn34_global129_01h54m41s-02h01m11s.mp4",
+    "text_preview": "Good afternoon, Madame Chairman, members of the committee. Um, I repres Gay Woodhouse. I represent Cox Farms. Yes, And wait a minute. Okay. All right. Um, I want to introduce this topic by saying that I think that my cli"
+  },
+  {
+    "global_idx": 130,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 21,
+    "start": 7270.96,
+    "end": 7325.03,
+    "hms": "02h01m11s-02h02m05s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn21_global130_02h01m11s-02h02m05s.mp4",
+    "text_preview": "Thank you. also be a different conversation if the property being annexed was being considered for some sort of large property ranchets. Um, one thing I'd like people to consider, I think rolling hills would consider Hap"
+  },
+  {
+    "global_idx": 131,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 35,
+    "start": 7325.04,
+    "end": 7536.15,
+    "hms": "02h02m05s-02h05m36s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn35_global131_02h02m05s-02h05m36s.mp4",
+    "text_preview": "Thank you, heavy on the mister. Madame chair, members of the uh city council, uh thank you for having this hearing. Uh first of all, in my entire lifetime, I never thought I'd ever see this happen. We're taking,240 acres"
+  },
+  {
+    "global_idx": 132,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 22,
+    "start": 7536.16,
+    "end": 7543.03,
+    "hms": "02h05m36s-02h05m43s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn22_global132_02h05m36s-02h05m43s.mp4",
+    "text_preview": "Okay. And I think we have some people online, correct?"
+  },
+  {
+    "global_idx": 133,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 7546.4,
+    "end": 7547.75,
+    "hms": "02h05m46s-02h05m48s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn03_global133_02h05m46s-02h05m48s.mp4",
+    "text_preview": "Can you hear me?"
+  },
+  {
+    "global_idx": 134,
+    "speaker": "Speaker_07_Charles_Miller",
+    "speaker_turn": 2,
+    "start": 7548.64,
+    "end": 7726.31,
+    "hms": "02h05m49s-02h08m46s",
+    "file_name": "Speaker_07_Charles_Miller_turn02_global134_02h05m49s-02h08m46s.mp4",
+    "text_preview": "Madame Chair, members of the committee, my name is Charles Miller. I'm speaking exclusively to items 18, 19, and 20 regarding the Cox Ranch annexation and business park resoning. Before I address the annexation itself, I"
+  },
+  {
+    "global_idx": 135,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 23,
+    "start": 7726.32,
+    "end": 7744.23,
+    "hms": "02h08m46s-02h09m04s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn23_global135_02h08m46s-02h09m04s.mp4",
+    "text_preview": "Thank you, Mr. Miller. [Thank you.] Um just a minute, ma'am. We have one other person online that's been waiting a really long time. yourself. Thank you. Can you hear me? My name is Reeba Eper."
+  },
+  {
+    "global_idx": 136,
+    "speaker": "Speaker_09_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 7744.24,
+    "end": 7745.75,
+    "hms": "02h09m04s-02h09m06s",
+    "file_name": "Speaker_09_Voice_Cluster_02_turn03_global136_02h09m04s-02h09m06s.mp4",
+    "text_preview": "Yes."
+  },
+  {
+    "global_idx": 137,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 24,
+    "start": 7745.76,
+    "end": 7954.87,
+    "hms": "02h09m06s-02h12m35s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn24_global137_02h09m06s-02h12m35s.mp4",
+    "text_preview": "Thank you. I'm an attorney and I've been friends with Beverly Cox and her family for a long time. My family leased that ranch for at least 10 years from when I was a teenager into my 20s. I've spent a lot of time there a"
+  },
+  {
+    "global_idx": 138,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 29,
+    "start": 7954.88,
+    "end": 7959.03,
+    "hms": "02h12m35s-02h12m39s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn29_global138_02h12m35s-02h12m39s.mp4",
+    "text_preview": "Thank you, Miss Kepler. Go ahead."
+  },
+  {
+    "global_idx": 139,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 36,
+    "start": 7959.04,
+    "end": 8037.75,
+    "hms": "02h12m39s-02h13m58s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn36_global139_02h12m39s-02h13m58s.mp4",
+    "text_preview": "K McAdams and through the chair, please. I'd like to address the issue of please don't annex I don't know who provided this, but we weren't allowed to talk about data centers. I don't know whose brochure, but I picked it"
+  },
+  {
+    "global_idx": 140,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 30,
+    "start": 8037.76,
+    "end": 8039.75,
+    "hms": "02h13m58s-02h14m00s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn30_global140_02h13m58s-02h14m00s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 141,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 8039.76,
+    "end": 8046.55,
+    "hms": "02h14m00s-02h14m07s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn04_global141_02h14m00s-02h14m07s.mp4",
+    "text_preview": "Hey, anybody? Yes, Mr. Kesler."
+  },
+  {
+    "global_idx": 142,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 37,
+    "start": 8048.32,
+    "end": 8084.55,
+    "hms": "02h14m08s-02h14m45s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn37_global142_02h14m08s-02h14m45s.mp4",
+    "text_preview": "That's right. Um, after hearing the testimony, um, I would encourage you to vote no on this annexation. This is a historic ranch. I think it was established about 1896 or 1897. And, uh, it it's not William Cox or Bill Co"
+  },
+  {
+    "global_idx": 143,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 31,
+    "start": 8084.56,
+    "end": 8124.63,
+    "hms": "02h14m45s-02h15m25s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn31_global143_02h14m45s-02h15m25s.mp4",
+    "text_preview": "Thank you, sir. Hills Estates. I'll just ask you to vote no on this annexation. Obviously, there's a lot of problems with it and uh that's all I got. Thank you. Thank you, sir. Anybody else online? Jennifer. yourself."
+  },
+  {
+    "global_idx": 144,
+    "speaker": "Speaker_16_Mandy_Shadic",
+    "speaker_turn": 1,
+    "start": 8124.64,
+    "end": 8252.55,
+    "hms": "02h15m25s-02h17m33s",
+    "file_name": "Speaker_16_Mandy_Shadic_turn01_global144_02h15m25s-02h17m33s.mp4",
+    "text_preview": "Hi, my name is Mandy Shadic. I'm out in Rolling Hills. Um, I'm asking you to vote no on annexation and my reasons here uh very much align with my neighbors. Obviously, the city doesn't have enough funds and they haven't "
+  },
+  {
+    "global_idx": 145,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 3,
+    "start": 8252.56,
+    "end": 8267.51,
+    "hms": "02h17m33s-02h17m48s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn03_global145_02h17m33s-02h17m48s.mp4",
+    "text_preview": "Thank you, Group. We are not affiliated with Morgan Stanley. Um I just want to clarify that we're a private company um with three partners."
+  },
+  {
+    "global_idx": 146,
+    "speaker": "Speaker_12_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 8267.52,
+    "end": 8268.31,
+    "hms": "02h17m48s-02h17m48s",
+    "file_name": "Speaker_12_Voice_Cluster_06_turn02_global146_02h17m48s-02h17m48s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 147,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 32,
+    "start": 8268.32,
+    "end": 8283.67,
+    "hms": "02h17m48s-02h18m04s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn32_global147_02h17m48s-02h18m04s.mp4",
+    "text_preview": "Thank you, sir. Okay. Anybody else?"
+  },
+  {
+    "global_idx": 148,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 4,
+    "start": 8286.08,
+    "end": 8339.83,
+    "hms": "02h18m06s-02h19m00s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn04_global148_02h18m06s-02h19m00s.mp4",
+    "text_preview": "I'm Jana Tolman. I don't live in the Rolling Hills area. I do live in the city of Cheyenne, but one of the things that all Wyoming knights appreciate is the landscape. And if you take that away, you pretty much take away"
+  },
+  {
+    "global_idx": 149,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 33,
+    "start": 8339.84,
+    "end": 8357.35,
+    "hms": "02h19m00s-02h19m17s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn33_global149_02h19m00s-02h19m17s.mp4",
+    "text_preview": "Thank you, ma'am. Anybody else? Okay, I'm going to close public comment then second?"
+  },
+  {
+    "global_idx": 150,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 23,
+    "start": 8359.44,
+    "end": 8367.11,
+    "hms": "02h19m19s-02h19m27s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn23_global150_02h19m19s-02h19m27s.mp4",
+    "text_preview": "we need to have a motion on the floor to discuss it. So, I'll move to approve on second."
+  },
+  {
+    "global_idx": 151,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 34,
+    "start": 8367.12,
+    "end": 8370.95,
+    "hms": "02h19m27s-02h19m31s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn34_global151_02h19m27s-02h19m31s.mp4",
+    "text_preview": "And do we have a second? Second."
+  },
+  {
+    "global_idx": 152,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 25,
+    "start": 8370.96,
+    "end": 8381.43,
+    "hms": "02h19m31s-02h19m41s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn25_global152_02h19m31s-02h19m41s.mp4",
+    "text_preview": "Okay. So, Dr. Renie moved and uh Councilman Layborn seconded. Um do we have any discussion from the committee?"
+  },
+  {
+    "global_idx": 153,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 35,
+    "start": 8381.44,
+    "end": 8414.15,
+    "hms": "02h19m41s-02h20m14s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn35_global153_02h19m41s-02h20m14s.mp4",
+    "text_preview": "Chairwoman Emmens, I do. [Go ahead, Dr. Al.] Um I just I have a few questions. One is uh we heard about environmental reports. I wasn't aware that those have even been ordered. Does anybody know if environmental reports "
+  },
+  {
+    "global_idx": 154,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 38,
+    "start": 8414.16,
+    "end": 8444.71,
+    "hms": "02h20m14s-02h20m45s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn38_global154_02h20m14s-02h20m45s.mp4",
+    "text_preview": "Thank you. And then my next question um chairwoman is is the my understanding was is I had told that a cell had been completed but I heard someone say that this was contingent upon um the approval for annexation. complet"
+  },
+  {
+    "global_idx": 155,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 5,
+    "start": 8444.72,
+    "end": 8446.23,
+    "hms": "02h20m45s-02h20m46s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn05_global155_02h20m45s-02h20m46s.mp4",
+    "text_preview": "The sale is not complete."
+  },
+  {
+    "global_idx": 156,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 36,
+    "start": 8446.24,
+    "end": 8449.35,
+    "hms": "02h20m46s-02h20m49s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn36_global156_02h20m46s-02h20m49s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 157,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 24,
+    "start": 8449.36,
+    "end": 8552.15,
+    "hms": "02h20m49s-02h22m32s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn24_global157_02h20m49s-02h22m32s.mp4",
+    "text_preview": "Thank you, Dr. Alrich. Any other questions? Okay, Dr. Renie. Yeah, Madam Chair, I I at least want to address the water portion of this um because there's been a lot of discussion of that. If if they're part of the if the"
+  },
+  {
+    "global_idx": 158,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 37,
+    "start": 8552.16,
+    "end": 8557.43,
+    "hms": "02h22m32s-02h22m37s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn37_global158_02h22m32s-02h22m37s.mp4",
+    "text_preview": "Okay. Other discussion from the committee, Mr. Leborn."
+  },
+  {
+    "global_idx": 159,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 25,
+    "start": 8557.44,
+    "end": 8965.27,
+    "hms": "02h22m37s-02h29m25s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn25_global159_02h22m37s-02h29m25s.mp4",
+    "text_preview": "Thank you, Madam Chairman. Um this is a lot of things have come up uh at this meeting that uh didn't come up at the public hearing at the last council meeting. key amongst them uh Madame Chairman is the indisputable fact"
+  },
+  {
+    "global_idx": 160,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 38,
+    "start": 8965.28,
+    "end": 8970.15,
+    "hms": "02h29m25s-02h29m30s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn38_global160_02h29m25s-02h29m30s.mp4",
+    "text_preview": "Dr. Aldridge. Re are you waiting for a second?"
+  },
+  {
+    "global_idx": 161,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 39,
+    "start": 8970.16,
+    "end": 8975.27,
+    "hms": "02h29m30s-02h29m35s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn39_global161_02h29m30s-02h29m35s.mp4",
+    "text_preview": "Um, no. I was waiting for your light because we already have a motion on the table."
+  },
+  {
+    "global_idx": 162,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 39,
+    "start": 8975.28,
+    "end": 8979.91,
+    "hms": "02h29m35s-02h29m40s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn39_global162_02h29m35s-02h29m40s.mp4",
+    "text_preview": "Yeah. You need a Yeah. So, you need a second."
+  },
+  {
+    "global_idx": 163,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 40,
+    "start": 8979.92,
+    "end": 9188.63,
+    "hms": "02h29m40s-02h33m09s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn40_global163_02h29m40s-02h33m09s.mp4",
+    "text_preview": "Do we have a second to do to uh Councilman Lebornne's me motion? Okay, that fails. Um um Chairwoman Amensments for you. The reason I didn't support that amendment was because I don't know that a two-eek postponement is g"
+  },
+  {
+    "global_idx": 164,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 26,
+    "start": 9189.92,
+    "end": 9252.23,
+    "hms": "02h33m10s-02h34m12s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn26_global164_02h33m10s-02h34m12s.mp4",
+    "text_preview": "thank you, Madam Chairwoman. I did when I was talking about water, I did want to add one more thing. if the city of Cheyenne is forced to deal with curtailment. First of all, we get 70% of our water I think close to that"
+  },
+  {
+    "global_idx": 165,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 8,
+    "start": 9252.24,
+    "end": 9323.19,
+    "hms": "02h34m12s-02h35m23s",
+    "file_name": "Speaker_10_Meeting_Chair_turn08_global165_02h34m12s-02h35m23s.mp4",
+    "text_preview": "Okay. And I just want to um def I want to explain the situation about the amendment and what or about the annexation and why I handled it the way I did. My job, which is not a fun job right now, is to keep us on track wi"
+  },
+  {
+    "global_idx": 166,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 40,
+    "start": 9323.2,
+    "end": 9326.95,
+    "hms": "02h35m23s-02h35m27s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn40_global166_02h35m23s-02h35m27s.mp4",
+    "text_preview": "I [and those opposed.] No."
+  },
+  {
+    "global_idx": 167,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 26,
+    "start": 9326.96,
+    "end": 9332.63,
+    "hms": "02h35m27s-02h35m33s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn26_global167_02h35m27s-02h35m33s.mp4",
+    "text_preview": "Okay. So the um"
+  },
+  {
+    "global_idx": 168,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 41,
+    "start": 9334.4,
+    "end": 9344.95,
+    "hms": "02h35m34s-02h35m45s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn41_global168_02h35m34s-02h35m45s.mp4",
+    "text_preview": "Madam chair, there was a substitute for this that would clean up names which was brought up at the public hearing. Does it matter since we just since it just failed?"
+  },
+  {
+    "global_idx": 169,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 27,
+    "start": 9344.96,
+    "end": 9360.47,
+    "hms": "02h35m45s-02h36m00s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn27_global169_02h35m45s-02h36m00s.mp4",
+    "text_preview": "There would it. Sorry, Madam Chair. Conor White, Planning and Development Department. I believe it would still be of best interest to at least approve the substitute because it does clean up the names in the ordinance."
+  },
+  {
+    "global_idx": 170,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 41,
+    "start": 9360.48,
+    "end": 9363.43,
+    "hms": "02h36m00s-02h36m03s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn41_global170_02h36m00s-02h36m03s.mp4",
+    "text_preview": "I told you this isn't fun."
+  },
+  {
+    "global_idx": 171,
+    "speaker": "Speaker_12_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 9363.44,
+    "end": 9364.79,
+    "hms": "02h36m03s-02h36m05s",
+    "file_name": "Speaker_12_Voice_Cluster_06_turn03_global171_02h36m03s-02h36m05s.mp4",
+    "text_preview": "And so how do we"
+  },
+  {
+    "global_idx": 172,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 42,
+    "start": 9364.8,
+    "end": 9369.99,
+    "hms": "02h36m05s-02h36m10s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn42_global172_02h36m05s-02h36m10s.mp4",
+    "text_preview": "I believe um at least we do have some people in here that would also probably appreciate that"
+  },
+  {
+    "global_idx": 173,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 28,
+    "start": 9370.0,
+    "end": 9380.95,
+    "hms": "02h36m10s-02h36m21s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn28_global173_02h36m10s-02h36m21s.mp4",
+    "text_preview": "the ordinance be cleaned up. Madam Chairwoman, I move to reconsider the vote on number 18. Can you do that as person who voted for it? You're the only one."
+  },
+  {
+    "global_idx": 174,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 42,
+    "start": 9380.96,
+    "end": 9388.87,
+    "hms": "02h36m21s-02h36m29s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn42_global174_02h36m21s-02h36m29s.mp4",
+    "text_preview": "Um, you're right. I Yes, it has to be someone that voted in the majority."
+  },
+  {
+    "global_idx": 175,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 43,
+    "start": 9389.28,
+    "end": 9390.63,
+    "hms": "02h36m29s-02h36m31s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn43_global175_02h36m29s-02h36m31s.mp4",
+    "text_preview": "Mr. Labour,"
+  },
+  {
+    "global_idx": 176,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 29,
+    "start": 9390.64,
+    "end": 9450.23,
+    "hms": "02h36m31s-02h37m30s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn29_global176_02h36m31s-02h37m30s.mp4",
+    "text_preview": "Mr. Madame Chairman, in the interest of um what I see here in the substitute, which is correcting and explaining some uh details here that don't really get to the heart of the matter, but um would help us proceed with uh"
+  },
+  {
+    "global_idx": 177,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 43,
+    "start": 9450.72,
+    "end": 9452.31,
+    "hms": "02h37m31s-02h37m32s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn43_global177_02h37m31s-02h37m32s.mp4",
+    "text_preview": "What? Jennifer,"
+  },
+  {
+    "global_idx": 178,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 9,
+    "start": 9453.04,
+    "end": 9460.07,
+    "hms": "02h37m33s-02h37m40s",
+    "file_name": "Speaker_10_Meeting_Chair_turn09_global178_02h37m33s-02h37m40s.mp4",
+    "text_preview": "We have a motion for reconsideration. I have Councilman Laybourne as making the motion and Dr. Aldridge is seconding. Is that correct?"
+  },
+  {
+    "global_idx": 179,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 44,
+    "start": 9461.52,
+    "end": 9464.47,
+    "hms": "02h37m42s-02h37m44s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn44_global179_02h37m42s-02h37m44s.mp4",
+    "text_preview": "Um would staff like to talk about what that"
+  },
+  {
+    "global_idx": 180,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 44,
+    "start": 9464.48,
+    "end": 9467.75,
+    "hms": "02h37m44s-02h37m48s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn44_global180_02h37m44s-02h37m48s.mp4",
+    "text_preview": "we need to vote to reconsider first."
+  },
+  {
+    "global_idx": 181,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 10,
+    "start": 9467.76,
+    "end": 9471.83,
+    "hms": "02h37m48s-02h37m52s",
+    "file_name": "Speaker_10_Meeting_Chair_turn10_global181_02h37m48s-02h37m52s.mp4",
+    "text_preview": "Okay. All those in favor of"
+  },
+  {
+    "global_idx": 182,
+    "speaker": "Speaker_12_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 9471.84,
+    "end": 9473.03,
+    "hms": "02h37m52s-02h37m53s",
+    "file_name": "Speaker_12_Voice_Cluster_06_turn04_global182_02h37m52s-02h37m53s.mp4",
+    "text_preview": "I'd like to make a comment first."
+  },
+  {
+    "global_idx": 183,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 45,
+    "start": 9473.04,
+    "end": 9485.27,
+    "hms": "02h37m53s-02h38m05s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn45_global183_02h37m53s-02h38m05s.mp4",
+    "text_preview": "Okay. I I am going to vote to reconsider this because I think that we do need to have an accurate um piece of legislation to go forward to Monday night. Um that should in no way be indicated that I would vote for this on"
+  },
+  {
+    "global_idx": 184,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 45,
+    "start": 9485.28,
+    "end": 9487.59,
+    "hms": "02h38m05s-02h38m08s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn45_global184_02h38m05s-02h38m08s.mp4",
+    "text_preview": "Got it."
+  },
+  {
+    "global_idx": 185,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 11,
+    "start": 9487.6,
+    "end": 9491.67,
+    "hms": "02h38m08s-02h38m12s",
+    "file_name": "Speaker_10_Meeting_Chair_turn11_global185_02h38m08s-02h38m12s.mp4",
+    "text_preview": "Okay. All those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 186,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 46,
+    "start": 9492.56,
+    "end": 9495.59,
+    "hms": "02h38m13s-02h38m16s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn46_global186_02h38m13s-02h38m16s.mp4",
+    "text_preview": "And those opposed."
+  },
+  {
+    "global_idx": 187,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 30,
+    "start": 9495.6,
+    "end": 9503.83,
+    "hms": "02h38m16s-02h38m24s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn30_global187_02h38m16s-02h38m24s.mp4",
+    "text_preview": "Okay. Madam Chairwoman, I would move to amend by substitute dated date, Connor. April 15th."
+  },
+  {
+    "global_idx": 188,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 47,
+    "start": 9503.84,
+    "end": 9511.59,
+    "hms": "02h38m24s-02h38m32s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn47_global188_02h38m24s-02h38m32s.mp4",
+    "text_preview": "Dated April 15th, 2026."
+  },
+  {
+    "global_idx": 189,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 27,
+    "start": 9513.36,
+    "end": 9520.15,
+    "hms": "02h38m33s-02h38m40s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn27_global189_02h38m33s-02h38m40s.mp4",
+    "text_preview": "Okay. Dr. Ring moved and um Councilman Leborn seconded"
+  },
+  {
+    "global_idx": 190,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 48,
+    "start": 9521.52,
+    "end": 9528.71,
+    "hms": "02h38m42s-02h38m49s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn48_global190_02h38m42s-02h38m49s.mp4",
+    "text_preview": "Yes. Okay. wait. Yes, they do."
+  },
+  {
+    "global_idx": 191,
+    "speaker": "Speaker_11_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 9528.72,
+    "end": 9531.19,
+    "hms": "02h38m49s-02h38m51s",
+    "file_name": "Speaker_11_Voice_Cluster_08_turn02_global191_02h38m49s-02h38m51s.mp4",
+    "text_preview": "They do. Yes. We're"
+  },
+  {
+    "global_idx": 192,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 49,
+    "start": 9531.2,
+    "end": 9533.59,
+    "hms": "02h38m51s-02h38m54s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn49_global192_02h38m51s-02h38m54s.mp4",
+    "text_preview": "on the substitute."
+  },
+  {
+    "global_idx": 193,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 31,
+    "start": 9533.6,
+    "end": 9536.31,
+    "hms": "02h38m54s-02h38m56s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn31_global193_02h38m54s-02h38m56s.mp4",
+    "text_preview": "Yep. Um, yes, that would be a good idea."
+  },
+  {
+    "global_idx": 194,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 28,
+    "start": 9536.32,
+    "end": 9539.03,
+    "hms": "02h38m56s-02h38m59s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn28_global194_02h38m56s-02h38m59s.mp4",
+    "text_preview": "Okay. Um, hang on, Mr. Miller."
+  },
+  {
+    "global_idx": 195,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 46,
+    "start": 9539.04,
+    "end": 9541.83,
+    "hms": "02h38m59s-02h39m02s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn46_global195_02h38m59s-02h39m02s.mp4",
+    "text_preview": "Would staff like to talk about what that includes, please?"
+  },
+  {
+    "global_idx": 196,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 6,
+    "start": 9541.84,
+    "end": 9543.83,
+    "hms": "02h39m02s-02h39m04s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn06_global196_02h39m02s-02h39m04s.mp4",
+    "text_preview": "Yes, Mr. White. Thank you."
+  },
+  {
+    "global_idx": 197,
+    "speaker": "Speaker_12_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 9543.84,
+    "end": 9545.11,
+    "hms": "02h39m04s-02h39m05s",
+    "file_name": "Speaker_12_Voice_Cluster_06_turn05_global197_02h39m04s-02h39m05s.mp4",
+    "text_preview": "What did I say?"
+  },
+  {
+    "global_idx": 198,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 47,
+    "start": 9545.12,
+    "end": 9637.67,
+    "hms": "02h39m05s-02h40m38s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn47_global198_02h39m05s-02h40m38s.mp4",
+    "text_preview": "Oh, sorry, Mr. White. Mr. White, Madame Chair, members of the committee, Conor Way, Planning Development Department. So, just for clarification for everybody in here, there was some errors within the original ordinance t"
+  },
+  {
+    "global_idx": 199,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 29,
+    "start": 9637.68,
+    "end": 9642.55,
+    "hms": "02h40m38s-02h40m43s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn29_global199_02h40m38s-02h40m43s.mp4",
+    "text_preview": "Okay. Are there questions for staff? Okay. Public comment"
+  },
+  {
+    "global_idx": 200,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 7,
+    "start": 9642.56,
+    "end": 9768.07,
+    "hms": "02h40m43s-02h42m48s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn07_global200_02h40m43s-02h42m48s.mp4",
+    "text_preview": "uh through you, Madam Chairman. Mike White. Um I guess I got a question of um was the substitute available available today to the public. And if it was, I'd like for it to be read into the record. Thank you. So, Madam Ch"
+  },
+  {
+    "global_idx": 201,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 50,
+    "start": 9768.08,
+    "end": 9785.67,
+    "hms": "02h42m48s-02h43m06s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn50_global201_02h42m48s-02h43m06s.mp4",
+    "text_preview": "Thank you. yourself. You hear me?"
+  },
+  {
+    "global_idx": 202,
+    "speaker": "Speaker_12_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 9788.16,
+    "end": 9789.35,
+    "hms": "02h43m08s-02h43m09s",
+    "file_name": "Speaker_12_Voice_Cluster_06_turn06_global202_02h43m08s-02h43m09s.mp4",
+    "text_preview": "We can hear you."
+  },
+  {
+    "global_idx": 203,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 48,
+    "start": 9789.36,
+    "end": 9871.75,
+    "hms": "02h43m09s-02h44m32s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn48_global203_02h43m09s-02h44m32s.mp4",
+    "text_preview": "Uh, madame chair, members of the committee, Charles Miller, I'm speaking to the substitute amendment for item 18. This substitute perfectly encapsulates the systemic problem with this entire annexation process. Staff is "
+  },
+  {
+    "global_idx": 204,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 30,
+    "start": 9871.76,
+    "end": 9883.67,
+    "hms": "02h44m32s-02h44m44s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn30_global204_02h44m32s-02h44m44s.mp4",
+    "text_preview": "Okay, any other public comments? Can I get a motion and a second on the substitution?"
+  },
+  {
+    "global_idx": 205,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 51,
+    "start": 9883.68,
+    "end": 9887.83,
+    "hms": "02h44m44s-02h44m48s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn51_global205_02h44m44s-02h44m48s.mp4",
+    "text_preview": "You have one. Oh, sorry."
+  },
+  {
+    "global_idx": 206,
+    "speaker": "Speaker_11_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 9887.84,
+    "end": 9888.71,
+    "hms": "02h44m48s-02h44m49s",
+    "file_name": "Speaker_11_Voice_Cluster_08_turn03_global206_02h44m48s-02h44m49s.mp4",
+    "text_preview": "It's been long."
+  },
+  {
+    "global_idx": 207,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 31,
+    "start": 9888.72,
+    "end": 9891.35,
+    "hms": "02h44m49s-02h44m51s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn31_global207_02h44m49s-02h44m51s.mp4",
+    "text_preview": "It has been long. Okay."
+  },
+  {
+    "global_idx": 208,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 32,
+    "start": 9891.36,
+    "end": 9916.63,
+    "hms": "02h44m51s-02h45m17s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn32_global208_02h44m51s-02h45m17s.mp4",
+    "text_preview": "Madam Chair, [yes.] I'd like to I do want to say first of all at the public hearing, I know the mayor had brought it up that some of the names were incorrect last week and that there were the changes need to be made. Um "
+  },
+  {
+    "global_idx": 209,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 49,
+    "start": 9916.64,
+    "end": 9918.79,
+    "hms": "02h45m17s-02h45m19s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn49_global209_02h45m17s-02h45m19s.mp4",
+    "text_preview": "Madam Chair? That is correct. So using"
+  },
+  {
+    "global_idx": 210,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 33,
+    "start": 9918.8,
+    "end": 9921.99,
+    "hms": "02h45m19s-02h45m22s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn33_global210_02h45m19s-02h45m22s.mp4",
+    "text_preview": "and how did we find out that those names were incorrect?"
+  },
+  {
+    "global_idx": 211,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 50,
+    "start": 9922.0,
+    "end": 9929.27,
+    "hms": "02h45m22s-02h45m29s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn50_global211_02h45m22s-02h45m29s.mp4",
+    "text_preview": "U Madam Chair, through you uh received an email um from the parties that found out that their names were on the documents."
+  },
+  {
+    "global_idx": 212,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 34,
+    "start": 9930.0,
+    "end": 9931.59,
+    "hms": "02h45m30s-02h45m32s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn34_global212_02h45m30s-02h45m32s.mp4",
+    "text_preview": "and asking for a correction."
+  },
+  {
+    "global_idx": 213,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 51,
+    "start": 9931.6,
+    "end": 9964.23,
+    "hms": "02h45m32s-02h46m04s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn51_global213_02h45m32s-02h46m04s.mp4",
+    "text_preview": "Correct. And once I had that and we were also given the deed of the actual transaction because we don't have that either or didn't have that at the time, I made all those corrections as quickly as I could and got that to"
+  },
+  {
+    "global_idx": 214,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 52,
+    "start": 9964.24,
+    "end": 9967.35,
+    "hms": "02h46m04s-02h46m07s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn52_global214_02h46m04s-02h46m07s.mp4",
+    "text_preview": "Okay. Any other discussion?"
+  },
+  {
+    "global_idx": 215,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 52,
+    "start": 9967.36,
+    "end": 9986.07,
+    "hms": "02h46m07s-02h46m26s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn52_global215_02h46m07s-02h46m26s.mp4",
+    "text_preview": "Chairwoman Emmens, I'm wondering if we might be able to We've been at this now for three hours almost. uh if we might be able to take a break and have some copies made um of the proposed substitute for the people in the "
+  },
+  {
+    "global_idx": 216,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 53,
+    "start": 9986.08,
+    "end": 9988.95,
+    "hms": "02h46m26s-02h46m29s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn53_global216_02h46m26s-02h46m29s.mp4",
+    "text_preview": "Jennifer, Jennifer, go ahead."
+  },
+  {
+    "global_idx": 217,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 53,
+    "start": 9988.96,
+    "end": 10024.71,
+    "hms": "02h46m29s-02h47m05s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn53_global217_02h46m29s-02h47m05s.mp4",
+    "text_preview": "Um I can try and madam chair through you. I can try to do that. My copier actually went down just when I was coming into this meeting. So I can certainly go try to uh make those copies. Um, could we send them will can we"
+  },
+  {
+    "global_idx": 218,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 32,
+    "start": 10024.72,
+    "end": 10042.47,
+    "hms": "02h47m05s-02h47m22s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn32_global218_02h47m05s-02h47m22s.mp4",
+    "text_preview": "This is only second reading. So, and I do think that's an important part point. This is second reading for this. This is not done today regardless of what we do. So"
+  },
+  {
+    "global_idx": 219,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 12,
+    "start": 10044.96,
+    "end": 10063.91,
+    "hms": "02h47m25s-02h47m44s",
+    "file_name": "Speaker_10_Meeting_Chair_turn12_global219_02h47m25s-02h47m44s.mp4",
+    "text_preview": "okay. I'm sorry. Okay. Any other discussion? Okay. All those in favor of the um substitution, please signify by saying I"
+  },
+  {
+    "global_idx": 220,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 33,
+    "start": 10064.4,
+    "end": 10094.55,
+    "hms": "02h47m44s-02h48m15s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn33_global220_02h47m44s-02h48m15s.mp4",
+    "text_preview": "opposed. Okay. So the um substitution passes. So now we go back to the reconsideration. Back to the main motion. Okay. So no more discussion, right? We're all good. Okay. every everyone that's in favor of the main motion"
+  },
+  {
+    "global_idx": 221,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 34,
+    "start": 10095.44,
+    "end": 10112.39,
+    "hms": "02h48m15s-02h48m32s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn34_global221_02h48m15s-02h48m32s.mp4",
+    "text_preview": "Okay. So, there will be no recommendation from the public service committee committee on this item at the next meeting of the governing body. And now we would like to take a break."
+  },
+  {
+    "global_idx": 222,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 54,
+    "start": 10201.92,
+    "end": 10760.71,
+    "hms": "02h50m02s-02h59m21s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn54_global222_02h50m02s-02h59m21s.mp4",
+    "text_preview": "over 200 obviously baby. I'm going to go home and tell reconvene. 19. amending the official zoning map of the city of Cheyenne, establishing the zoning classification of AG, Agricultural MP public for an annex to the cit"
+  },
+  {
+    "global_idx": 223,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 54,
+    "start": 10760.72,
+    "end": 10765.67,
+    "hms": "02h59m21s-02h59m26s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn54_global223_02h59m21s-02h59m26s.mp4",
+    "text_preview": "Madame Chairwoman, just to be clear, we do have a substitute on this item, too. So, just to be"
+  },
+  {
+    "global_idx": 224,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 55,
+    "start": 10765.68,
+    "end": 10769.43,
+    "hms": "02h59m26s-02h59m29s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn55_global224_02h59m26s-02h59m29s.mp4",
+    "text_preview": "Thank you. staff report."
+  },
+  {
+    "global_idx": 225,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 55,
+    "start": 10769.44,
+    "end": 10878.95,
+    "hms": "02h59m29s-03h01m19s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn55_global225_02h59m29s-03h01m19s.mp4",
+    "text_preview": "Madame Chair, members of the committee, Counter Way, Planning and Development Department. I was actually going to make note of that as well with my staff report. Um, I'll try to be brief because of the direction the vote"
+  },
+  {
+    "global_idx": 226,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 56,
+    "start": 10878.96,
+    "end": 10884.79,
+    "hms": "03h01m19s-03h01m25s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn56_global226_03h01m19s-03h01m25s.mp4",
+    "text_preview": "Motion to approve. Second."
+  },
+  {
+    "global_idx": 227,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 35,
+    "start": 10884.8,
+    "end": 10890.23,
+    "hms": "03h01m25s-03h01m30s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn35_global227_03h01m25s-03h01m30s.mp4",
+    "text_preview": "Okay, Dr. Renie moved to approve and um councelor Lebornne seconded."
+  },
+  {
+    "global_idx": 228,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 35,
+    "start": 10890.24,
+    "end": 10894.31,
+    "hms": "03h01m30s-03h01m34s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn35_global228_03h01m30s-03h01m34s.mp4",
+    "text_preview": "Chairwoman, I move to amend by substitute dated April 15th."
+  },
+  {
+    "global_idx": 229,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 36,
+    "start": 10894.32,
+    "end": 10900.47,
+    "hms": "03h01m34s-03h01m40s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn36_global229_03h01m34s-03h01m40s.mp4",
+    "text_preview": "Second. Okay. Dr. Renie moved and Dr. Aldrich seconded the uh substitution."
+  },
+  {
+    "global_idx": 230,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 57,
+    "start": 10900.48,
+    "end": 10969.43,
+    "hms": "03h01m40s-03h02m49s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn57_global230_03h01m40s-03h02m49s.mp4",
+    "text_preview": "Is that correct, Connor? April 15th. Okay. Do I have to go public? Okay. Is there any public comment on that on the uh substitution? public comment. Um any comment or any discussion from the committee? um I I'm seconded "
+  },
+  {
+    "global_idx": 231,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 37,
+    "start": 10969.44,
+    "end": 10980.15,
+    "hms": "03h02m49s-03h03m00s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn37_global231_03h02m49s-03h03m00s.mp4",
+    "text_preview": "By voting no. substitution please signify by saying I."
+  },
+  {
+    "global_idx": 232,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 13,
+    "start": 10981.2,
+    "end": 11001.19,
+    "hms": "03h03m01s-03h03m21s",
+    "file_name": "Speaker_10_Meeting_Chair_turn13_global232_03h03m01s-03h03m21s.mp4",
+    "text_preview": "Those opposed. So, the amendment passes. We're back on the main uh motion. Any discussion? all those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 233,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 38,
+    "start": 11002.48,
+    "end": 11034.87,
+    "hms": "03h03m22s-03h03m55s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn38_global233_03h03m22s-03h03m55s.mp4",
+    "text_preview": "All those opposed. So, the amendment or the um motion fails. There'll be no recommendation from the public service committee on this item at the next governing body. Next item amending the official zoning map of the city"
+  },
+  {
+    "global_idx": 234,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 56,
+    "start": 11034.88,
+    "end": 11213.51,
+    "hms": "03h03m55s-03h06m54s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn56_global234_03h03m55s-03h06m54s.mp4",
+    "text_preview": "Is our staff report? Madam Chair, committee again, Conor White, Planning and Development Department. I'll try to keep this one brief as well. I have a feeling I know what the vote's going to be. Um, but I do need to do t"
+  },
+  {
+    "global_idx": 235,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 14,
+    "start": 11213.52,
+    "end": 11215.59,
+    "hms": "03h06m54s-03h06m56s",
+    "file_name": "Speaker_10_Meeting_Chair_turn14_global235_03h06m54s-03h06m56s.mp4",
+    "text_preview": "Okay. Any questions for staff?"
+  },
+  {
+    "global_idx": 236,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 57,
+    "start": 11216.64,
+    "end": 11221.75,
+    "hms": "03h06m57s-03h07m02s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn57_global236_03h06m57s-03h07m02s.mp4",
+    "text_preview": "Dr. Aldridge, is there any substitute on this? I didn't see one, but I just wanted to make sure."
+  },
+  {
+    "global_idx": 237,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 36,
+    "start": 11221.76,
+    "end": 11248.07,
+    "hms": "03h07m02s-03h07m28s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn36_global237_03h07m02s-03h07m28s.mp4",
+    "text_preview": "Madam Chair, through you. No, there is no substitute on this. Uh the ordinance doesn't actually define it doesn't basically have the names of the ownership in there. Zoning is more tied to the land itself with the legal "
+  },
+  {
+    "global_idx": 238,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 58,
+    "start": 11248.56,
+    "end": 11278.79,
+    "hms": "03h07m29s-03h07m59s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn58_global238_03h07m29s-03h07m59s.mp4",
+    "text_preview": "Okay. Okay. Um, is there any public comment on number on this item? Evans, AVI, agent for the owner and applicant. Just wanted to let you know we're we still believe if if the city were to annex this property that BP wou"
+  },
+  {
+    "global_idx": 239,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 58,
+    "start": 11278.8,
+    "end": 11285.51,
+    "hms": "03h07m59s-03h08m06s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn58_global239_03h07m59s-03h08m06s.mp4",
+    "text_preview": "Thank you. Any questions for Mr. Emmens? Okay."
+  },
+  {
+    "global_idx": 240,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 59,
+    "start": 11294.4,
+    "end": 11297.03,
+    "hms": "03h08m14s-03h08m17s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn59_global240_03h08m14s-03h08m17s.mp4",
+    "text_preview": "I think I hit it."
+  },
+  {
+    "global_idx": 241,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 59,
+    "start": 11297.04,
+    "end": 11299.19,
+    "hms": "03h08m17s-03h08m19s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn59_global241_03h08m17s-03h08m19s.mp4",
+    "text_preview": "Mr. Miller, you should be able to unmute yourself."
+  },
+  {
+    "global_idx": 242,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 11299.2,
+    "end": 11300.39,
+    "hms": "03h08m19s-03h08m20s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn04_global242_03h08m19s-03h08m20s.mp4",
+    "text_preview": "Can you hear me?"
+  },
+  {
+    "global_idx": 243,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 60,
+    "start": 11301.28,
+    "end": 11400.23,
+    "hms": "03h08m21s-03h10m00s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn60_global243_03h08m21s-03h10m00s.mp4",
+    "text_preview": "Madam Chair, members of the committee, Charles Miller, I'm speaking to item 20. First, let the official record reflect that during the previous agenda item, the clerk explicitly stated aloud that my hand was raised for p"
+  },
+  {
+    "global_idx": 244,
+    "speaker": "Speaker_09_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 11400.24,
+    "end": 11400.95,
+    "hms": "03h10m00s-03h10m01s",
+    "file_name": "Speaker_09_Voice_Cluster_02_turn04_global244_03h10m00s-03h10m01s.mp4",
+    "text_preview": "Talking to you."
+  },
+  {
+    "global_idx": 245,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 60,
+    "start": 11400.96,
+    "end": 11409.83,
+    "hms": "03h10m01s-03h10m10s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn60_global245_03h10m01s-03h10m10s.mp4",
+    "text_preview": "Yeah. [Mr. Miller.] No. No. Okay. Lower your hand, please. Go ahead."
+  },
+  {
+    "global_idx": 246,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 37,
+    "start": 11409.84,
+    "end": 11419.27,
+    "hms": "03h10m10s-03h10m19s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn37_global246_03h10m10s-03h10m19s.mp4",
+    "text_preview": "Good afternoon, Madam Chair, members of the public service committee. Um, if you show up in person, uh, usually your opportunity to speak won't get squalled. Thank you."
+  },
+  {
+    "global_idx": 247,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 15,
+    "start": 11419.28,
+    "end": 11439.99,
+    "hms": "03h10m19s-03h10m40s",
+    "file_name": "Speaker_10_Meeting_Chair_turn15_global247_03h10m19s-03h10m40s.mp4",
+    "text_preview": "Thank you. Okay. Any other public comment? Okay. So, we have a second. We have a motion. We have second. We're ready to vote, right?"
+  },
+  {
+    "global_idx": 248,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 61,
+    "start": 11440.0,
+    "end": 11444.79,
+    "hms": "03h10m40s-03h10m45s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn61_global248_03h10m40s-03h10m45s.mp4",
+    "text_preview": "We did. Okay."
+  },
+  {
+    "global_idx": 249,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 16,
+    "start": 11444.8,
+    "end": 11448.07,
+    "hms": "03h10m45s-03h10m48s",
+    "file_name": "Speaker_10_Meeting_Chair_turn16_global249_03h10m45s-03h10m48s.mp4",
+    "text_preview": "Do we have a motion and a second?"
+  },
+  {
+    "global_idx": 250,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 62,
+    "start": 11448.08,
+    "end": 11474.95,
+    "hms": "03h10m48s-03h11m15s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn62_global250_03h10m48s-03h11m15s.mp4",
+    "text_preview": "Move to I don't even remember. Approve. It's an ordinance. approve by Dr. Renie. Is there a second? Okay, that uh motion fails for lack of a second."
+  },
+  {
+    "global_idx": 251,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 5,
+    "start": 11477.76,
+    "end": 11492.87,
+    "hms": "03h11m18s-03h11m33s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn05_global251_03h11m18s-03h11m33s.mp4",
+    "text_preview": "Number 24. Resolution authorizing the mayor and the city clerk to sign a final plat for Bison Apartment, City of Cheyenne, Larry County, Wyoming, north of West College Drive, east of Grand Harmony Boulevard, and west of "
+  },
+  {
+    "global_idx": 252,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 61,
+    "start": 11546.72,
+    "end": 11626.07,
+    "hms": "03h12m27s-03h13m46s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn61_global252_03h12m27s-03h13m46s.mp4",
+    "text_preview": "All right, Madame Chair, members of the committee, Morgan Dennis, Planning and Development. Um, this is an expedited plat for 1.88 88 acres located north of West College Drive, west of Waltershide Boulevard and east of G"
+  },
+  {
+    "global_idx": 253,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 39,
+    "start": 11626.08,
+    "end": 11630.47,
+    "hms": "03h13m46s-03h13m50s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn39_global253_03h13m46s-03h13m50s.mp4",
+    "text_preview": "Are there questions for Morgan? Councilman Leborn."
+  },
+  {
+    "global_idx": 254,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 38,
+    "start": 11630.48,
+    "end": 11636.79,
+    "hms": "03h13m50s-03h13m57s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn38_global254_03h13m50s-03h13m57s.mp4",
+    "text_preview": "Excuse me. Um Madam Chair, um did you say that these were forplexes?"
+  },
+  {
+    "global_idx": 255,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 63,
+    "start": 11636.8,
+    "end": 11650.55,
+    "hms": "03h13m57s-03h14m11s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn63_global255_03h13m57s-03h14m11s.mp4",
+    "text_preview": "Uh yes, Madam Chair through you. Yes. Um, second floor than the first floor."
+  },
+  {
+    "global_idx": 256,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 39,
+    "start": 11650.56,
+    "end": 11653.35,
+    "hms": "03h14m11s-03h14m13s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn39_global256_03h14m11s-03h14m13s.mp4",
+    "text_preview": "So, is that the case here where"
+  },
+  {
+    "global_idx": 257,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 62,
+    "start": 11653.36,
+    "end": 11656.63,
+    "hms": "03h14m13s-03h14m17s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn62_global257_03h14m13s-03h14m17s.mp4",
+    "text_preview": "um the applicant is here to speak to that if"
+  },
+  {
+    "global_idx": 258,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 11656.64,
+    "end": 11658.39,
+    "hms": "03h14m17s-03h14m18s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn05_global258_03h14m17s-03h14m18s.mp4",
+    "text_preview": "going to get an answer"
+  },
+  {
+    "global_idx": 259,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 8,
+    "start": 11658.4,
+    "end": 11742.15,
+    "hms": "03h14m18s-03h15m42s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn08_global259_03h14m18s-03h15m42s.mp4",
+    "text_preview": "that answer. Is there any other questions for Morgan while we have her up here? Okay, good. We have the developer speak, please. agent for trigger. So let me address Pete's question. These are forplexes, but it's an indi"
+  },
+  {
+    "global_idx": 260,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 40,
+    "start": 11746.64,
+    "end": 11760.15,
+    "hms": "03h15m47s-03h16m00s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn40_global260_03h15m47s-03h16m00s.mp4",
+    "text_preview": "So, looking at the map, we Sorry, Madam Chairwoman. Through you to Mr. Sers. Um we have the eight units all divided but then the parking lot is common area is that"
+  },
+  {
+    "global_idx": 261,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 9,
+    "start": 11760.16,
+    "end": 11793.75,
+    "hms": "03h16m00s-03h16m34s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn09_global261_03h16m00s-03h16m34s.mp4",
+    "text_preview": "madam chair through you to m Dr. Randy so on that particular piece it is only just the surrounding for the building itself and the staircase everything else including the green space and the multiple easements as you see"
+  },
+  {
+    "global_idx": 262,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 64,
+    "start": 11793.76,
+    "end": 11796.39,
+    "hms": "03h16m34s-03h16m36s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn64_global262_03h16m34s-03h16m36s.mp4",
+    "text_preview": "Okay. Thank you, Madam Chairwoman."
+  },
+  {
+    "global_idx": 263,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 40,
+    "start": 11796.4,
+    "end": 11830.95,
+    "hms": "03h16m36s-03h17m11s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn40_global263_03h16m36s-03h17m11s.mp4",
+    "text_preview": "Thank you, Mr. Sers. Okay. Is there any public comment either in person or online on this item? and a second? I would so move to approve. [Adopt.] Dr. Ren, Dr. Aldridge move to adopt. And um Councilman Leborn seconded. I"
+  },
+  {
+    "global_idx": 264,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 41,
+    "start": 11831.6,
+    "end": 11843.67,
+    "hms": "03h17m12s-03h17m24s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn41_global264_03h17m12s-03h17m24s.mp4",
+    "text_preview": "And those opposed. service committee will be to approve at the next meeting of the governing body. Next item"
+  },
+  {
+    "global_idx": 265,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 6,
+    "start": 11843.68,
+    "end": 11858.95,
+    "hms": "03h17m24s-03h17m39s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn06_global265_03h17m24s-03h17m39s.mp4",
+    "text_preview": "number 25 resolution authorizing the mayor and the city clerk to sign a final plot for O'Neal Edge City of Cheyenne Larmy County Wyoming located southwest of the intersection of West Fifth Street and O'Neal Avenue."
+  },
+  {
+    "global_idx": 266,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 63,
+    "start": 11858.96,
+    "end": 11935.19,
+    "hms": "03h17m39s-03h18m55s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn63_global266_03h17m39s-03h18m55s.mp4",
+    "text_preview": "Staff report please. Madame Chair, members of the committee, Morgan Dennis, Planning and Development. This is another expedited plat but for 0.3 acres located southwest of the intersection of West Fifth and O'Neal Avenue"
+  },
+  {
+    "global_idx": 267,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 42,
+    "start": 11935.2,
+    "end": 11938.15,
+    "hms": "03h18m55s-03h18m58s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn42_global267_03h18m55s-03h18m58s.mp4",
+    "text_preview": "Any questions for Morgan? Dr. Renie,"
+  },
+  {
+    "global_idx": 268,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 65,
+    "start": 11938.16,
+    "end": 11940.79,
+    "hms": "03h18m58s-03h19m01s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn65_global268_03h18m58s-03h19m01s.mp4",
+    "text_preview": "pardon me."
+  },
+  {
+    "global_idx": 269,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 64,
+    "start": 11940.8,
+    "end": 12009.19,
+    "hms": "03h19m01s-03h20m09s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn64_global269_03h19m01s-03h20m09s.mp4",
+    "text_preview": "Oh, okay. Okay. Is there a developer? service committee, this is officially the longest public service committee I've been in for sure. Um, yeah, glad we could share it together. Brandon Swain, I'm in W three. Uh, this p"
+  },
+  {
+    "global_idx": 270,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 43,
+    "start": 12009.2,
+    "end": 12013.43,
+    "hms": "03h20m09s-03h20m13s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn43_global270_03h20m09s-03h20m13s.mp4",
+    "text_preview": "Okay. Any questions for Mr. Swain?"
+  },
+  {
+    "global_idx": 271,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 65,
+    "start": 12013.44,
+    "end": 12107.43,
+    "hms": "03h20m13s-03h21m47s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn65_global271_03h20m13s-03h21m47s.mp4",
+    "text_preview": "Dr. Aldridge. Uh, Chairwoman Emmens. Brandon, are these similar to what you did over by Kerry? Uh, so the Kerry cottages are going to be two stories, 1,200 ft\u00b2, three bed, three bath, onecar garage. Um, these units are t"
+  },
+  {
+    "global_idx": 272,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 66,
+    "start": 12107.44,
+    "end": 12113.91,
+    "hms": "03h21m47s-03h21m54s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn66_global272_03h21m47s-03h21m54s.mp4",
+    "text_preview": "Thank you. Any other public comment?"
+  },
+  {
+    "global_idx": 273,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 44,
+    "start": 12113.92,
+    "end": 12117.43,
+    "hms": "03h21m54s-03h21m57s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn44_global273_03h21m54s-03h21m57s.mp4",
+    "text_preview": "Okay. Hearing none. Seeing none."
+  },
+  {
+    "global_idx": 274,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 17,
+    "start": 12118.56,
+    "end": 12123.19,
+    "hms": "03h21m59s-03h22m03s",
+    "file_name": "Speaker_10_Meeting_Chair_turn17_global274_03h21m59s-03h22m03s.mp4",
+    "text_preview": "Okay. We have a motion from Dr. Renie and a second from Dr. Aldridge."
+  },
+  {
+    "global_idx": 275,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 66,
+    "start": 12123.2,
+    "end": 12129.03,
+    "hms": "03h22m03s-03h22m09s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn66_global275_03h22m03s-03h22m09s.mp4",
+    "text_preview": "Madam Chairwoman, can I just be sure that we include the condition in the motion? I'm sorry."
+  },
+  {
+    "global_idx": 276,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 67,
+    "start": 12129.04,
+    "end": 12144.87,
+    "hms": "03h22m09s-03h22m25s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn67_global276_03h22m09s-03h22m25s.mp4",
+    "text_preview": "No. With condition A, the requirement for the easement [thank you for catching that.] Second that addition is a friendly amendment."
+  },
+  {
+    "global_idx": 277,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 18,
+    "start": 12144.88,
+    "end": 12151.27,
+    "hms": "03h22m25s-03h22m31s",
+    "file_name": "Speaker_10_Meeting_Chair_turn18_global277_03h22m25s-03h22m31s.mp4",
+    "text_preview": "Okay, any other discussion? Okay, all those in favor please signify by saying I"
+  },
+  {
+    "global_idx": 278,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 45,
+    "start": 12151.76,
+    "end": 12165.35,
+    "hms": "03h22m32s-03h22m45s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn45_global278_03h22m32s-03h22m45s.mp4",
+    "text_preview": "and opposed. Uh there will I'm sorry the recommendation from the public service committee will be to adopt at the next governing B body"
+  },
+  {
+    "global_idx": 279,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 7,
+    "start": 12165.36,
+    "end": 12185.67,
+    "hms": "03h22m45s-03h23m06s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn07_global279_03h22m45s-03h23m06s.mp4",
+    "text_preview": "number 27 resolution overruling the planning commission's disapproval of an amendment to the future land use map of plan Cheyenne changing the land use designation from mixeduse residential to mixeduse employment for pro"
+  },
+  {
+    "global_idx": 280,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 67,
+    "start": 12186.96,
+    "end": 12296.15,
+    "hms": "03h23m07s-03h24m56s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn67_global280_03h23m07s-03h24m56s.mp4",
+    "text_preview": "Madam chair, members of the committee, um 5 years ago when this meeting started, I talked about an item that was um regarding a zone change for land located near Southwest Drive and I 80 and the BNSF railroad. Um this pr"
+  },
+  {
+    "global_idx": 281,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 41,
+    "start": 12298.88,
+    "end": 12312.39,
+    "hms": "03h24m59s-03h25m12s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn41_global281_03h24m59s-03h25m12s.mp4",
+    "text_preview": "Madam Chairwoman, [yes.] I have a question for Mr. Lloyd. If we were not to if we voted to not overrule planning commission then do we even look at the next item on the agenda?"
+  },
+  {
+    "global_idx": 282,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 68,
+    "start": 12312.4,
+    "end": 12450.63,
+    "hms": "03h25m12s-03h27m31s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn68_global282_03h25m12s-03h27m31s.mp4",
+    "text_preview": "Uh it's on your agenda madam chair through it's on your agenda. So I'd assume you'd have to vote that one down as well. Um I would highly recommend you use the same vote on this one as on the next item whichever your cho"
+  },
+  {
+    "global_idx": 283,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 42,
+    "start": 12451.76,
+    "end": 12475.27,
+    "hms": "03h27m32s-03h27m55s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn42_global283_03h27m32s-03h27m55s.mp4",
+    "text_preview": "Madam Chairwoman, um through Mr. Lloyd, can help me um refresh my memory with the mixeduse employment. What does How does that differ from the LI? I mean, we discussed this earlier and it was surrounded by light industri"
+  },
+  {
+    "global_idx": 284,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 69,
+    "start": 12475.28,
+    "end": 12646.95,
+    "hms": "03h27m55s-03h30m47s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn69_global284_03h27m55s-03h30m47s.mp4",
+    "text_preview": "Okay. So, Miss Madam Chair, I'll I'll step back a moment. We've got two different levels um that we work with in when it comes to land use. One is the plan level. This is what we think will happen in the future for the a"
+  },
+  {
+    "global_idx": 285,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 43,
+    "start": 12646.96,
+    "end": 12681.99,
+    "hms": "03h30m47s-03h31m22s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn43_global285_03h30m47s-03h31m22s.mp4",
+    "text_preview": "Madam Chairwoman. [Do I need more?] That yes, that did answer my question up to a point. As I said, we discussed this earlier and it seemed like it was surrounded by light industrial. So changing um the zone or seemed to"
+  },
+  {
+    "global_idx": 286,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 70,
+    "start": 12682.0,
+    "end": 12694.23,
+    "hms": "03h31m22s-03h31m34s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn70_global286_03h31m22s-03h31m34s.mp4",
+    "text_preview": "madam chair through you the staff's recommendation is to leave it unchanged. Um, but that's I mean we're talking about a nearly 50/50. Staff went back and forth on this, but ultimately our recommendation is leave it unch"
+  },
+  {
+    "global_idx": 287,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 44,
+    "start": 12694.24,
+    "end": 12708.23,
+    "hms": "03h31m34s-03h31m48s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn44_global287_03h31m34s-03h31m48s.mp4",
+    "text_preview": "So the staff, Madam Chairwoman, so the slight majority sentiment of the staff is that it still has potential for res residential and mixeduse residential development."
+  },
+  {
+    "global_idx": 288,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 71,
+    "start": 12708.24,
+    "end": 12752.39,
+    "hms": "03h31m48s-03h32m32s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn71_global288_03h31m48s-03h32m32s.mp4",
+    "text_preview": "Madam Chair, that's fair. um looking at how much development we're having in the region, large acre parcels possibly becoming more data center-l like the community needs places to have residential. There's already reside"
+  },
+  {
+    "global_idx": 289,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 45,
+    "start": 12752.4,
+    "end": 12788.07,
+    "hms": "03h32m32s-03h33m08s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn45_global289_03h32m32s-03h33m08s.mp4",
+    "text_preview": "So, Madam Chairman, my last question is first of all, I want to congratulate you, Seth, because in all my 27 plus years, I don't ever remember having to overrule the planning commission. So there's always something new c"
+  },
+  {
+    "global_idx": 290,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 72,
+    "start": 12788.08,
+    "end": 12792.07,
+    "hms": "03h33m08s-03h33m12s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn72_global290_03h33m08s-03h33m12s.mp4",
+    "text_preview": "Madam chair that is correct. If you want for this area"
+  },
+  {
+    "global_idx": 291,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 46,
+    "start": 12792.08,
+    "end": 12799.67,
+    "hms": "03h33m12s-03h33m20s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn46_global291_03h33m12s-03h33m20s.mp4",
+    "text_preview": "vote no on the next two items. Just wanted to make sure that it's kind we're kind of doing a double negative and I wanted to make sure I had it"
+  },
+  {
+    "global_idx": 292,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 68,
+    "start": 12800.16,
+    "end": 12803.27,
+    "hms": "03h33m20s-03h33m23s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn68_global292_03h33m20s-03h33m23s.mp4",
+    "text_preview": "straight. All right. Thank you,"
+  },
+  {
+    "global_idx": 293,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 73,
+    "start": 12803.28,
+    "end": 12855.75,
+    "hms": "03h33m23s-03h34m16s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn73_global293_03h33m23s-03h34m16s.mp4",
+    "text_preview": "Dr. Aldridge. Chairwoman Emmens. Um I can see why your committee and by the planning commission is torn on this. Um I mean we have the animal shelter on the west side of Southwest. I've noticed lately just within the las"
+  },
+  {
+    "global_idx": 294,
+    "speaker": "Speaker_05_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 12855.76,
+    "end": 12858.07,
+    "hms": "03h34m16s-03h34m18s",
+    "file_name": "Speaker_05_Voice_Cluster_09_turn05_global294_03h34m16s-03h34m18s.mp4",
+    "text_preview": "yes. A yes vote. Okay."
+  },
+  {
+    "global_idx": 295,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 74,
+    "start": 12858.08,
+    "end": 12916.63,
+    "hms": "03h34m18s-03h35m17s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn74_global295_03h34m18s-03h35m17s.mp4",
+    "text_preview": "Lord. Okay. So yikes. Um because I think most of those residences there have been I mean I think a lot of people are going into that light industrial arena and a lot of the residential areas are being sold out. Um I'm gu"
+  },
+  {
+    "global_idx": 296,
+    "speaker": "Speaker_14_Voice_Cluster_10",
+    "speaker_turn": 10,
+    "start": 12916.64,
+    "end": 13026.95,
+    "hms": "03h35m17s-03h37m07s",
+    "file_name": "Speaker_14_Voice_Cluster_10_turn10_global296_03h35m17s-03h37m07s.mp4",
+    "text_preview": "Super glad I'm not the Okay. Um Mr. Sers? agent for True Grit. Dr. Aldridge, you were gonna have to do CPR there for a second just just as you started that before I even got to speak. I was a little nervous there, but go"
+  },
+  {
+    "global_idx": 297,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 46,
+    "start": 13026.96,
+    "end": 13036.95,
+    "hms": "03h37m07s-03h37m17s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn46_global297_03h37m07s-03h37m17s.mp4",
+    "text_preview": "Any questions for Mr. Ser. Okay. Any other public comment? I saw Mr. Miller's hand raised."
+  },
+  {
+    "global_idx": 298,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 13038.88,
+    "end": 13040.15,
+    "hms": "03h37m19s-03h37m20s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn06_global298_03h37m19s-03h37m20s.mp4",
+    "text_preview": "Can you hear me?"
+  },
+  {
+    "global_idx": 299,
+    "speaker": "Speaker_07_Charles_Miller",
+    "speaker_turn": 3,
+    "start": 13041.2,
+    "end": 13135.83,
+    "hms": "03h37m21s-03h38m56s",
+    "file_name": "Speaker_07_Charles_Miller_turn03_global299_03h37m21s-03h38m56s.mp4",
+    "text_preview": "madam chair, members of the committee, my name is Charles Miller. I'll keep this brief as I have no desire to add another five years to Mr. Lloyd's timeline. Speaking to items 27 and 28. Staff just admitted on the record"
+  },
+  {
+    "global_idx": 300,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 69,
+    "start": 13135.84,
+    "end": 13140.63,
+    "hms": "03h38m56s-03h39m01s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn69_global300_03h38m56s-03h39m01s.mp4",
+    "text_preview": "Thank you, Mr. Miller."
+  },
+  {
+    "global_idx": 301,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 47,
+    "start": 13142.72,
+    "end": 13185.83,
+    "hms": "03h39m03s-03h39m46s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn47_global301_03h39m03s-03h39m46s.mp4",
+    "text_preview": "Thank you, Madam Chairman. Think about it. I um for Mr. Lloyd is the difference involved because in the past when there's been a recommendation from the planning commission we've been told just that that it is a recommen"
+  },
+  {
+    "global_idx": 302,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 75,
+    "start": 13185.84,
+    "end": 13237.51,
+    "hms": "03h39m46s-03h40m38s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn75_global302_03h39m46s-03h40m38s.mp4",
+    "text_preview": "Mr. Chair, uh sorry, Madam Chair, through you too, Dr. Renie. Um the planning commission require per state statute, planning commission requires four yes votes to approve an item. Um it has to have a majority of the comm"
+  },
+  {
+    "global_idx": 303,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 48,
+    "start": 13237.52,
+    "end": 13265.19,
+    "hms": "03h40m38s-03h41m05s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn48_global303_03h40m38s-03h41m05s.mp4",
+    "text_preview": "That's why I want to know what the difference was because there's so many times we've been an applicant will not get the recommendation they wanted in planning commission and decided to go through city council anyway. An"
+  },
+  {
+    "global_idx": 304,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 47,
+    "start": 13265.2,
+    "end": 13269.11,
+    "hms": "03h41m05s-03h41m09s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn47_global304_03h41m05s-03h41m09s.mp4",
+    "text_preview": "Okay. Uh, any other public comment?"
+  },
+  {
+    "global_idx": 305,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 76,
+    "start": 13269.12,
+    "end": 13270.95,
+    "hms": "03h41m09s-03h41m11s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn76_global305_03h41m09s-03h41m11s.mp4",
+    "text_preview": "Okay. Can I get a motion and a second?"
+  },
+  {
+    "global_idx": 306,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 70,
+    "start": 13270.96,
+    "end": 13273.43,
+    "hms": "03h41m11s-03h41m13s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn70_global306_03h41m11s-03h41m13s.mp4",
+    "text_preview": "I would move to approve."
+  },
+  {
+    "global_idx": 307,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 48,
+    "start": 13273.44,
+    "end": 13275.35,
+    "hms": "03h41m13s-03h41m15s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn48_global307_03h41m13s-03h41m15s.mp4",
+    "text_preview": "Okay. I have a motion to approve."
+  },
+  {
+    "global_idx": 308,
+    "speaker": "Speaker_11_Voice_Cluster_08",
+    "speaker_turn": 4,
+    "start": 13275.36,
+    "end": 13277.83,
+    "hms": "03h41m15s-03h41m18s",
+    "file_name": "Speaker_11_Voice_Cluster_08_turn04_global308_03h41m15s-03h41m18s.mp4",
+    "text_preview": "Second. It's a because it's a resolution."
+  },
+  {
+    "global_idx": 309,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 49,
+    "start": 13279.12,
+    "end": 13324.47,
+    "hms": "03h41m19s-03h42m04s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn49_global309_03h41m19s-03h42m04s.mp4",
+    "text_preview": "And a second from Dr. Renie. Um, discussion. Madame Chairman, I think I'm going to support the resolution. I mean, early on I although I understand um the department's maybe slight preference that this should stay reside"
+  },
+  {
+    "global_idx": 310,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 49,
+    "start": 13324.48,
+    "end": 13325.75,
+    "hms": "03h42m04s-03h42m06s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn49_global310_03h42m04s-03h42m06s.mp4",
+    "text_preview": "Okay. Dr. Aldridge."
+  },
+  {
+    "global_idx": 311,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 77,
+    "start": 13325.76,
+    "end": 13326.95,
+    "hms": "03h42m06s-03h42m07s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn77_global311_03h42m06s-03h42m07s.mp4",
+    "text_preview": "Oh, I'm just waiting to vote."
+  },
+  {
+    "global_idx": 312,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 19,
+    "start": 13326.96,
+    "end": 13331.83,
+    "hms": "03h42m07s-03h42m12s",
+    "file_name": "Speaker_10_Meeting_Chair_turn19_global312_03h42m07s-03h42m12s.mp4",
+    "text_preview": "Okay. Um, all those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 313,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 71,
+    "start": 13332.4,
+    "end": 13335.43,
+    "hms": "03h42m12s-03h42m15s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn71_global313_03h42m12s-03h42m15s.mp4",
+    "text_preview": "And opposed."
+  },
+  {
+    "global_idx": 314,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 50,
+    "start": 13335.44,
+    "end": 13342.55,
+    "hms": "03h42m15s-03h42m23s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn50_global314_03h42m15s-03h42m23s.mp4",
+    "text_preview": "Okay. The recommendation from the public service committee will be to adopt at the next meeting of the governing body."
+  },
+  {
+    "global_idx": 315,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 8,
+    "start": 13342.56,
+    "end": 13357.03,
+    "hms": "03h42m23s-03h42m37s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn08_global315_03h42m23s-03h42m37s.mp4",
+    "text_preview": "Number 20. Resolution amending the future land use map of plan Cheyenne, changing the land use designation from mixeduse residential to mixeduse employment for property generally located south of I80 and east of Southwes"
+  },
+  {
+    "global_idx": 316,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 72,
+    "start": 13357.04,
+    "end": 13359.99,
+    "hms": "03h42m37s-03h42m40s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn72_global316_03h42m37s-03h42m40s.mp4",
+    "text_preview": "There's staff report."
+  },
+  {
+    "global_idx": 317,
+    "speaker": "Speaker_03_Voice_Cluster_04",
+    "speaker_turn": 78,
+    "start": 13360.0,
+    "end": 13361.03,
+    "hms": "03h42m40s-03h42m41s",
+    "file_name": "Speaker_03_Voice_Cluster_04_turn78_global317_03h42m40s-03h42m41s.mp4",
+    "text_preview": "Go ahead, Seth. M"
+  },
+  {
+    "global_idx": 318,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 51,
+    "start": 13361.04,
+    "end": 13383.59,
+    "hms": "03h42m41s-03h43m04s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn51_global318_03h42m41s-03h43m04s.mp4",
+    "text_preview": "madam chair, this is Seth with the planning development department. I pretty much already gave the report on this item with the last item just for clarity as to what you were voting on with the last item. So I have no fu"
+  },
+  {
+    "global_idx": 319,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 73,
+    "start": 13386.08,
+    "end": 13389.11,
+    "hms": "03h43m06s-03h43m09s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn73_global319_03h43m06s-03h43m09s.mp4",
+    "text_preview": "She would move to adopt."
+  },
+  {
+    "global_idx": 320,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 52,
+    "start": 13389.12,
+    "end": 13396.79,
+    "hms": "03h43m09s-03h43m17s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn52_global320_03h43m09s-03h43m17s.mp4",
+    "text_preview": "Dr. um Aldridge moved to adopt. Dr. Renie seconded. Any discussion from the committee?"
+  },
+  {
+    "global_idx": 321,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 20,
+    "start": 13396.8,
+    "end": 13400.71,
+    "hms": "03h43m17s-03h43m21s",
+    "file_name": "Speaker_10_Meeting_Chair_turn20_global321_03h43m17s-03h43m21s.mp4",
+    "text_preview": "Hearing none. All those in favor, please signify by saying I. I"
+  },
+  {
+    "global_idx": 322,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 53,
+    "start": 13400.72,
+    "end": 13411.27,
+    "hms": "03h43m21s-03h43m31s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn53_global322_03h43m21s-03h43m31s.mp4",
+    "text_preview": "and those opposed. Um the recommendation from the public service committee will be to adopt at the next meeting of the governing body."
+  },
+  {
+    "global_idx": 323,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 9,
+    "start": 13411.28,
+    "end": 13425.27,
+    "hms": "03h43m31s-03h43m45s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn09_global323_03h43m31s-03h43m45s.mp4",
+    "text_preview": "Number 29 resolution authorizing the mayor and the city clerk to sign a final plat for dry Dry Creek Vista City of Cheyenne, Larie County, Wyoming, east of North College Drive and north of Rock Spring Street. Staff repor"
+  },
+  {
+    "global_idx": 324,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 21,
+    "start": 13425.28,
+    "end": 13575.83,
+    "hms": "03h43m45s-03h46m16s",
+    "file_name": "Speaker_10_Meeting_Chair_turn21_global324_03h43m45s-03h46m16s.mp4",
+    "text_preview": "Chair, members of committee, Connor White, Planning Development Department. I decided to switch where I was sitting. I'm gonna stand at the podium this time. The plat before you, um, you'll probably recognize it, uh, bec"
+  },
+  {
+    "global_idx": 325,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 74,
+    "start": 13577.68,
+    "end": 13585.03,
+    "hms": "03h46m18s-03h46m25s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn74_global325_03h46m18s-03h46m25s.mp4",
+    "text_preview": "move to adopt with the recommendation with the condition. Sorry."
+  },
+  {
+    "global_idx": 326,
+    "speaker": "Speaker_10_Meeting_Chair",
+    "speaker_turn": 22,
+    "start": 13585.04,
+    "end": 13598.31,
+    "hms": "03h46m25s-03h46m38s",
+    "file_name": "Speaker_10_Meeting_Chair_turn22_global326_03h46m25s-03h46m38s.mp4",
+    "text_preview": "Dr. Al Dr. Aldridge moved and Dr. Renie seconded. Um any discussion from the committee? Hearing none. All those in favor, please signify by saying I. I."
+  },
+  {
+    "global_idx": 327,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 75,
+    "start": 13598.32,
+    "end": 13607.24,
+    "hms": "03h46m38s-03h46m47s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn75_global327_03h46m38s-03h46m47s.mp4",
+    "text_preview": "Those opposed. And with that, it concludes our meeting."
+  }
+]
