@@ -1,0 +1,92 @@
+{
+  "identifier": "cochwy-Public_Services_Committee_-_04-06-26",
+  "title": "Public Services Committee - 04-06-26",
+  "date": "2026-04-06",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-04-06-_-_04-06-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-04-06-_-_04-06-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Public_Services_Committee_-_04-06-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Public_Services_Committee_-_04-06-26/Public_Services_Committee_-_04-06-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 18,
+      "size_bytes": 32836740,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_01_Voice_Cluster_01_18_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_04",
+      "clips_count": 4,
+      "size_bytes": 2864453,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_02_Voice_Cluster_04_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Meeting_Chair",
+      "clips_count": 9,
+      "size_bytes": 16482228,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_03_Meeting_Chair_09_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_02",
+      "clips_count": 16,
+      "size_bytes": 74485853,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_05_Voice_Cluster_02_16_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_06",
+      "clips_count": 25,
+      "size_bytes": 201240187,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_06_Voice_Cluster_06_25_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_03",
+      "clips_count": 15,
+      "size_bytes": 61039640,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_07_Voice_Cluster_03_15_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_07",
+      "clips_count": 3,
+      "size_bytes": 1762550,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_08_Voice_Cluster_07_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 2912366,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_09_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_09",
+      "clips_count": 1,
+      "size_bytes": 1169481,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_10_Voice_Cluster_09_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_10",
+      "clips_count": 1,
+      "size_bytes": 828075,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_11_Voice_Cluster_10_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_12_Voice_Cluster_08",
+      "clips_count": 2,
+      "size_bytes": 1248109,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-04-06-_-_04-06-26/Speaker_12_Voice_Cluster_08_02_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 735.839,
+      "hms": "00h12m16s",
+      "summary": "And those opposed. Okay. Number 17, ordinance, second reading, amending section 13.20.050, general prohibitions of section 13.20.070, local limits of chapter 13.20, 20 wastewater treatment and disposal of the code of the city of Cheyenne, Wyoming to revise local discharge limits "
+    },
+    {
+      "start": 1145.76,
+      "hms": "00h19m06s",
+      "summary": "Number 18, ordinance, second reading, amending section 2.76.040, 040 designation of downtown development district of chapter 2.76 downtown development authority of title 2 administration and personnel of the municipal code of the city of Cheyenne Wyoming to expand the downtown de"
+    }
+  ],
+  "turns_count": 95
+}
