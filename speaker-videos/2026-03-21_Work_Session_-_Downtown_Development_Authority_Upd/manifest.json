@@ -1,0 +1,52 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 61.2,
+    "end": 88.31,
+    "hms": "00h01m01s-00h01m28s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h01m01s-00h01m28s.mp4",
+    "text_preview": "city council work session. Today we're going to hear from the downtown development authority. As is typical with these meetings, there will be no questions from the public. Uh I did talk with Sophia ahead of time and she"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 88.32,
+    "end": 1637.75,
+    "hms": "00h01m28s-00h27m18s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn01_global002_00h01m28s-00h27m18s.mp4",
+    "text_preview": "All right. Good afternoon everyone. My name is Sophia Maize. I'm the executive director of the Cheyenne Downtown Development Authority and I'm here today to um talk about that. Um I want to open by first addressing the u"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 1637.76,
+    "end": 1641.43,
+    "hms": "00h27m18s-00h27m21s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global003_00h27m18s-00h27m21s.mp4",
+    "text_preview": "Questions from the council? Dr. Evans."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 1641.44,
+    "end": 2519.19,
+    "hms": "00h27m21s-00h41m59s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn02_global004_00h27m21s-00h41m59s.mp4",
+    "text_preview": "Thank you, Mr. President. I don't have a question, but I have a comment. Is that okay? Um, a couple of things I just wanted to ask about. The first, well, I guess that is a question. Um, with the business toolkit, you sa"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 2519.2,
+    "end": 2571.88,
+    "hms": "00h41m59s-00h42m52s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global005_00h41m59s-00h42m52s.mp4",
+    "text_preview": "Thank you, Councilman. Further questions? Um, Jennifer, do we have Councilman White on board? Jennifer, uh, Councilman White, does he have any questions? I'm sorry, he did not join us. He let me know he wasn't going to m"
+  }
+]
