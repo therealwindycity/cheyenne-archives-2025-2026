@@ -1,0 +1,63 @@
+{
+  "identifier": "cochwy-Finance_Committee_03-17-26",
+  "title": "Finance Committee 03-17-26",
+  "date": "2026-03-17",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-03-17-ee_03-17-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-03-17-ee_03-17-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Finance_Committee_03-17-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Finance_Committee_03-17-26/Finance_Committee_03-17-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 13,
+      "size_bytes": 161032585,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-17-ee_03-17-26/Speaker_01_Voice_Cluster_01_13_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 12,
+      "size_bytes": 23371127,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-17-ee_03-17-26/Speaker_02_Voice_Cluster_02_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_03",
+      "clips_count": 6,
+      "size_bytes": 6100422,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-17-ee_03-17-26/Speaker_03_Voice_Cluster_03_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Meeting_Chair",
+      "clips_count": 3,
+      "size_bytes": 3898062,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-17-ee_03-17-26/Speaker_04_Meeting_Chair_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 1939489,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-17-ee_03-17-26/Speaker_06_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Adele_Bartell",
+      "clips_count": 1,
+      "size_bytes": 5384878,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-17-ee_03-17-26/Speaker_07_Adele_Bartell_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_06",
+      "clips_count": 1,
+      "size_bytes": 741160,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-17-ee_03-17-26/Speaker_08_Voice_Cluster_06_01_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 926.079,
+      "hms": "00h15m26s",
+      "summary": "Number 23. Resolution authorizing the city of Cheyenne to approve and submit the Wyoming Division of Victim Services funding application for fiscal years 2027 and 2028."
+    }
+  ],
+  "turns_count": 37
+}
