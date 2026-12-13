@@ -1,0 +1,27 @@
+{
+  "identifier": "cochwy-Work_Session_-_Downtown_Development_Authority_Updates_-_03-20-26",
+  "title": "Work Session - Downtown Development Authority Updates - 03-20-26",
+  "date": "2026-03-21",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-03-21-_-_03-20-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-03-21-_-_03-20-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Work_Session_-_Downtown_Development_Authority_Updates_-_03-20-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Work_Session_-_Downtown_Development_Authority_Updates_-_03-20-26/Work_Session_-_Downtown_Development_Authority_Updates_-_03-20-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 3,
+      "size_bytes": 9616969,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-21-_-_03-20-26/Speaker_01_Voice_Cluster_01_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 2,
+      "size_bytes": 186641809,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-21-_-_03-20-26/Speaker_02_Voice_Cluster_02_02_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 5
+}
