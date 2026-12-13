@@ -1518,6 +1518,19 @@
       "speakers": 11,
       "clips": 95,
       "status": "published"
+    },
+    "cochwy-City_Council_Special_Meeting_-_Fire_Negotiations_-_03-23-26": {
+      "identifier": "cochwy-City_Council_Special_Meeting_-_Fire_Negotiations_-_03-23-26",
+      "date": "2026-03-24",
+      "title": "City Council & Special Meeting - Fire Negotiations - 03-23-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-03-24-_-_03-23-26",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-03-24-_-_03-23-26",
+      "index_path": "speaker-videos/2026-03-24_City_Council_Special_Meeting_-_Fire_Negotiations_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-03-24_City_Council_Special_Meeting_-_Fire_Negotiations_/episode.json",
+      "speakers": 10,
+      "clips": 121,
+      "status": "published"
     }
   }
 }
