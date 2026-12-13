@@ -1,0 +1,45 @@
+{
+  "identifier": "cochwy-Special_Meeting_-_Fire_Negotiations_-_03-17-26",
+  "title": "Special Meeting - Fire Negotiations - 03-17-26",
+  "date": "2026-03-18",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-03-18-_-_03-17-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-03-18-_-_03-17-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Special_Meeting_-_Fire_Negotiations_-_03-17-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Special_Meeting_-_Fire_Negotiations_-_03-17-26/Special_Meeting_-_Fire_Negotiations_-_03-17-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 3,
+      "size_bytes": 5053552,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-18-_-_03-17-26/Speaker_01_Voice_Cluster_01_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_03",
+      "clips_count": 8,
+      "size_bytes": 40822105,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-18-_-_03-17-26/Speaker_02_Voice_Cluster_03_08_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_04",
+      "clips_count": 5,
+      "size_bytes": 75234871,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-18-_-_03-17-26/Speaker_03_Voice_Cluster_04_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_02",
+      "clips_count": 2,
+      "size_bytes": 11073613,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-18-_-_03-17-26/Speaker_04_Voice_Cluster_02_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_05",
+      "clips_count": 2,
+      "size_bytes": 7598865,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-03-18-_-_03-17-26/Speaker_05_Voice_Cluster_05_02_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 20
+}
