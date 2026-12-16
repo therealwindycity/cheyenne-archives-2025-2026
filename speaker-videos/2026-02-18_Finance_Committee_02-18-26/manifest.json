@@ -1,0 +1,622 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 35.28,
+    "end": 64.31,
+    "hms": "00h00m35s-00h01m04s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn01_global001_00h00m35s-00h01m04s.mp4",
+    "text_preview": "Welcome to the February 18th Finance Committee meeting. I'd like to call the meeting to order. If you're in public, please mute your cell phones. When making public comment online, use the raised hand function. in person"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 64.32,
+    "end": 76.39,
+    "hms": "00h01m04s-00h01m16s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn01_global002_00h01m04s-00h01m16s.mp4",
+    "text_preview": "Number 19 C, professional services agreement between the city of Cheyenne and TDSI for professional design services for repurposing of the historic pump house from general fund reserves."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 77.36,
+    "end": 357.75,
+    "hms": "00h01m17s-00h05m58s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn01_global003_00h01m17s-00h05m58s.mp4",
+    "text_preview": "Mr. Chair Jason Sanchez, Community Wreck and Events. Uh before you and for your consideration is a contract between the city and TDSI for design of the historic pump house. Um I want to give a little bit of history on ho"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 357.76,
+    "end": 362.39,
+    "hms": "00h05m58s-00h06m02s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn02_global004_00h05m58s-00h06m02s.mp4",
+    "text_preview": "Any comments or questions from the committee to the director?"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 363.44,
+    "end": 383.51,
+    "hms": "00h06m03s-00h06m24s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn02_global005_00h06m03s-00h06m24s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Um so the 198,000 um would come out of the 300 that's left. Is that correct? Or in addition to Mr. Chair through you? It would be out of the balance the $300,000 that was originally allotted."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 383.52,
+    "end": 387.67,
+    "hms": "00h06m24s-00h06m28s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn01_global006_00h06m24s-00h06m28s.mp4",
+    "text_preview": "Councilman White, do you have any comments or questions?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 387.68,
+    "end": 843.19,
+    "hms": "00h06m28s-00h14m03s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn03_global007_00h06m28s-00h14m03s.mp4",
+    "text_preview": "Uh just one uh question. Uh Mr. Chair, thank you through you. Jason, with the uh new agreement and I in reading through it, is the uh is this revised um agreement going to contain something uh with regard for access in a"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 2,
+    "start": 843.2,
+    "end": 874.39,
+    "hms": "00h14m03s-00h14m34s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn02_global008_00h14m03s-00h14m34s.mp4",
+    "text_preview": "Any further public comment in the room? How about online? approve the um contract uh with uh the city and um TDSI uh in the amount of what?"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_06_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 874.4,
+    "end": 875.43,
+    "hms": "00h14m34s-00h14m35s",
+    "file_name": "Speaker_06_Voice_Cluster_05_turn01_global009_00h14m34s-00h14m35s.mp4",
+    "text_preview": "Not to exceed"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_07_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 875.44,
+    "end": 889.59,
+    "hms": "00h14m35s-00h14m50s",
+    "file_name": "Speaker_07_Voice_Cluster_02_turn01_global010_00h14m35s-00h14m50s.mp4",
+    "text_preview": "not to exceed Oh, I I apologize. not to exceed uh $198,93."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 3,
+    "start": 890.96,
+    "end": 912.39,
+    "hms": "00h14m51s-00h15m12s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn03_global011_00h14m51s-00h15m12s.mp4",
+    "text_preview": "It's been moved by Councilman Wolf, seconded by Councilman White. Any further discussion? do you want to go move the substitute?"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 914.08,
+    "end": 921.67,
+    "hms": "00h15m14s-00h15m22s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn04_global012_00h15m14s-00h15m22s.mp4",
+    "text_preview": "Well, Mr. Chairman, I guess there's a a question is whether this is really a substitute. It is it is"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 921.68,
+    "end": 931.51,
+    "hms": "00h15m22s-00h15m32s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn01_global013_00h15m22s-00h15m32s.mp4",
+    "text_preview": "Mr. Chairman, it's a substitute because the original document was posted with the original contract. So, we are subbing out that contract at that point."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 931.52,
+    "end": 955.03,
+    "hms": "00h15m32s-00h15m55s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn05_global014_00h15m32s-00h15m55s.mp4",
+    "text_preview": "All right. Well, Mr. Chairman, I would move to adopt uh as a substitute. We're not actually changing the language of the contract itself, but we are changing the scope of work that is uh an attachment to the contract. 20"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 4,
+    "start": 955.04,
+    "end": 975.11,
+    "hms": "00h15m55s-00h16m15s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn04_global015_00h15m55s-00h16m15s.mp4",
+    "text_preview": "Correct. Okay. Can I get a second? [Second.] It's been moved by Councilman Wolf and seconded by Councilman White. Uh any comments or on the substitute from the committee?"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 976.72,
+    "end": 1243.11,
+    "hms": "00h16m17s-00h20m43s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn06_global016_00h16m17s-00h20m43s.mp4",
+    "text_preview": "Um I I just need some clarification. Um so the dollar amount is the same as what we had on the previous um [that message.] Okay. So dollar amount hasn't changed, but this is what's changed. the scope of service. Is that "
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 1244.32,
+    "end": 1354.47,
+    "hms": "00h20m44s-00h22m34s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn07_global017_00h20m44s-00h22m34s.mp4",
+    "text_preview": "Thank you, Mr. Chair. So I maybe this isn't even my thing to worry about, but it's my day to worry apparently. So is this does this pass our lawyers muster as far as a contract or is this what we're going to use to then "
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_09_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 1355.12,
+    "end": 1356.63,
+    "hms": "00h22m35s-00h22m37s",
+    "file_name": "Speaker_09_Voice_Cluster_08_turn01_global018_00h22m35s-00h22m37s.mp4",
+    "text_preview": "Okay, Dr. Evans."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 1356.64,
+    "end": 1525.99,
+    "hms": "00h22m37s-00h25m26s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn08_global019_00h22m37s-00h25m26s.mp4",
+    "text_preview": "Thank you. So I guess I just I I don't have an issue with the intent by any means. I just want to make sure that we do it legally so that we don't end up back here talking about the same thing again. So, I guess as long "
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 5,
+    "start": 1526.0,
+    "end": 1561.75,
+    "hms": "00h25m26s-00h26m02s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn05_global020_00h25m26s-00h26m02s.mp4",
+    "text_preview": "Okay. Um let's go to public comment on the substitute. the substitute, please say I. I post. No. [No.] No. The substitute is failed. We're back on the main motion. Any further comments or questions? motion, please say I."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 1562.24,
+    "end": 1572.47,
+    "hms": "00h26m02s-00h26m12s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn03_global021_00h26m02s-00h26m12s.mp4",
+    "text_preview": "I. committee will be to approve at the next meeting of the governing body. Madam clerk, next item."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 1572.48,
+    "end": 1636.95,
+    "hms": "00h26m12s-00h27m17s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn09_global022_00h26m12s-00h27m17s.mp4",
+    "text_preview": "19D. Utility easement agreement between the city corporation for grant of perpetual perpetual rideaway and temporary easement for underground fiber lines revenue to the city. [Staff report.] Uh chair, members of the fina"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_09_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 1636.96,
+    "end": 1640.79,
+    "hms": "00h27m17s-00h27m21s",
+    "file_name": "Speaker_09_Voice_Cluster_08_turn02_global023_00h27m17s-00h27m21s.mp4",
+    "text_preview": "Comments or questions from the committee to the staff. Dr. Emmens."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 10,
+    "start": 1640.8,
+    "end": 1683.19,
+    "hms": "00h27m21s-00h28m03s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn10_global024_00h27m21s-00h28m03s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Is there a downside to this Emmens, I don't believe so. We've given a lot of easements along this corridor um for different purposes. We always make sure that the depths are right so that if we do d"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 1683.2,
+    "end": 1686.31,
+    "hms": "00h28m03s-00h28m06s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn01_global025_00h28m03s-00h28m06s.mp4",
+    "text_preview": "I do not, Mr. Chair."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 6,
+    "start": 1686.32,
+    "end": 1690.95,
+    "hms": "00h28m06s-00h28m11s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn06_global026_00h28m06s-00h28m11s.mp4",
+    "text_preview": "We go to the public comment."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 11,
+    "start": 1692.88,
+    "end": 1807.75,
+    "hms": "00h28m13s-00h30m08s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn11_global027_00h28m13s-00h30m08s.mp4",
+    "text_preview": "chairman, council members, Brad Amens, AVI agent for Microsoft on this. A couple things I would point out for uh councilman councilwoman Dr. Emmens. Um we did uh align this at a 90 degree exact at a 90 degree angle to li"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 7,
+    "start": 1807.76,
+    "end": 1824.71,
+    "hms": "00h30m08s-00h30m25s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn07_global028_00h30m08s-00h30m25s.mp4",
+    "text_preview": "Yes. seconded by Councilman Wolf. Any further comments or discussions? Ready to vote. All in favor signify by saying I. [I.] I."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 4,
+    "start": 1824.72,
+    "end": 1832.31,
+    "hms": "00h30m25s-00h30m32s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn04_global029_00h30m25s-00h30m32s.mp4",
+    "text_preview": "Opposed? Seeing none, the recommendation of the finance committee will be to approve at the next meeting of the governing body. Next item,"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 1832.32,
+    "end": 1849.75,
+    "hms": "00h30m32s-00h30m50s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn02_global030_00h30m32s-00h30m50s.mp4",
+    "text_preview": "number 20 C, contract modification number three to contract number 7977 between the city of Cheyenne and Simon Contractors for the public works improvements project from the 2019 to 2022 optional 1% sales tax fund, fleet"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 12,
+    "start": 1849.76,
+    "end": 1885.27,
+    "hms": "00h30m50s-00h31m25s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn12_global031_00h30m50s-00h31m25s.mp4",
+    "text_preview": "Staff report. Adele Adele Bartell, public works staff engineer. Um, for this contract modification, we are requesting $266,4649 some additional concrete repairs due to concrete failure in areas over the last three years "
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_11_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 1885.28,
+    "end": 1889.11,
+    "hms": "00h31m25s-00h31m29s",
+    "file_name": "Speaker_11_Voice_Cluster_01_turn01_global032_00h31m25s-00h31m29s.mp4",
+    "text_preview": "do we know why the contra or the concrete has failed?"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 13,
+    "start": 1889.12,
+    "end": 1945.27,
+    "hms": "00h31m29s-00h32m25s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn13_global033_00h31m29s-00h32m25s.mp4",
+    "text_preview": "Uh, Mr. Chair, through you. Um, it's just very old concrete and it was in good condition when we started the project and as of now it's starting to crumble. Um, an example would be like the sidewalk over here to the buil"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 5,
+    "start": 1946.8,
+    "end": 1957.19,
+    "hms": "00h32m27s-00h32m37s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn05_global034_00h32m27s-00h32m37s.mp4",
+    "text_preview": "It's been moved by Councilman Wolf, seconded by Councilman White. Any further comments or discussions? Seeing none, ready for a vote. All in favor say I."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 6,
+    "start": 1958.8,
+    "end": 1970.95,
+    "hms": "00h32m39s-00h32m51s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn06_global035_00h32m39s-00h32m51s.mp4",
+    "text_preview": "Any opposed? recommendation of the finance committee will be to approve at the next meeting of the governing body. Next item"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 1970.96,
+    "end": 1989.03,
+    "hms": "00h32m51s-00h33m09s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn03_global036_00h32m51s-00h33m09s.mp4",
+    "text_preview": "number 20D contract modification number one to contract number 7821 between the city of Sh and United Way of Larry County to provide funding to community agencies and monitor performance for community pro programs from t"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 8,
+    "start": 1989.04,
+    "end": 1998.47,
+    "hms": "00h33m09s-00h33m18s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn08_global037_00h33m09s-00h33m18s.mp4",
+    "text_preview": "Staff report your microphone. Ma'am, your microphone needs Thank you. [better now.] Yes."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 14,
+    "start": 1998.48,
+    "end": 2055.03,
+    "hms": "00h33m18s-00h34m15s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn14_global038_00h33m18s-00h34m15s.mp4",
+    "text_preview": "Okay, Mr. Chair. Um, this is just a contract mod to our existing uh contract 7821 with United Way. Um, we're replacing the old exhibit with a new exhibit which basically revises the allocation of the funding um to the no"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 2055.04,
+    "end": 2058.39,
+    "hms": "00h34m15s-00h34m18s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn02_global039_00h34m15s-00h34m18s.mp4",
+    "text_preview": "Mr. Chairman, I move to approve."
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 9,
+    "start": 2058.4,
+    "end": 2069.75,
+    "hms": "00h34m18s-00h34m30s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn09_global040_00h34m18s-00h34m30s.mp4",
+    "text_preview": "Second. It's been moved by Dr. Edmonds, seconded by Councilman White. Any further comments or discussions? Ready for vote. All in favor say I."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 2070.08,
+    "end": 2071.83,
+    "hms": "00h34m30s-00h34m32s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn03_global041_00h34m30s-00h34m32s.mp4",
+    "text_preview": "I."
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_12_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 2071.84,
+    "end": 2080.23,
+    "hms": "00h34m32s-00h34m40s",
+    "file_name": "Speaker_12_Meeting_Chair_turn01_global042_00h34m32s-00h34m40s.mp4",
+    "text_preview": "Post. No. Seeing none, the recommendation of the finance committee will be to approve at the next meeting of the governing body. Next item, please."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_02_Meeting_Clerk",
+    "speaker_turn": 4,
+    "start": 2080.24,
+    "end": 2100.31,
+    "hms": "00h34m40s-00h35m00s",
+    "file_name": "Speaker_02_Meeting_Clerk_turn04_global043_00h34m40s-00h35m00s.mp4",
+    "text_preview": "Number 21D. consideration of bid number S-9-26 for an agreement between the city of and Aztec Construction Company Incorporated for the Kowanas Park Trail and Constructed Wetlands Project from the 2017 specific purpose t"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 15,
+    "start": 2101.6,
+    "end": 2173.11,
+    "hms": "00h35m02s-00h36m13s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn15_global044_00h35m02s-00h36m13s.mp4",
+    "text_preview": "uh chair through you Jean Shrednik Parks and Greenway Planner. Um, we are finally getting to the point where we have bid out our Kanis project, our Quanis Park project. We've been working on this for a long time. Um, try"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 10,
+    "start": 2173.12,
+    "end": 2196.23,
+    "hms": "00h36m13s-00h36m36s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn10_global045_00h36m13s-00h36m36s.mp4",
+    "text_preview": "Comments or questions from the committee to staff Will there be some interpretive signing there for um people that are using those trails about dogs being kept on leash?"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 16,
+    "start": 2196.24,
+    "end": 2352.71,
+    "hms": "00h36m36s-00h39m13s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn16_global046_00h36m36s-00h39m13s.mp4",
+    "text_preview": "Um we do have um educational signage that we're going to put up along the trails. Um those are specific to riparian areas and native wildlife and that kind of thing. Um, I think that we might really have to do something "
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 7,
+    "start": 2353.52,
+    "end": 2364.79,
+    "hms": "00h39m14s-00h39m25s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn07_global047_00h39m14s-00h39m25s.mp4",
+    "text_preview": "It's been moved by Councilman Wolf, seconded by Dr. Emmens. Any further comments or questions? Seeing none, we're ready to vote. All in favor say I."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 11,
+    "start": 2365.2,
+    "end": 2366.55,
+    "hms": "00h39m25s-00h39m27s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn11_global048_00h39m25s-00h39m27s.mp4",
+    "text_preview": "I."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_12_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 2366.56,
+    "end": 2379.19,
+    "hms": "00h39m27s-00h39m39s",
+    "file_name": "Speaker_12_Meeting_Chair_turn02_global049_00h39m27s-00h39m39s.mp4",
+    "text_preview": "Opposed? No. And that's uh unanimous. Uh the recommendation of the finance committee will be to approve at the next meeting of the governing body. Next item, please."
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 17,
+    "start": 2379.2,
+    "end": 2525.99,
+    "hms": "00h39m39s-00h42m06s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn17_global050_00h39m39s-00h42m06s.mp4",
+    "text_preview": "21E. Consideration of bid number E-8-26 for furnishing one new 52K GVWR truck with trash loader and dump body for the forestry division from one-time state distribution funds staff report. Mr. Chair, Jason Sanchez, commu"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 12,
+    "start": 2526.96,
+    "end": 2529.03,
+    "hms": "00h42m07s-00h42m09s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn12_global051_00h42m07s-00h42m09s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 8,
+    "start": 2529.04,
+    "end": 2539.19,
+    "hms": "00h42m09s-00h42m19s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn08_global052_00h42m09s-00h42m19s.mp4",
+    "text_preview": "It's been moved by Dr. Emman, seconded by Councilman White. Any further comments or questions? Seeing none, can I get a vote? All in favor say I."
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_12_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 2539.2,
+    "end": 2572.39,
+    "hms": "00h42m19s-00h42m52s",
+    "file_name": "Speaker_12_Meeting_Chair_turn03_global053_00h42m19s-00h42m52s.mp4",
+    "text_preview": "I. No. See, and there's it's unanimous. The recommendation of the finance committee will be to approve at the next meeting of the governing body. Next item, please. Number 21F, consideration of bid number E-12-26 for fur"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 18,
+    "start": 2572.4,
+    "end": 2617.91,
+    "hms": "00h42m52s-00h43m38s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn18_global054_00h42m52s-00h43m38s.mp4",
+    "text_preview": "staff report. Good afternoon chairman and committee members Craig Laoy works. This is for our street and alley division. When we use this recycling vacuum, high-pressure water jet to do all the storm sewers and we also u"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 13,
+    "start": 2617.92,
+    "end": 2635.11,
+    "hms": "00h43m38s-00h43m55s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn13_global055_00h43m38s-00h43m55s.mp4",
+    "text_preview": "through you, Chair? We have one existing that we bought used probably before I got here and I've been here 16 years. So, we are replacing this. Yes. Any further comments or questions for staff? Councilman Wolf."
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 19,
+    "start": 2635.12,
+    "end": 2676.39,
+    "hms": "00h43m55s-00h44m36s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn19_global056_00h43m55s-00h44m36s.mp4",
+    "text_preview": "Thank you, Mr. Chair. through you. What exactly does this machine do? Through you, chair. It It is think of it as a wet vac. I mean, it you can pressure water down through to break up debris that's in the storm waters an"
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_07_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 2676.4,
+    "end": 2677.91,
+    "hms": "00h44m36s-00h44m38s",
+    "file_name": "Speaker_07_Voice_Cluster_02_turn02_global057_00h44m36s-00h44m38s.mp4",
+    "text_preview": "Mr. Chairman, a followup."
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 20,
+    "start": 2678.88,
+    "end": 2731.03,
+    "hms": "00h44m39s-00h45m31s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn20_global058_00h44m39s-00h45m31s.mp4",
+    "text_preview": "So, is this used on a I mean on a scheduled basis? So, you're routinely uh using this uh on the city's systems or is it mostly when you have identified problems that need to be fixed immediately? Uh through you, chair, w"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 14,
+    "start": 2731.04,
+    "end": 2762.15,
+    "hms": "00h45m31s-00h46m02s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn14_global059_00h45m31s-00h46m02s.mp4",
+    "text_preview": "You chair? Uh yes, it is. And of course, you know, when it's warranty and specific issues with the back part, it would be somewhat similar to firet trucks. You'd sometimes have to send it back to the manufacturer, but we"
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 21,
+    "start": 2762.16,
+    "end": 2775.59,
+    "hms": "00h46m02s-00h46m16s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn21_global060_00h46m02s-00h46m16s.mp4",
+    "text_preview": "Uh Mr. Chairman, um I move to accept uh Kaiser Premiere uh bid in the amount not to exceed $848,639."
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_05_Voice_Cluster_10",
+    "speaker_turn": 15,
+    "start": 2777.2,
+    "end": 2784.07,
+    "hms": "00h46m17s-00h46m24s",
+    "file_name": "Speaker_05_Voice_Cluster_10_turn15_global061_00h46m17s-00h46m24s.mp4",
+    "text_preview": "It's been moved by Councilman Wolf, second by Councilman White. Any further comments or discussion?"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 9,
+    "start": 2784.08,
+    "end": 2802.2,
+    "hms": "00h46m24s-00h46m42s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn09_global062_00h46m24s-00h46m42s.mp4",
+    "text_preview": "Seeing none, ready to vote. All in favor say I. [I. I.] Any opposed? Seeing none, the recommendation of the finance committee will be to approve at the next meeting of the governing body. Seeing there's no more business "
+  }
+]
