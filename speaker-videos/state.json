@@ -1726,6 +1726,19 @@
       "speakers": 11,
       "clips": 62,
       "status": "published"
+    },
+    "cochwy-CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_-_LCCC_IT_Career_Pathways": {
+      "identifier": "cochwy-CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_-_LCCC_IT_Career_Pathways",
+      "date": "2026-02-12",
+      "title": "CTAC Fireside Chats - Jan 2026 - Troy Amick: LCCC IT Career Pathways",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-02-12-er_Pathways",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-02-12-er_Pathways",
+      "index_path": "speaker-videos/2026-02-12_CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_LCCC_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-02-12_CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_LCCC_/episode.json",
+      "speakers": 5,
+      "clips": 37,
+      "status": "published"
     }
   }
 }
