@@ -1,0 +1,45 @@
+{
+  "identifier": "cochwy-CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_-_LCCC_IT_Career_Pathways",
+  "title": "CTAC Fireside Chats - Jan 2026 - Troy Amick: LCCC IT Career Pathways",
+  "date": "2026-02-12",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-02-12-er_Pathways",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-02-12-er_Pathways",
+  "archive_embed_url": "https://archive.org/embed/cochwy-CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_-_LCCC_IT_Career_Pathways",
+  "archive_stream_url": "https://archive.org/download/cochwy-CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_-_LCCC_IT_Career_Pathways/CTAC_Fireside_Chats_-_Jan_2026_-_Troy_Amick_-_LCCC_IT_Career_Pathways.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 7,
+      "size_bytes": 34138238,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-02-12-er_Pathways/Speaker_01_Voice_Cluster_02_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 9,
+      "size_bytes": 32610932,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-02-12-er_Pathways/Speaker_02_Voice_Cluster_01_09_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_03",
+      "clips_count": 5,
+      "size_bytes": 16708090,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-02-12-er_Pathways/Speaker_03_Voice_Cluster_03_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_04",
+      "clips_count": 4,
+      "size_bytes": 3194344,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-02-12-er_Pathways/Speaker_04_Voice_Cluster_04_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_05",
+      "clips_count": 12,
+      "size_bytes": 265393658,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-02-12-er_Pathways/Speaker_05_Voice_Cluster_05_12_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 37
+}
