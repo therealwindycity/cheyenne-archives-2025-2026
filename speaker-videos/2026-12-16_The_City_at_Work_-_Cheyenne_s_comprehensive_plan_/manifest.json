@@ -1,0 +1,102 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 1.94,
+    "end": 21.49,
+    "hms": "00h00m02s-00h00m21s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h00m02s-00h00m21s.mp4",
+    "text_preview": "for the city of Cheyenne, and today I'm joined by uh Josh Coons from Houseal Lavigne. Houseal Lavigne has been retained [music] by the city of Cheyenne to develop our comprehensive plan. So Josh, tell us [music] um what "
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 21.5,
+    "end": 106.1,
+    "hms": "00h00m22s-00h01m46s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn01_global002_00h00m22s-00h01m46s.mp4",
+    "text_preview": "Yeah, so sometimes at Houseal Lavigne we'll say that [music] your comprehensive plan is like the Super Bowl of planning for a city. It's a big [music] deal. It doesn't happen every day. Um and uh we're fortunate [music] "
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 106.2,
+    "end": 147.92,
+    "hms": "00h01m46s-00h02m28s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn02_global003_00h01m46s-00h02m28s.mp4",
+    "text_preview": "There's Map.social, which is an online mapping tool. You can drop pins and points, identify some of your own issues [music] and opportunities and um key assets for the city of Cheyenne, and you can also see what your nei"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 147.93,
+    "end": 150.68,
+    "hms": "00h02m28s-00h02m31s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global004_00h02m28s-00h02m31s.mp4",
+    "text_preview": "Why is public participation in this important?"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 150.69,
+    "end": 217.52,
+    "hms": "00h02m31s-00h03m38s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn03_global005_00h02m31s-00h03m38s.mp4",
+    "text_preview": "That's a great question. Um [music] comprehensive plans used to be done more in a vacuum. They used to be full of um uh planning jargon and [music] uh a big thick book with a land use map at the back that planning staff "
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 217.53,
+    "end": 221.44,
+    "hms": "00h03m38s-00h03m41s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global006_00h03m38s-00h03m41s.mp4",
+    "text_preview": "What kind of are [music] some of the next steps and the timeline for completion?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 221.45,
+    "end": 263.08,
+    "hms": "00h03m41s-00h04m23s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn04_global007_00h03m41s-00h04m23s.mp4",
+    "text_preview": "So coming up, coming out of this trip [music] and over the next couple of months, we'll be preparing uh an existing conditions memorandum, sort of a baseline of what we've heard and what we've uh examined [music] so far "
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 263.09,
+    "end": 267.04,
+    "hms": "00h04m23s-00h04m27s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn04_global008_00h04m23s-00h04m27s.mp4",
+    "text_preview": "Is there anything that you would like our audience to know that we haven't covered today?"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 267.05,
+    "end": 304.58,
+    "hms": "00h04m27s-00h05m05s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn05_global009_00h04m27s-00h05m05s.mp4",
+    "text_preview": "Your [music] participation in this process is so important. Plans are much better [music] when they're tailored to community input and they articulate the community's vision. And when you can see your fingerprints on you"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 304.59,
+    "end": 320.69,
+    "hms": "00h05m05s-00h05m21s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn05_global010_00h05m05s-00h05m21s.mp4",
+    "text_preview": "Well, thank you so much for taking the time to meet with me today, Josh, and to talk about the [music] comprehensive plan and um how people can get involved and be a part of shaping their community's future. Um if you wo"
+  }
+]
