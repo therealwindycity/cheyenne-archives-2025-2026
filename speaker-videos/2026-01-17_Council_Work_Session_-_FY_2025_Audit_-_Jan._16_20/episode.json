@@ -1,0 +1,33 @@
+{
+  "identifier": "cochwy-Council_Work_Session_-_FY_2025_Audit_Jan._16_2026",
+  "title": "Council Work Session - FY 2025 Audit - Jan. 16, 2026",
+  "date": "2026-01-17",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-01-17-an._16_2026",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-01-17-an._16_2026",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Council_Work_Session_-_FY_2025_Audit_Jan._16_2026",
+  "archive_stream_url": "https://archive.org/download/cochwy-Council_Work_Session_-_FY_2025_Audit_Jan._16_2026/Council_Work_Session_-_FY_2025_Audit_Jan._16_2026.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 4,
+      "size_bytes": 20945639,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-17-an._16_2026/Speaker_01_Voice_Cluster_01_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Robin_Lochman",
+      "clips_count": 1,
+      "size_bytes": 22306494,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-17-an._16_2026/Speaker_02_Robin_Lochman_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_02",
+      "clips_count": 2,
+      "size_bytes": 105937825,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-17-an._16_2026/Speaker_03_Voice_Cluster_02_02_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 7
+}
