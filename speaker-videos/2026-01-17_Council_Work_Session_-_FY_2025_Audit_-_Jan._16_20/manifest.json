@@ -1,0 +1,72 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 40.8,
+    "end": 107.67,
+    "hms": "00h00m41s-00h01m48s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h00m41s-00h01m48s.mp4",
+    "text_preview": "Um, we're going to have Michelle online. How about Jeff? Is he online. I don't see Councilman White yet. All right. Thank you. January 16, 2026 U workshop. And today our topic is our annual audit. Uh please silence any u"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Robin_Lochman",
+    "speaker_turn": 1,
+    "start": 107.68,
+    "end": 314.15,
+    "hms": "00h01m48s-00h05m14s",
+    "file_name": "Speaker_02_Robin_Lochman_turn01_global002_00h01m48s-00h05m14s.mp4",
+    "text_preview": "You bet. Uh, good afternoon, Mr. President, members of city council. For the record, my name is Robin Lochman, and I'm the city treasurer. As you know, state law requires the city to undergo an independent financial audi"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 314.16,
+    "end": 325.35,
+    "hms": "00h05m14s-00h05m25s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global003_00h05m14s-00h05m25s.mp4",
+    "text_preview": "Welcome, Stephanie. Um I did speak with Stephanie right before and she asked that if we had questions maybe to hold them and until she does her presentation and then we'll open it up. So, thank you. Thank you for being h"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 325.36,
+    "end": 1181.03,
+    "hms": "00h05m25s-00h19m41s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn01_global004_00h05m25s-00h19m41s.mp4",
+    "text_preview": "Yeah, thank you uh Mr. President and council members. Um again, Stephanie with MHP. Um very happy to be able to speak with you all today and um uh councilwoman, let's see, Aldrich is online. So u appreciate her attendanc"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 1181.04,
+    "end": 1187.51,
+    "hms": "00h19m41s-00h19m48s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global005_00h19m41s-00h19m48s.mp4",
+    "text_preview": "Thank you, Stephanie. Questions from committee? Dr. Emmens."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 1187.52,
+    "end": 1367.91,
+    "hms": "00h19m48s-00h22m48s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn02_global006_00h19m48s-00h22m48s.mp4",
+    "text_preview": "Thank you, Mr. President. Um, and this may end up being a question for Robin. I'm not exactly sure, but with the net pension liability concerns, that's held by the state though, right? Not by us. participating employer r"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 1367.92,
+    "end": 1476.92,
+    "hms": "00h22m48s-00h24m37s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn04_global007_00h22m48s-00h24m37s.mp4",
+    "text_preview": "Okay, Dr. Aldrich, please go ahead. Thank you, um, Chairman Crave. And, uh, I just wanted to say that I continually am impressed by, um, how well our city staff um, survives audits. Audits are not for the faint of heart."
+  }
+]
