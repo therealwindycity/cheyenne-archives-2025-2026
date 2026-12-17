@@ -1,0 +1,1872 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 24.56,
+    "end": 110.55,
+    "hms": "00h00m25s-00h01m51s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn01_global001_00h00m25s-00h01m51s.mp4",
+    "text_preview": "we ready? Good afternoon. I want to call the meeting to order. Welcome to the February 2nd, 2026 Public Service Committee. Um, as for uh some housekeeping items, I would ask that the public and staff turn your cell phone"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 110.56,
+    "end": 564.79,
+    "hms": "00h01m51s-00h09m25s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn01_global002_00h01m51s-00h09m25s.mp4",
+    "text_preview": "Madame Chairman, members of the public service committee, for the record, I'm Mayor Patrick Collins. We heard testimony from members of the public regarding a proposed administrative inspection warrant ordinance. Concern"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 569.28,
+    "end": 885.11,
+    "hms": "00h09m29s-00h14m45s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn02_global003_00h09m29s-00h14m45s.mp4",
+    "text_preview": "Thank you, Mr. Mayor. Do we have questions from the committee? for public comment. Is there anyone that would like to uh comment on this ordinance? committee. My name is Patricia McCoy. I am here today to speak on behalf"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 885.12,
+    "end": 1057.59,
+    "hms": "00h14m45s-00h17m38s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn02_global004_00h14m45s-00h17m38s.mp4",
+    "text_preview": "Thank you, Mr. Frank. members of the committee. Uh thank you for this opportunity. My name is Steve Millia from uh Shine, Wyoming here. As uh I was reading over this, I'm going darn this sounds pretty darn good. I mean, "
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_03_Bailey_Turner",
+    "speaker_turn": 1,
+    "start": 1057.6,
+    "end": 1307.75,
+    "hms": "00h17m38s-00h21m48s",
+    "file_name": "Speaker_03_Bailey_Turner_turn01_global005_00h17m38s-00h21m48s.mp4",
+    "text_preview": "Thank you, sir. Um, my name is Bailey Turner and I have been a Wyoming resident for 27 years with my family having been in Wyoming for over a century. Today I'm here to comment on the ordinance chapter 1.28 and the autho"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 1307.76,
+    "end": 1348.39,
+    "hms": "00h21m48s-00h22m28s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn01_global006_00h21m48s-00h22m28s.mp4",
+    "text_preview": "Thank you, Miss Turner. Sigleaniano. I didn't prepare anything um but I will just agree with previous speakers on section 1.28.020 section and I think you all know that and I think the right thing to do would be to remov"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 1354.64,
+    "end": 2029.83,
+    "hms": "00h22m35s-00h33m50s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn03_global007_00h22m35s-00h33m50s.mp4",
+    "text_preview": "Mr. Sheldon, you can go ahead. I actually don't want to extend this uh comment too much longer since most of the other individuals have actually echoed what I was going to say. Um, I would just um agree with them and uh "
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_05_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 2029.84,
+    "end": 2031.67,
+    "hms": "00h33m50s-00h33m52s",
+    "file_name": "Speaker_05_Voice_Cluster_08_turn01_global008_00h33m50s-00h33m52s.mp4",
+    "text_preview": "Okay. Thank you, Mr. Mason."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 2031.68,
+    "end": 2033.59,
+    "hms": "00h33m52s-00h33m54s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn02_global009_00h33m52s-00h33m54s.mp4",
+    "text_preview": "Madam Chairman,"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 2033.6,
+    "end": 2035.11,
+    "hms": "00h33m54s-00h33m55s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn03_global010_00h33m54s-00h33m55s.mp4",
+    "text_preview": "u Mr. or Dr."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 2035.12,
+    "end": 2305.99,
+    "hms": "00h33m55s-00h38m26s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn04_global011_00h33m55s-00h38m26s.mp4",
+    "text_preview": "Renie, I have a couple question. I just I want to confirm a couple things. The um routine periodic or area inspections that are referred to in B1 are just for commercial only. Correct. Yeah, that's just for commercial pr"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 2306.0,
+    "end": 2320.31,
+    "hms": "00h38m26s-00h38m40s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn04_global012_00h38m26s-00h38m40s.mp4",
+    "text_preview": "Thank you, sir. So, I'm going to say public comment is closed on that. What is the pleasure of the committee? Madam Chairwoman,"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 2320.32,
+    "end": 2323.11,
+    "hms": "00h38m40s-00h38m43s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn03_global013_00h38m40s-00h38m43s.mp4",
+    "text_preview": "Dr. Renie."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 2323.12,
+    "end": 2330.15,
+    "hms": "00h38m43s-00h38m50s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn05_global014_00h38m43s-00h38m50s.mp4",
+    "text_preview": "So to get this started, I would to move to approve the ordinance on third and final reading."
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 2330.16,
+    "end": 2332.39,
+    "hms": "00h38m50s-00h38m52s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn05_global015_00h38m50s-00h38m52s.mp4",
+    "text_preview": "Is there second for the sake of conversation?"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 2332.4,
+    "end": 2335.19,
+    "hms": "00h38m52s-00h38m55s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn04_global016_00h38m52s-00h38m55s.mp4",
+    "text_preview": "Madame Chairwoman."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 2335.2,
+    "end": 2336.79,
+    "hms": "00h38m55s-00h38m57s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn01_global017_00h38m55s-00h38m57s.mp4",
+    "text_preview": "Go ahead, Dr. Renie."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 2336.8,
+    "end": 2344.31,
+    "hms": "00h38m57s-00h39m04s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn06_global018_00h38m57s-00h39m04s.mp4",
+    "text_preview": "I would move to amend by substitute dated January 30th, 2026."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 2344.32,
+    "end": 2349.83,
+    "hms": "00h39m04s-00h39m10s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn05_global019_00h39m04s-00h39m10s.mp4",
+    "text_preview": "A second. Madame Chairwoman, if I may."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 2349.84,
+    "end": 2350.71,
+    "hms": "00h39m10s-00h39m11s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn06_global020_00h39m10s-00h39m11s.mp4",
+    "text_preview": "Yes, go ahead."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 2350.72,
+    "end": 2587.03,
+    "hms": "00h39m11s-00h43m07s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn07_global021_00h39m11s-00h43m07s.mp4",
+    "text_preview": "Um, do you substitute narrower focus than the ordinance we've been looking at so far. And it essentially delineates the only time that we can um issue an administrative warrant is for the four things the mayor stated ear"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 2588.16,
+    "end": 2624.87,
+    "hms": "00h43m08s-00h43m45s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn07_global022_00h43m08s-00h43m45s.mp4",
+    "text_preview": "Um, Chairwoman Emmens, I I would like to um make an amendment, please. I'm going to I have a series of these and so I'll start with the uh on the last page under section four. We'll start at the back and work to the fron"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 2624.88,
+    "end": 2699.43,
+    "hms": "00h43m45s-00h44m59s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn08_global023_00h43m45s-00h44m59s.mp4",
+    "text_preview": "Sure. and that an an incident report will be provided to the council after each administrative warrant is activated. we'll go back out to uh the audience for any public comment. just ask if if the amendment could be word"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_05_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 2699.44,
+    "end": 2700.47,
+    "hms": "00h44m59s-00h45m00s",
+    "file_name": "Speaker_05_Voice_Cluster_08_turn02_global024_00h44m59s-00h45m00s.mp4",
+    "text_preview": "Go ahead, Kathy."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 2700.48,
+    "end": 2711.03,
+    "hms": "00h45m00s-00h45m11s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn08_global025_00h45m00s-00h45m11s.mp4",
+    "text_preview": "Hi, Kathy Cigleaniano. Um, I would agree. I think transparency is super important from any elected body. So, I like the amendment."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 2711.04,
+    "end": 2719.51,
+    "hms": "00h45m11s-00h45m20s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn06_global026_00h45m11s-00h45m20s.mp4",
+    "text_preview": "Thank you. Any other comments?"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 2722.16,
+    "end": 2734.39,
+    "hms": "00h45m22s-00h45m34s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn02_global027_00h45m22s-00h45m34s.mp4",
+    "text_preview": "Hello, Bailey Turner. Um, in chapter 1.28 at 1.280 10 subsection A, it states"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 2734.4,
+    "end": 2737.35,
+    "hms": "00h45m34s-00h45m37s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn09_global028_00h45m34s-00h45m37s.mp4",
+    "text_preview": "order. Madam, Madam Chairwoman,"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 2737.36,
+    "end": 2749.75,
+    "hms": "00h45m37s-00h45m50s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn01_global029_00h45m37s-00h45m50s.mp4",
+    "text_preview": "um, we're on creating a new section 4, so the discussion needs to be on that. that that amendment?"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 2749.76,
+    "end": 2752.15,
+    "hms": "00h45m50s-00h45m52s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn03_global030_00h45m50s-00h45m52s.mp4",
+    "text_preview": "Unfortunately, no, but I feel like"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 2752.16,
+    "end": 2761.67,
+    "hms": "00h45m52s-00h46m02s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn07_global031_00h45m52s-00h46m02s.mp4",
+    "text_preview": "we'll probably bring more amendments coming. Okay,"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 2763.2,
+    "end": 2773.27,
+    "hms": "00h46m03s-00h46m13s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn09_global032_00h46m03s-00h46m13s.mp4",
+    "text_preview": "Thank you, Chairwoman. My name is Patricia McCoy. I would support that amendment. It does give transparency and it holds people accountable if things didn't go right like they should have in the process. So, I would supp"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 2773.28,
+    "end": 2812.07,
+    "hms": "00h46m13s-00h46m52s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn08_global033_00h46m13s-00h46m52s.mp4",
+    "text_preview": "Thank you. Jennifer, you have somebody online. the amendment? Anyone else? committee for any comments."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 2813.28,
+    "end": 2821.27,
+    "hms": "00h46m53s-00h47m01s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn10_global034_00h46m53s-00h47m01s.mp4",
+    "text_preview": "Madame Chairman. Could you um have that repeated with the friendly amendment I believe I heard was uh included."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 2821.28,
+    "end": 2840.63,
+    "hms": "00h47m01s-00h47m21s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn09_global035_00h47m01s-00h47m21s.mp4",
+    "text_preview": "Thank you, Mr. Layborn. Jennifer, can you repeat that? incident, a report will be provided to the council."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 2841.84,
+    "end": 2890.71,
+    "hms": "00h47m22s-00h48m11s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn11_global036_00h47m22s-00h48m11s.mp4",
+    "text_preview": "excuse me. I just was asking if council could maybe help us help us with language. Pardon me. Um, for one thing, it's not clear who's going to make this report. Is it going to be uh the department that uh executes it? Is"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 2890.72,
+    "end": 2943.83,
+    "hms": "00h48m11s-00h49m04s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn10_global037_00h48m11s-00h49m04s.mp4",
+    "text_preview": "Thank you, Mr. Laybourne. Dr. Aldridge, would you like to restate your motion? Well, what I had written down is that an incident report will be provided to the council um, after each administrative warrant is and we it's"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 2943.84,
+    "end": 2994.39,
+    "hms": "00h49m04s-00h49m54s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn12_global038_00h49m04s-00h49m54s.mp4",
+    "text_preview": "I appreciate the promotion, but uh I think that's the point here. Um we don't want any confusion if and when this becomes law and it appears to me that this would be the responsibility of our administrative assistant in "
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 2994.4,
+    "end": 2996.47,
+    "hms": "00h49m54s-00h49m56s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn11_global039_00h49m54s-00h49m56s.mp4",
+    "text_preview": "Mr. Brody, could you give us some guidance?"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 13,
+    "start": 2996.48,
+    "end": 3037.35,
+    "hms": "00h49m56s-00h50m37s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn13_global040_00h49m56s-00h50m37s.mp4",
+    "text_preview": "Uh, Madam Chairwoman, I I guess my recommendation would be that since the the wish, it seems of the amendment is that for that report to be generated upon the execution of each warrant that the building official or the f"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 3037.36,
+    "end": 3058.87,
+    "hms": "00h50m37s-00h50m59s",
+    "file_name": "Speaker_09_Meeting_Chair_turn01_global041_00h50m37s-00h50m59s.mp4",
+    "text_preview": "Okay. So, based on that, are we ready for a vote? So all those in favor of the amendment to um provide uh report once an action is ex executed. Please um signify by saying I"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 3058.88,
+    "end": 3060.39,
+    "hms": "00h50m59s-00h51m00s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn10_global042_00h50m59s-00h51m00s.mp4",
+    "text_preview": "I I"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 3060.4,
+    "end": 3062.31,
+    "hms": "00h51m00s-00h51m02s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn01_global043_00h51m00s-00h51m02s.mp4",
+    "text_preview": "and any opposed."
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 3062.32,
+    "end": 3112.55,
+    "hms": "00h51m02s-00h51m53s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn12_global044_00h51m02s-00h51m53s.mp4",
+    "text_preview": "Okay, that vote carries. Okay, Chairwoman Emmens. Um the next amendment I would like to make is um the addition to 1.28 28020C3. paragraph currently talks about if the attempts described in paragraphs one and two of the "
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 3112.56,
+    "end": 3120.39,
+    "hms": "00h51m53s-00h52m00s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn02_global045_00h51m53s-00h52m00s.mp4",
+    "text_preview": "Is there a second to that amendment? can discuss it."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 3120.4,
+    "end": 3241.03,
+    "hms": "00h52m00s-00h54m01s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn13_global046_00h52m00s-00h54m01s.mp4",
+    "text_preview": "Okay. So we have a first and a second. So, we'll go back out for Can I explain it? Yes, you can. I'm sorry. That's okay. This is my first meeting doing this, you guys. So, [you're doing great.] Thank you for being home. "
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 14,
+    "start": 3244.0,
+    "end": 3294.55,
+    "hms": "00h54m04s-00h54m55s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn14_global047_00h54m04s-00h54m55s.mp4",
+    "text_preview": "Thank you. Anybody else? And anyone online? of Shine Planning and Development Department. Um, just a note with certified mailing. We do that a lot in our planning and development department. And unfortunately, there are "
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 3294.56,
+    "end": 3330.31,
+    "hms": "00h54m55s-00h55m30s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn14_global048_00h54m55s-00h55m30s.mp4",
+    "text_preview": "Dr. Chairwoman Emmens. Uh that is why the additional piece is uh implemented there that says um that um where how it reads that the warrant shall not be issued unless the certified mailing has been received as indicated "
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 3330.32,
+    "end": 3338.55,
+    "hms": "00h55m30s-00h55m39s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn11_global049_00h55m30s-00h55m39s.mp4",
+    "text_preview": "Okay. Is there any other public comment? Committee members,"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 15,
+    "start": 3338.56,
+    "end": 3432.95,
+    "hms": "00h55m39s-00h57m13s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn15_global050_00h55m39s-00h57m13s.mp4",
+    "text_preview": "madam chairwoman. Yes. I guess I'm I would like to know once we send out a letter how long we actually wait to see if it's been received and what the impact of this amendment would be on our um current pro processes. To "
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 3432.96,
+    "end": 3447.27,
+    "hms": "00h57m13s-00h57m27s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn03_global051_00h57m13s-00h57m27s.mp4",
+    "text_preview": "So I I have a question. So is this duplicative then? duplicitative. I would call it in line with it does not affect the building department adversely."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 3447.28,
+    "end": 3480.31,
+    "hms": "00h57m27s-00h58m00s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn12_global052_00h57m27s-00h58m00s.mp4",
+    "text_preview": "Thank you. Um, so the fire code really as far as abandoned buildings refers back to the international building code. Um, so we kind of take our lead from them when it comes to this. It does not speak specifically to cert"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 16,
+    "start": 3480.32,
+    "end": 3505.03,
+    "hms": "00h58m00s-00h58m25s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn16_global053_00h58m00s-00h58m25s.mp4",
+    "text_preview": "Madame Chairwoman, to Chief Dyhorn, what so with abandoned buildings, I mean, they've been there for a while. So I understand waiting another week and a half is not a big deal. However, if an instance where there's a fir"
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 3505.04,
+    "end": 3543.27,
+    "hms": "00h58m25s-00h59m03s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn04_global054_00h58m25s-00h59m03s.mp4",
+    "text_preview": "Uh you madam chair. Um yes, potentially there could be an impact to chain of custody of evidence, things like that depending on the security of the building. Uh however, if we start or initiate our investigation during t"
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 3543.28,
+    "end": 3547.43,
+    "hms": "00h59m03s-00h59m07s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn13_global055_00h59m03s-00h59m07s.mp4",
+    "text_preview": "Thank you, Chief. Thank Thank you, Madam Chairwoman."
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 15,
+    "start": 3547.44,
+    "end": 3587.83,
+    "hms": "00h59m07s-00h59m48s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn15_global056_00h59m07s-00h59m48s.mp4",
+    "text_preview": "Dr. Alrich, uh Chairwoman Amends, I did have a question for Chief Dyorn. Um I'm guessing that currently uh the this is for Andy. Currently the process uh that you're currently using that there are times um under the curr"
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 3587.84,
+    "end": 3589.59,
+    "hms": "00h59m48s-00h59m50s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn05_global057_00h59m48s-00h59m50s.mp4",
+    "text_preview": "Um potentially yes."
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 3589.6,
+    "end": 3601.27,
+    "hms": "00h59m50s-01h00m01s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn14_global058_00h59m50s-01h00m01s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 17,
+    "start": 3603.92,
+    "end": 3648.47,
+    "hms": "01h00m04s-01h00m48s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn17_global059_01h00m04s-01h00m48s.mp4",
+    "text_preview": "Madam Chair, Seth is the planning and development department. There was a question regarding how fast certified mail usually takes. Um, I would say that given our experience with annexations, um, certified mailing lo if "
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 3648.48,
+    "end": 3673.11,
+    "hms": "01h00m48s-01h01m13s",
+    "file_name": "Speaker_09_Meeting_Chair_turn02_global060_01h00m48s-01h01m13s.mp4",
+    "text_preview": "Thank you. Okay. Any other questions or comments? Okay. Um so we have a motion on the table um days. All those in favor please sorry"
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 18,
+    "start": 3673.12,
+    "end": 3679.91,
+    "hms": "01h01m13s-01h01m20s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn18_global061_01h01m13s-01h01m20s.mp4",
+    "text_preview": "did we end public comment [uh] I thought we did"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 16,
+    "start": 3679.92,
+    "end": 3681.19,
+    "hms": "01h01m20s-01h01m21s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn16_global062_01h01m20s-01h01m21s.mp4",
+    "text_preview": "do you have a comment?"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 19,
+    "start": 3681.2,
+    "end": 3751.35,
+    "hms": "01h01m21s-01h02m31s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn19_global063_01h01m21s-01h02m31s.mp4",
+    "text_preview": "Yes I do. Um and it's a question for the chief. uh was just up here. that is evidently open at this time, an occurrence of a death in a home with a fire um that you are presently dealing with. And this was uh brought for"
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 3751.36,
+    "end": 3834.31,
+    "hms": "01h02m31s-01h03m54s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn06_global064_01h02m31s-01h03m54s.mp4",
+    "text_preview": "Yes, sir. Through you, Madam Chair, Andrew Dyorn, fire chief. Um, so yes, we unfortunately had a a citizen pass away um about a month after a fire that occurred back in December. Um, he was the uh owner of the property. "
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 20,
+    "start": 3834.32,
+    "end": 3930.95,
+    "hms": "01h03m54s-01h05m31s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn20_global065_01h03m54s-01h05m31s.mp4",
+    "text_preview": "Madam Chairman, um, thank you, Chief. I think that it explains pretty much how these various situations can uh be unique and difficult and I don't understand how um the actual process of that u certified letter uh as I u"
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 17,
+    "start": 3930.96,
+    "end": 4046.55,
+    "hms": "01h05m31s-01h07m27s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn17_global066_01h05m31s-01h07m27s.mp4",
+    "text_preview": "Dr. Aldridge. Chairwoman Emmens, I would just point out that in 1.28.020 020 section C. Um that is this is only these certified letters are only this um number three is only done um if we have been un have made a reasona"
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 21,
+    "start": 4046.56,
+    "end": 4082.79,
+    "hms": "01h07m27s-01h08m03s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn21_global067_01h07m27s-01h08m03s.mp4",
+    "text_preview": "Madame Chairwoman, we've already heard from our building department that they already use a longer time frame than seven working days that they routinely use 10 working days or two weeks. Um so I so in this case it is I "
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 4082.8,
+    "end": 4103.99,
+    "hms": "01h08m03s-01h08m24s",
+    "file_name": "Speaker_09_Meeting_Chair_turn03_global068_01h08m03s-01h08m24s.mp4",
+    "text_preview": "Okay. Any further comments? Okay. So, the amendment that was moved by Dr. Aldrich and seconded by Dr. Renie is that the warrant shall not be issued unless the certified mailing has been received as indicated by the posta"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 18,
+    "start": 4105.12,
+    "end": 4211.03,
+    "hms": "01h08m25s-01h10m11s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn18_global069_01h08m25s-01h10m11s.mp4",
+    "text_preview": "and those opposed. [No. No.] Okay. That amendment fails. Chairwoman Emmens, I would like to make an amendment um to 1.28.020 B2. And the reason I'm going to be amending uh the 1.28.020 020 section at all rather than just"
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 4211.44,
+    "end": 4216.31,
+    "hms": "01h10m11s-01h10m16s",
+    "file_name": "Speaker_09_Meeting_Chair_turn04_global070_01h10m11s-01h10m16s.mp4",
+    "text_preview": "Okay. So we have a motion. Is there a second?"
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 19,
+    "start": 4216.32,
+    "end": 4237.91,
+    "hms": "01h10m16s-01h10m38s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn19_global071_01h10m16s-01h10m38s.mp4",
+    "text_preview": "Okay, that amendment dies for lack of a second. Okay. Uh I will move to eliminate the entire section of B. Then uh we'll get rid of all of B under probable cause. And then we it'll just skip directly for grounds of issua"
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 15,
+    "start": 4237.92,
+    "end": 4255.59,
+    "hms": "01h10m38s-01h10m56s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn15_global072_01h10m38s-01h10m56s.mp4",
+    "text_preview": "Okay. Uh Mr. Leborn. Oh, okay. Okay. We have a a motion on the table to eliminate B. Is there a second? Okay, that motion dies for lack of a second,"
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 22,
+    "start": 4255.6,
+    "end": 4303.19,
+    "hms": "01h10m56s-01h11m43s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn22_global073_01h10m56s-01h11m43s.mp4",
+    "text_preview": "Madam Chairwoman. Yes, second the amendments made by my colleague from W three because I do think, as I've stated earlier, I do think there is a place for um routine periodic or area inspections of commercial properties."
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 16,
+    "start": 4303.2,
+    "end": 4312.31,
+    "hms": "01h11m43s-01h11m52s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn16_global074_01h11m43s-01h11m52s.mp4",
+    "text_preview": "I would second that. thank you, Dr. Can you repeat that one more time, please?"
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 23,
+    "start": 4312.32,
+    "end": 4327.43,
+    "hms": "01h11m52s-01h12m07s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn23_global075_01h11m52s-01h12m07s.mp4",
+    "text_preview": "Madam Chairwoman, I would like section B1 to read reasonable legislative or administrative standards for conducting a routine periodic or area inspection of commercial properties are satisfied with respect to to the part"
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 17,
+    "start": 4327.44,
+    "end": 4340.31,
+    "hms": "01h12m07s-01h12m20s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn17_global076_01h12m07s-01h12m20s.mp4",
+    "text_preview": "Okay. So we particular commercial property to the particular"
+  },
+  {
+    "global_idx": 77,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 20,
+    "start": 4340.32,
+    "end": 4363.03,
+    "hms": "01h12m20s-01h12m43s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn20_global077_01h12m20s-01h12m43s.mp4",
+    "text_preview": "particular community commercial properties. Okay. So we have a first and a second. I would like to amend the amendment. Okay. to read that reasonable legislative or administrative standards for conducting a routine perio"
+  },
+  {
+    "global_idx": 78,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 18,
+    "start": 4363.04,
+    "end": 4365.19,
+    "hms": "01h12m43s-01h12m45s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn18_global078_01h12m43s-01h12m45s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 79,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 5,
+    "start": 4365.2,
+    "end": 4377.51,
+    "hms": "01h12m45s-01h12m58s",
+    "file_name": "Speaker_09_Meeting_Chair_turn05_global079_01h12m45s-01h12m58s.mp4",
+    "text_preview": "Okay, we have a motion and a second to add or open building to the end of that sentence. Mr. Leborn."
+  },
+  {
+    "global_idx": 80,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 24,
+    "start": 4377.52,
+    "end": 4404.47,
+    "hms": "01h12m58s-01h13m24s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn24_global080_01h12m58s-01h13m24s.mp4",
+    "text_preview": "Thank you, Madam Chairman. Is that uh amendment to the amendment acceptable to the I think we have to vote on it. I know they do that in the legislature, but by Robert's rules of order, we have to vote on it. All right. "
+  },
+  {
+    "global_idx": 81,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 19,
+    "start": 4404.88,
+    "end": 4486.87,
+    "hms": "01h13m25s-01h14m47s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn19_global081_01h13m25s-01h14m47s.mp4",
+    "text_preview": "thank you. All right. So, um, we're going to go out to the public for comment. support both amendments as it draws a clear and direct line in the sand that protects civilians and their private homes. Thank you. the word "
+  },
+  {
+    "global_idx": 82,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 21,
+    "start": 4486.88,
+    "end": 4487.75,
+    "hms": "01h14m47s-01h14m48s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn21_global082_01h14m47s-01h14m48s.mp4",
+    "text_preview": "Do I have it?"
+  },
+  {
+    "global_idx": 83,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 25,
+    "start": 4487.76,
+    "end": 4532.79,
+    "hms": "01h14m48s-01h15m33s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn25_global083_01h14m48s-01h15m33s.mp4",
+    "text_preview": "I think one of us has it. Reasonable legislative or administrative standards for conducting a routine periodic area inspection of commercial properties are satisfied with respect to the particular commercial property or "
+  },
+  {
+    "global_idx": 84,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 26,
+    "start": 4533.68,
+    "end": 4565.35,
+    "hms": "01h15m34s-01h16m05s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn26_global084_01h15m34s-01h16m05s.mp4",
+    "text_preview": "but through you madam chairwoman to our council um Mr. Brody, if the if the purpose of the the amendment that we've started the premise that we where we started with this the amendment dated January 30th, one of the limi"
+  },
+  {
+    "global_idx": 85,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 22,
+    "start": 4565.36,
+    "end": 4605.99,
+    "hms": "01h16m05s-01h16m46s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn22_global085_01h16m05s-01h16m46s.mp4",
+    "text_preview": "Thank you, Madam Chairw. Okay. Any other public comment? amendment if it does, as worded, limit it to only the um commercial property because again, we all agreed commercial properties need to be inspected routinely so t"
+  },
+  {
+    "global_idx": 86,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 4606.0,
+    "end": 4608.87,
+    "hms": "01h16m46s-01h16m49s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn02_global086_01h16m46s-01h16m49s.mp4",
+    "text_preview": "Thank you, Dr. Aldridge."
+  },
+  {
+    "global_idx": 87,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 23,
+    "start": 4608.88,
+    "end": 4625.91,
+    "hms": "01h16m49s-01h17m06s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn23_global087_01h16m49s-01h17m06s.mp4",
+    "text_preview": "Um, Dr. Minister, you I just want to be perfectly clear on this because my intention of adding an open building permit uh was not that that would be limited to commercial buildings. So, is that um was that your understan"
+  },
+  {
+    "global_idx": 88,
+    "speaker": "Speaker_10_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 4625.92,
+    "end": 4628.55,
+    "hms": "01h17m06s-01h17m09s",
+    "file_name": "Speaker_10_Voice_Cluster_09_turn01_global088_01h17m06s-01h17m09s.mp4",
+    "text_preview": "I was just thinking open building from the period."
+  },
+  {
+    "global_idx": 89,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 24,
+    "start": 4628.56,
+    "end": 4651.99,
+    "hms": "01h17m09s-01h17m32s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn24_global089_01h17m09s-01h17m32s.mp4",
+    "text_preview": "I was too, not just limited to commercial. So, I wanted to make sure that we're being very transparent about that that it would be a commercial property or any open building permit. So, you've invited them that inspectio"
+  },
+  {
+    "global_idx": 90,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 27,
+    "start": 4652.0,
+    "end": 4711.75,
+    "hms": "01h17m32s-01h18m32s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn27_global090_01h17m32s-01h18m32s.mp4",
+    "text_preview": "Thank you. I This is Colin Crossman Ward one. I think um uh with respect to the commercial uh the uh I I I'm fine with it as is, but I think I'd be a little bit more comfortable if it said commercial, nonresidential to m"
+  },
+  {
+    "global_idx": 91,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 20,
+    "start": 4711.76,
+    "end": 4722.07,
+    "hms": "01h18m32s-01h18m42s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn20_global091_01h18m32s-01h18m42s.mp4",
+    "text_preview": "Thank you, sir. Okay, then we will go back up to the committee."
+  },
+  {
+    "global_idx": 92,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 28,
+    "start": 4723.28,
+    "end": 4857.83,
+    "hms": "01h18m43s-01h20m58s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn28_global092_01h18m43s-01h20m58s.mp4",
+    "text_preview": "Thank you, Madam Chairman. Um we're dealing with a lot of specific terminology here that uh perhaps needs interpretation and uh one of the questions I have here although I certainly support the intent of this which I bel"
+  },
+  {
+    "global_idx": 93,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 25,
+    "start": 4857.84,
+    "end": 4907.67,
+    "hms": "01h20m58s-01h21m48s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn25_global093_01h20m58s-01h21m48s.mp4",
+    "text_preview": "Thank you, Chairwoman Emmens. [Yes.] I'm wondering because we this entire ordinance starts out actually citing all of these different um building codes. Um, and I see the international residential code is listed here as "
+  },
+  {
+    "global_idx": 94,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 21,
+    "start": 4908.96,
+    "end": 4910.79,
+    "hms": "01h21m49s-01h21m51s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn21_global094_01h21m49s-01h21m51s.mp4",
+    "text_preview": "yes, Dr. Renie,"
+  },
+  {
+    "global_idx": 95,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 29,
+    "start": 4910.8,
+    "end": 5000.63,
+    "hms": "01h21m51s-01h23m21s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn29_global095_01h21m51s-01h23m21s.mp4",
+    "text_preview": "the two amendments, the amendment and then the amendment to the amendment, it t you may want to stay up um just to confirm are only in regard to B1, which is only referring to routine, periodic, or area inspections. So, "
+  },
+  {
+    "global_idx": 96,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 26,
+    "start": 5000.64,
+    "end": 5019.27,
+    "hms": "01h23m21s-01h23m39s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn26_global096_01h23m21s-01h23m39s.mp4",
+    "text_preview": "Great. Thank you. Um, Mr. Leborn, any other discussion? Okay. So, we have an amendment on the table to add uh specific or particular community properties and um"
+  },
+  {
+    "global_idx": 97,
+    "speaker": "Speaker_10_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 5019.28,
+    "end": 5023.75,
+    "hms": "01h23m39s-01h23m44s",
+    "file_name": "Speaker_10_Voice_Cluster_09_turn02_global097_01h23m39s-01h23m44s.mp4",
+    "text_preview": "first one is to add the open building"
+  },
+  {
+    "global_idx": 98,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 27,
+    "start": 5023.76,
+    "end": 5031.91,
+    "hms": "01h23m44s-01h23m52s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn27_global098_01h23m44s-01h23m52s.mp4",
+    "text_preview": "to Dr. Renie, do you have this all written down that you would like to share? [Sort of.] Can you get it out of your head?"
+  },
+  {
+    "global_idx": 99,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 30,
+    "start": 5031.92,
+    "end": 5054.07,
+    "hms": "01h23m52s-01h24m14s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn30_global099_01h23m52s-01h24m14s.mp4",
+    "text_preview": "All right. Okay. The amendment was to add of commercial properties um inspection of commercial property is satisfied with respect to the particular commercial property and that was the original amendment. The amendment t"
+  },
+  {
+    "global_idx": 100,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 22,
+    "start": 5054.08,
+    "end": 5056.23,
+    "hms": "01h24m14s-01h24m16s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn22_global100_01h24m14s-01h24m16s.mp4",
+    "text_preview": "um or"
+  },
+  {
+    "global_idx": 101,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 5056.24,
+    "end": 5059.03,
+    "hms": "01h24m16s-01h24m19s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn03_global101_01h24m16s-01h24m19s.mp4",
+    "text_preview": "open building permit for open building permit"
+  },
+  {
+    "global_idx": 102,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 31,
+    "start": 5059.04,
+    "end": 5067.75,
+    "hms": "01h24m19s-01h24m28s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn31_global102_01h24m19s-01h24m28s.mp4",
+    "text_preview": "for an open building permit of any property [voting on right now is] correct is to add the open building permit."
+  },
+  {
+    "global_idx": 103,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 23,
+    "start": 5067.76,
+    "end": 5073.27,
+    "hms": "01h24m28s-01h24m33s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn23_global103_01h24m28s-01h24m33s.mp4",
+    "text_preview": "Okay. So is everybody clear on that?"
+  },
+  {
+    "global_idx": 104,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 6,
+    "start": 5073.28,
+    "end": 5079.27,
+    "hms": "01h24m33s-01h24m39s",
+    "file_name": "Speaker_09_Meeting_Chair_turn06_global104_01h24m33s-01h24m39s.mp4",
+    "text_preview": "Going to go with yes. Okay. All those in favor please signify by saying I. I"
+  },
+  {
+    "global_idx": 105,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 24,
+    "start": 5079.28,
+    "end": 5081.35,
+    "hms": "01h24m39s-01h24m41s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn24_global105_01h24m39s-01h24m41s.mp4",
+    "text_preview": "opposed."
+  },
+  {
+    "global_idx": 106,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 5081.36,
+    "end": 5084.55,
+    "hms": "01h24m41s-01h24m45s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn04_global106_01h24m41s-01h24m45s.mp4",
+    "text_preview": "Okay. So, that amendment carries."
+  },
+  {
+    "global_idx": 107,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 32,
+    "start": 5084.56,
+    "end": 5093.11,
+    "hms": "01h24m45s-01h24m53s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn32_global107_01h24m45s-01h24m53s.mp4",
+    "text_preview": "Now, we're to the amendment, the main the amendment that added of commercial properties to the particular commercial property."
+  },
+  {
+    "global_idx": 108,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 5093.12,
+    "end": 5100.95,
+    "hms": "01h24m53s-01h25m01s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn05_global108_01h24m53s-01h25m01s.mp4",
+    "text_preview": "Okay. Uh Mr. Oh, you don't have a thing. Dr. Aldridge, do you have anything on that?"
+  },
+  {
+    "global_idx": 109,
+    "speaker": "Speaker_10_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 5100.96,
+    "end": 5102.07,
+    "hms": "01h25m01s-01h25m02s",
+    "file_name": "Speaker_10_Voice_Cluster_09_turn03_global109_01h25m01s-01h25m02s.mp4",
+    "text_preview": "No, I'm just waiting."
+  },
+  {
+    "global_idx": 110,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 28,
+    "start": 5102.08,
+    "end": 5113.99,
+    "hms": "01h25m02s-01h25m14s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn28_global110_01h25m02s-01h25m14s.mp4",
+    "text_preview": "Okay. Well, let's vote. Um so everyone in favor of adding the or the particular commu commercial properties uh signify by saying I I"
+  },
+  {
+    "global_idx": 111,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 25,
+    "start": 5114.0,
+    "end": 5116.31,
+    "hms": "01h25m14s-01h25m16s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn25_global111_01h25m14s-01h25m16s.mp4",
+    "text_preview": "and oppose by no."
+  },
+  {
+    "global_idx": 112,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 29,
+    "start": 5116.32,
+    "end": 5222.07,
+    "hms": "01h25m16s-01h27m02s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn29_global112_01h25m16s-01h27m02s.mp4",
+    "text_preview": "Okay, that carries. Chairwoman Nimmons, I have one last amendment which would be to B2 um adding the um sentence that uh at the end that where it would say there is probable cause to believe that a condition of nonconfor"
+  },
+  {
+    "global_idx": 113,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 33,
+    "start": 5222.08,
+    "end": 5393.83,
+    "hms": "01h27m02s-01h29m54s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn33_global113_01h27m02s-01h29m54s.mp4",
+    "text_preview": "Thank you. Anybody else? just would note that none of the nuisance provisions of the code are part of this. So, there's certainly no danger that your grass is going to be too long and somebody's going to show up at your "
+  },
+  {
+    "global_idx": 114,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 5393.84,
+    "end": 5396.31,
+    "hms": "01h29m54s-01h29m56s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn06_global114_01h29m54s-01h29m56s.mp4",
+    "text_preview": "Dr. or yeah, Dr. Aldrich."
+  },
+  {
+    "global_idx": 115,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 30,
+    "start": 5396.32,
+    "end": 5433.59,
+    "hms": "01h29m56s-01h30m34s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn30_global115_01h29m56s-01h30m34s.mp4",
+    "text_preview": "Um, I did want to respond to my colleague that and remind him that in this section B 1.208 or 1.28.020B, it's any one of those three um items 1, two, or three um is probable cause exist if any one of those three exist. S"
+  },
+  {
+    "global_idx": 116,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 26,
+    "start": 5435.04,
+    "end": 5437.27,
+    "hms": "01h30m35s-01h30m37s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn26_global116_01h30m35s-01h30m37s.mp4",
+    "text_preview": "Mr. Leborn,"
+  },
+  {
+    "global_idx": 117,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 34,
+    "start": 5437.28,
+    "end": 5609.11,
+    "hms": "01h30m37s-01h33m29s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn34_global117_01h30m37s-01h33m29s.mp4",
+    "text_preview": "thank you. Um I'm not an attorney and so I don't really choose to try to interpret the law here, but I do follow uh the understanding that I believe the city attorney just brought forward of those circumstances. And I ca"
+  },
+  {
+    "global_idx": 118,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 5609.12,
+    "end": 5617.99,
+    "hms": "01h33m29s-01h33m38s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn07_global118_01h33m29s-01h33m38s.mp4",
+    "text_preview": "We've closed public comment, sir. subject. You should allow Michael White."
+  },
+  {
+    "global_idx": 119,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 31,
+    "start": 5618.0,
+    "end": 5619.43,
+    "hms": "01h33m38s-01h33m39s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn31_global119_01h33m38s-01h33m39s.mp4",
+    "text_preview": "He's on the amendment."
+  },
+  {
+    "global_idx": 120,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 35,
+    "start": 5619.44,
+    "end": 5677.99,
+    "hms": "01h33m39s-01h34m38s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn35_global120_01h33m39s-01h34m38s.mp4",
+    "text_preview": "Yeah. But you should allow, if he's going to make a comment, but due respect to you, Madam Chairman, you ought to give myself a chance to respond to what he says about us as a city going in and doing something. And uh if"
+  },
+  {
+    "global_idx": 121,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 27,
+    "start": 5678.0,
+    "end": 5680.71,
+    "hms": "01h34m38s-01h34m41s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn27_global121_01h34m38s-01h34m41s.mp4",
+    "text_preview": "Thank you, Mr. White."
+  },
+  {
+    "global_idx": 122,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 36,
+    "start": 5680.72,
+    "end": 5768.95,
+    "hms": "01h34m41s-01h36m09s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn36_global122_01h34m41s-01h36m09s.mp4",
+    "text_preview": "Madam Chairman, yes. Well, I'm not sure what happened 20 years ago downtown, but I'm darn sure aware of what's happening right this afternoon. And so, um I think that we have uh gone through this uh substitute. I think w"
+  },
+  {
+    "global_idx": 123,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 32,
+    "start": 5768.96,
+    "end": 5831.19,
+    "hms": "01h36m09s-01h37m11s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn32_global123_01h36m09s-01h37m11s.mp4",
+    "text_preview": "Mr. Leborn. And I think I think I did miss opening it for public comment with this last amendment. We had a lot of amendments coming forward. So, like to have some clarification in regards to abandoned buildings. Um, wha"
+  },
+  {
+    "global_idx": 124,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 28,
+    "start": 5831.2,
+    "end": 5836.71,
+    "hms": "01h37m11s-01h37m17s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn28_global124_01h37m11s-01h37m17s.mp4",
+    "text_preview": "Thank you. Um, Jennifer,"
+  },
+  {
+    "global_idx": 125,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 33,
+    "start": 5836.72,
+    "end": 5966.63,
+    "hms": "01h37m17s-01h39m27s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn33_global125_01h37m17s-01h39m27s.mp4",
+    "text_preview": "Mr. Crossman, you should be able to unmute yourself. interested in this one because if I read it, you have, let me call it up on my phone here. Um, you have a situation where it says, let's see, B2 here. Oh, come on. The"
+  },
+  {
+    "global_idx": 126,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 37,
+    "start": 5966.64,
+    "end": 5985.67,
+    "hms": "01h39m27s-01h39m46s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn37_global126_01h39m27s-01h39m46s.mp4",
+    "text_preview": "Madam Chairwoman, I have a question for the maker of the amendment. If um so it's the addition of that causes an immediate risk to public health andor safety. So, does that go after designated property or after or?"
+  },
+  {
+    "global_idx": 127,
+    "speaker": "Speaker_10_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 5985.68,
+    "end": 5988.39,
+    "hms": "01h39m46s-01h39m48s",
+    "file_name": "Speaker_10_Voice_Cluster_09_turn04_global127_01h39m46s-01h39m48s.mp4",
+    "text_preview": "It goes after designated property before or."
+  },
+  {
+    "global_idx": 128,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 38,
+    "start": 5988.4,
+    "end": 6031.83,
+    "hms": "01h39m48s-01h40m32s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn38_global128_01h39m48s-01h40m32s.mp4",
+    "text_preview": "Okay. Madam, Madam Chairwoman, I as I kind of alluded to earlier, I don't think I could support this if it went at because I think the people that even though it has been pointed out to me by my colleague that made the a"
+  },
+  {
+    "global_idx": 129,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 29,
+    "start": 6031.84,
+    "end": 6036.55,
+    "hms": "01h40m32s-01h40m37s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn29_global129_01h40m32s-01h40m37s.mp4",
+    "text_preview": "Yeah, I would um"
+  },
+  {
+    "global_idx": 130,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 6036.56,
+    "end": 6039.03,
+    "hms": "01h40m37s-01h40m39s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn07_global130_01h40m37s-01h40m39s.mp4",
+    "text_preview": "do you want to vote on this first?"
+  },
+  {
+    "global_idx": 131,
+    "speaker": "Speaker_10_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 6039.04,
+    "end": 6040.15,
+    "hms": "01h40m39s-01h40m40s",
+    "file_name": "Speaker_10_Voice_Cluster_09_turn05_global131_01h40m39s-01h40m40s.mp4",
+    "text_preview": "Can't if he's going to amend it."
+  },
+  {
+    "global_idx": 132,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 39,
+    "start": 6040.16,
+    "end": 6046.39,
+    "hms": "01h40m40s-01h40m46s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn39_global132_01h40m40s-01h40m46s.mp4",
+    "text_preview": "Well, we can vote on and then I can bring it back the amendment. Okay, maybe that's cleaner than having amendment on an amendment."
+  },
+  {
+    "global_idx": 133,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 7,
+    "start": 6046.4,
+    "end": 6059.35,
+    "hms": "01h40m46s-01h40m59s",
+    "file_name": "Speaker_09_Meeting_Chair_turn07_global133_01h40m46s-01h40m59s.mp4",
+    "text_preview": "Okay, so the amendment is that after designated property that causes an immediate risk to health andor safety. All those in favor of that amendment, please signify by saying I"
+  },
+  {
+    "global_idx": 134,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 34,
+    "start": 6060.24,
+    "end": 6064.47,
+    "hms": "01h41m00s-01h41m04s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn34_global134_01h41m00s-01h41m04s.mp4",
+    "text_preview": "and opposed. [No.] Okay. Motion or the amendment fails."
+  },
+  {
+    "global_idx": 135,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 40,
+    "start": 6064.48,
+    "end": 6086.07,
+    "hms": "01h41m04s-01h41m26s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn40_global135_01h41m04s-01h41m26s.mp4",
+    "text_preview": "Madam Chairwoman, [Dr. Renie,] I would like to amend B2 um to use the language that was proposed by my colleague that causes an immediate risk to public health andor safety period to follow the or at the very end of of p"
+  },
+  {
+    "global_idx": 136,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 35,
+    "start": 6086.08,
+    "end": 6109.91,
+    "hms": "01h41m26s-01h41m50s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn35_global136_01h41m26s-01h41m50s.mp4",
+    "text_preview": "So, Dr. Renie, just for clarification, that would be a new number three. No, it would be number two would read there is probable cause to believe that a condition of nonconformity violation or other circumstance requirin"
+  },
+  {
+    "global_idx": 137,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 30,
+    "start": 6109.92,
+    "end": 6115.27,
+    "hms": "01h41m50s-01h41m55s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn30_global137_01h41m50s-01h41m55s.mp4",
+    "text_preview": "Okay. Is there a second? I'll second."
+  },
+  {
+    "global_idx": 138,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 6115.28,
+    "end": 6123.27,
+    "hms": "01h41m55s-01h42m03s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn08_global138_01h41m55s-01h42m03s.mp4",
+    "text_preview": "Okay. We're going to go Oh, would you like to talk about that first? Okay. No, I think I've made my point earlier. Thank you."
+  },
+  {
+    "global_idx": 139,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 36,
+    "start": 6123.28,
+    "end": 6162.23,
+    "hms": "01h42m03s-01h42m42s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn36_global139_01h42m03s-01h42m42s.mp4",
+    "text_preview": "Okay, so we'll go back out for public comment on that addition, which is the same language we just spoke about. Okay. Um, so I'm going to close public comment and come back to the committee. Any other discussion? Represe"
+  },
+  {
+    "global_idx": 140,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 31,
+    "start": 6164.08,
+    "end": 6181.59,
+    "hms": "01h42m44s-01h43m02s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn31_global140_01h42m44s-01h43m02s.mp4",
+    "text_preview": "No. Okay. That amendment passes. Ready to vote on the Okay. amended."
+  },
+  {
+    "global_idx": 141,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 8,
+    "start": 6181.6,
+    "end": 6193.35,
+    "hms": "01h43m02s-01h43m13s",
+    "file_name": "Speaker_09_Meeting_Chair_turn08_global141_01h43m02s-01h43m13s.mp4",
+    "text_preview": "We are on the substitute from January 30th as amended. All those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 142,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 32,
+    "start": 6193.36,
+    "end": 6203.11,
+    "hms": "01h43m13s-01h43m23s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn32_global142_01h43m13s-01h43m23s.mp4",
+    "text_preview": "I. Anyone opposed? Okay, that ordinance passes. [Excuse me.] Yes."
+  },
+  {
+    "global_idx": 143,
+    "speaker": "Speaker_10_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 6203.12,
+    "end": 6206.47,
+    "hms": "01h43m23s-01h43m26s",
+    "file_name": "Speaker_10_Voice_Cluster_09_turn06_global143_01h43m23s-01h43m26s.mp4",
+    "text_preview": "What? Now we're on the main recommend approval."
+  },
+  {
+    "global_idx": 144,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 37,
+    "start": 6206.48,
+    "end": 6211.43,
+    "hms": "01h43m26s-01h43m31s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn37_global144_01h43m26s-01h43m31s.mp4",
+    "text_preview": "Now we're back on the main motion to recommend approval."
+  },
+  {
+    "global_idx": 145,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 9,
+    "start": 6211.44,
+    "end": 6217.51,
+    "hms": "01h43m31s-01h43m38s",
+    "file_name": "Speaker_09_Meeting_Chair_turn09_global145_01h43m31s-01h43m38s.mp4",
+    "text_preview": "All those do I have to go back out? Okay. All those in favor signify by saying I."
+  },
+  {
+    "global_idx": 146,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 33,
+    "start": 6217.52,
+    "end": 6223.67,
+    "hms": "01h43m38s-01h43m44s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn33_global146_01h43m38s-01h43m44s.mp4",
+    "text_preview": "I. Opposed. Okay. Now it's passed"
+  },
+  {
+    "global_idx": 147,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 38,
+    "start": 6224.16,
+    "end": 6249.75,
+    "hms": "01h43m44s-01h44m10s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn38_global147_01h43m44s-01h44m10s.mp4",
+    "text_preview": "and goes on to third reading as amended. Number seven, ordinance third reading. Annexing to the city of Cheyenne, Wyoming, various tracks of land completely surrounded by current city limits, Situate and eastern Cheyenne"
+  },
+  {
+    "global_idx": 148,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 41,
+    "start": 6249.76,
+    "end": 6276.63,
+    "hms": "01h44m10s-01h44m37s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn41_global148_01h44m10s-01h44m37s.mp4",
+    "text_preview": "Okay. Is there staff report? Conor White Planning and Development Department. Uh this annexation, we're on third reading. This is for basically north of Walmart and everything. Um and east of Converse Avenue. Uh there ha"
+  },
+  {
+    "global_idx": 149,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 39,
+    "start": 6276.64,
+    "end": 6282.55,
+    "hms": "01h44m37s-01h44m43s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn39_global149_01h44m37s-01h44m43s.mp4",
+    "text_preview": "Okay. Is there any public comment? Okay. Seeing none,"
+  },
+  {
+    "global_idx": 150,
+    "speaker": "Speaker_12_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 6282.56,
+    "end": 6284.23,
+    "hms": "01h44m43s-01h44m44s",
+    "file_name": "Speaker_12_Voice_Cluster_07_turn01_global150_01h44m43s-01h44m44s.mp4",
+    "text_preview": "I would move to approve."
+  },
+  {
+    "global_idx": 151,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 40,
+    "start": 6285.04,
+    "end": 6329.99,
+    "hms": "01h44m45s-01h45m30s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn40_global151_01h44m45s-01h45m30s.mp4",
+    "text_preview": "Okay. We have a move to approve by Dr. um Aldrich and a second by Dr. Renie. Is there any comments? second reading of this ordinance, please say I. [I. I.] And opposed. All right. Number eight, ordinance third reading, a"
+  },
+  {
+    "global_idx": 152,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 42,
+    "start": 6330.0,
+    "end": 6344.95,
+    "hms": "01h45m30s-01h45m45s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn42_global152_01h45m30s-01h45m45s.mp4",
+    "text_preview": "Chairwoman, members of committee, counterweight, planning and development department. This assigned zoning goes along with that annexation. Um, with any annexation, we have to assign city zones and this is on third readi"
+  },
+  {
+    "global_idx": 153,
+    "speaker": "Speaker_08_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 6344.96,
+    "end": 6356.23,
+    "hms": "01h45m45s-01h45m56s",
+    "file_name": "Speaker_08_Voice_Cluster_06_turn08_global153_01h45m45s-01h45m56s.mp4",
+    "text_preview": "Is there any public comment? Okay. Comments by the committee. approve on third and final."
+  },
+  {
+    "global_idx": 154,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 10,
+    "start": 6357.52,
+    "end": 6364.87,
+    "hms": "01h45m58s-01h46m05s",
+    "file_name": "Speaker_09_Meeting_Chair_turn10_global154_01h45m58s-01h46m05s.mp4",
+    "text_preview": "It's been moved and seconded. Do we have any other comments? Okay. All those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 155,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 34,
+    "start": 6365.52,
+    "end": 6368.63,
+    "hms": "01h46m06s-01h46m09s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn34_global155_01h46m06s-01h46m09s.mp4",
+    "text_preview": "And opposed. Okay."
+  },
+  {
+    "global_idx": 156,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 41,
+    "start": 6368.64,
+    "end": 6396.15,
+    "hms": "01h46m09s-01h46m36s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn41_global156_01h46m09s-01h46m36s.mp4",
+    "text_preview": "Number nine, ordinance third reading, amending 5.7.3 accessory dwelling units of the Cheyenne Unified Development Code to remove owner occupancy and adjust parking requirements for accessory dwellings and make conforming"
+  },
+  {
+    "global_idx": 157,
+    "speaker": "Speaker_13_Seth_Lloyd_Planning",
+    "speaker_turn": 1,
+    "start": 6396.16,
+    "end": 6437.03,
+    "hms": "01h46m36s-01h47m17s",
+    "file_name": "Speaker_13_Seth_Lloyd_Planning_turn01_global157_01h46m36s-01h47m17s.mp4",
+    "text_preview": "Madam Chair, members of the committee, my name is Seth Lloyd. I'm with the City of Shine Planning and Development Department. Um the ordinance in front of you amends our unified development code to make ADUs allowed um w"
+  },
+  {
+    "global_idx": 158,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 35,
+    "start": 6437.04,
+    "end": 6441.19,
+    "hms": "01h47m17s-01h47m21s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn35_global158_01h47m17s-01h47m21s.mp4",
+    "text_preview": "Any public comment?"
+  },
+  {
+    "global_idx": 159,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 42,
+    "start": 6443.44,
+    "end": 6449.27,
+    "hms": "01h47m23s-01h47m29s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn42_global159_01h47m23s-01h47m29s.mp4",
+    "text_preview": "No. Good. Do we have any questions? And does someone want to make a motion?"
+  },
+  {
+    "global_idx": 160,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 11,
+    "start": 6449.28,
+    "end": 6459.43,
+    "hms": "01h47m29s-01h47m39s",
+    "file_name": "Speaker_09_Meeting_Chair_turn11_global160_01h47m29s-01h47m39s.mp4",
+    "text_preview": "I would move to approve. Um, all those in favor,"
+  },
+  {
+    "global_idx": 161,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 43,
+    "start": 6459.44,
+    "end": 6507.43,
+    "hms": "01h47m39s-01h48m27s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn43_global161_01h47m39s-01h48m27s.mp4",
+    "text_preview": "Madam Chairman. [Yes, sir.] I'm just going to say what I said to council last week on second reading. I understand why we did this when you could add an accessory dwelling unit when the property owner lived there. I thou"
+  },
+  {
+    "global_idx": 162,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 12,
+    "start": 6507.44,
+    "end": 6517.99,
+    "hms": "01h48m27s-01h48m38s",
+    "file_name": "Speaker_09_Meeting_Chair_turn12_global162_01h48m27s-01h48m38s.mp4",
+    "text_preview": "Are there any other comments? Okay. So we have a fir a motion and a second. All those in favor, please signify by saying I."
+  },
+  {
+    "global_idx": 163,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 36,
+    "start": 6518.0,
+    "end": 6520.79,
+    "hms": "01h48m38s-01h48m41s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn36_global163_01h48m38s-01h48m41s.mp4",
+    "text_preview": "I. [And opposed?] No."
+  },
+  {
+    "global_idx": 164,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 43,
+    "start": 6520.8,
+    "end": 6525.83,
+    "hms": "01h48m41s-01h48m46s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn43_global164_01h48m41s-01h48m46s.mp4",
+    "text_preview": "The recommendation for Monday's meeting will be to approve on third reading."
+  },
+  {
+    "global_idx": 165,
+    "speaker": "Speaker_14_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 6525.84,
+    "end": 6540.47,
+    "hms": "01h48m46s-01h49m00s",
+    "file_name": "Speaker_14_Meeting_Clerk_turn01_global165_01h48m46s-01h49m00s.mp4",
+    "text_preview": "Number 10. Ordinance, second reading, creating chapter 8.72 private displays on public property to prohibit the unauthorized you unauthorized use of public property for specified private displays."
+  },
+  {
+    "global_idx": 166,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 37,
+    "start": 6540.48,
+    "end": 6541.83,
+    "hms": "01h49m00s-01h49m02s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn37_global166_01h49m00s-01h49m02s.mp4",
+    "text_preview": "Um, staff."
+  },
+  {
+    "global_idx": 167,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 44,
+    "start": 6541.84,
+    "end": 6707.11,
+    "hms": "01h49m02s-01h51m47s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn44_global167_01h49m02s-01h51m47s.mp4",
+    "text_preview": "Staff report. Thank you. Chairwoman Emmens. Um this I brought forward this ordinance um because I had been contacted by um multiple constituents concerned about um the displays on public property and on private property "
+  },
+  {
+    "global_idx": 168,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 44,
+    "start": 6707.12,
+    "end": 6914.87,
+    "hms": "01h51m47s-01h55m15s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn44_global168_01h51m47s-01h55m15s.mp4",
+    "text_preview": "Okay. Are there any questions for the the sponsor? public? Nobody online. Planning and Development Department. Um, I have some concerns about the use, general use of public property and the general use of display as outl"
+  },
+  {
+    "global_idx": 169,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 38,
+    "start": 6914.88,
+    "end": 6918.87,
+    "hms": "01h55m15s-01h55m19s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn38_global169_01h55m15s-01h55m19s.mp4",
+    "text_preview": "Okay. Um,"
+  },
+  {
+    "global_idx": 170,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 45,
+    "start": 6922.32,
+    "end": 7109.11,
+    "hms": "01h55m22s-01h58m29s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn45_global170_01h55m22s-01h58m29s.mp4",
+    "text_preview": "Thank you, Madam Chairman. Well, obviously this is a extremely sensitive matter um that probably is uh way different than other things that we deal with and is not that frequent. But uh my personal observation is that ov"
+  },
+  {
+    "global_idx": 171,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 45,
+    "start": 7109.12,
+    "end": 7122.79,
+    "hms": "01h58m29s-01h58m43s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn45_global171_01h58m29s-01h58m43s.mp4",
+    "text_preview": "So no more. Is there any other public comment here? We're going to close public comment. Um, Dr. Aldridge has a motion on the table. Is"
+  },
+  {
+    "global_idx": 172,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 7122.8,
+    "end": 7125.75,
+    "hms": "01h58m43s-01h58m46s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn04_global172_01h58m43s-01h58m46s.mp4",
+    "text_preview": "I would move to adopt."
+  },
+  {
+    "global_idx": 173,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 39,
+    "start": 7125.76,
+    "end": 7136.79,
+    "hms": "01h58m46s-01h58m57s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn39_global173_01h58m46s-01h58m57s.mp4",
+    "text_preview": "Okay. Is there a second? discuss it. Okay."
+  },
+  {
+    "global_idx": 174,
+    "speaker": "Speaker_07_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 7136.8,
+    "end": 7138.31,
+    "hms": "01h58m57s-01h58m58s",
+    "file_name": "Speaker_07_Voice_Cluster_04_turn09_global174_01h58m57s-01h58m58s.mp4",
+    "text_preview": "Dr. Aldridge."
+  },
+  {
+    "global_idx": 175,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 46,
+    "start": 7138.32,
+    "end": 7220.47,
+    "hms": "01h58m58s-02h00m20s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn46_global175_01h58m58s-02h00m20s.mp4",
+    "text_preview": "Thank you. Um, I would just encourage um I understand that perhaps we need to I and I will work with um Mr. Hopinson um to remove the term advertising out of uh 8.72.020A. that we have some sort of way to memorialize um "
+  },
+  {
+    "global_idx": 176,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 40,
+    "start": 7221.52,
+    "end": 7223.59,
+    "hms": "02h00m22s-02h00m24s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn40_global176_02h00m22s-02h00m24s.mp4",
+    "text_preview": "yes, Dr. Renie,"
+  },
+  {
+    "global_idx": 177,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 46,
+    "start": 7223.6,
+    "end": 7257.35,
+    "hms": "02h00m24s-02h00m57s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn46_global177_02h00m24s-02h00m57s.mp4",
+    "text_preview": "I personally don't find these displays bothersome. Um so, I don't know that I will support the ordinance at this point. However, I guess I'd like to hear from either um our director of public works or our director of CRA"
+  },
+  {
+    "global_idx": 178,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 47,
+    "start": 7257.36,
+    "end": 7306.39,
+    "hms": "02h00m57s-02h01m46s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn47_global178_02h00m57s-02h01m46s.mp4",
+    "text_preview": "Vicky Vicky Neich public works. I have had our uh street alley division request um guidance on this um the one on nation way is especially big. It's getting bigger all the time. Um so it is a it is a concern. I would say"
+  },
+  {
+    "global_idx": 179,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 47,
+    "start": 7307.68,
+    "end": 7314.23,
+    "hms": "02h01m48s-02h01m54s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn47_global179_02h01m48s-02h01m54s.mp4",
+    "text_preview": "Madam Chairwoman, to Director Nichek. So, do we just mow around them now? Is that And leave them alone?"
+  },
+  {
+    "global_idx": 180,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 7314.24,
+    "end": 7318.07,
+    "hms": "02h01m54s-02h01m58s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn05_global180_02h01m54s-02h01m58s.mp4",
+    "text_preview": "Do you madam chair? Yes, that's correct. We mow around them."
+  },
+  {
+    "global_idx": 181,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 48,
+    "start": 7318.08,
+    "end": 7325.99,
+    "hms": "02h01m58s-02h02m06s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn48_global181_02h01m58s-02h02m06s.mp4",
+    "text_preview": "Okay. And obviously we don't get in the middle with a weed eater and clean up the grass growing up around the display."
+  },
+  {
+    "global_idx": 182,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 48,
+    "start": 7326.0,
+    "end": 7334.87,
+    "hms": "02h02m06s-02h02m15s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn48_global182_02h02m06s-02h02m15s.mp4",
+    "text_preview": "Um through you chair. We don't use weed eaters. We use large flail mower. So you'd have CR may um I'm not sure how they handle it."
+  },
+  {
+    "global_idx": 183,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 49,
+    "start": 7334.88,
+    "end": 7345.51,
+    "hms": "02h02m15s-02h02m26s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn49_global183_02h02m15s-02h02m26s.mp4",
+    "text_preview": "Okay. So my but as I'm envisioning it, if you mow around it, then if the grass grows up in amongst the memorial, that's up to whoever put the memorial there. They're currently"
+  },
+  {
+    "global_idx": 184,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 41,
+    "start": 7345.52,
+    "end": 7348.71,
+    "hms": "02h02m26s-02h02m29s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn41_global184_02h02m26s-02h02m29s.mp4",
+    "text_preview": "correct. Okay. Thank you."
+  },
+  {
+    "global_idx": 185,
+    "speaker": "Speaker_09_Meeting_Chair",
+    "speaker_turn": 13,
+    "start": 7348.72,
+    "end": 7359.75,
+    "hms": "02h02m29s-02h02m40s",
+    "file_name": "Speaker_09_Meeting_Chair_turn13_global185_02h02m29s-02h02m40s.mp4",
+    "text_preview": "Okay. Any other comments? Okay. So, we have a motion on the table and a second. All those in favor of the ordinance, um please signify by saying I."
+  },
+  {
+    "global_idx": 186,
+    "speaker": "Speaker_04_Voice_Cluster_01",
+    "speaker_turn": 42,
+    "start": 7359.76,
+    "end": 7362.55,
+    "hms": "02h02m40s-02h02m43s",
+    "file_name": "Speaker_04_Voice_Cluster_01_turn42_global186_02h02m40s-02h02m43s.mp4",
+    "text_preview": "I. Opposed? No."
+  },
+  {
+    "global_idx": 187,
+    "speaker": "Speaker_01_Voice_Cluster_05",
+    "speaker_turn": 49,
+    "start": 7362.56,
+    "end": 7381.16,
+    "hms": "02h02m43s-02h03m01s",
+    "file_name": "Speaker_01_Voice_Cluster_05_turn49_global187_02h02m43s-02h03m01s.mp4",
+    "text_preview": "Okay. the uh recommendation there will be no recommendation to the commit to the uh council on Monday night and with that there's no more business so we are adjourned. Thank you all for being very patient. Go ahead."
+  }
+]
