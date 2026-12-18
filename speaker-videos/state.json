@@ -2025,6 +2025,19 @@
       "speakers": 8,
       "clips": 56,
       "status": "published"
+    },
+    "cochwy-Finance_Committee_12-16-25": {
+      "identifier": "cochwy-Finance_Committee_12-16-25",
+      "date": "2025-12-16",
+      "title": "Finance Committee 12-16-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-12-16-ee_12-16-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-16-ee_12-16-25",
+      "index_path": "speaker-videos/2025-12-16_Finance_Committee_12-16-25/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-12-16_Finance_Committee_12-16-25/episode.json",
+      "speakers": 11,
+      "clips": 93,
+      "status": "published"
     }
   }
 }
