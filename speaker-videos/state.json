@@ -2077,6 +2077,19 @@
       "speakers": 9,
       "clips": 130,
       "status": "published"
+    },
+    "cochwy-City_Council_Meeting_-_12-08-25": {
+      "identifier": "cochwy-City_Council_Meeting_-_12-08-25",
+      "date": "2025-12-09",
+      "title": "City Council Meeting - 12-08-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-12-09-_-_12-08-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-09-_-_12-08-25",
+      "index_path": "speaker-videos/2025-12-09_City_Council_Meeting_-_12-08-25/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-12-09_City_Council_Meeting_-_12-08-25/episode.json",
+      "speakers": 9,
+      "clips": 54,
+      "status": "published"
     }
   }
 }
