@@ -1,0 +1,63 @@
+{
+  "identifier": "cochwy-CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Centers",
+  "title": "CTAC Fireside Chat - Cortney Thompson - Data Centers",
+  "date": "2025-12-19",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-12-19-ata_Centers",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-19-ata_Centers",
+  "archive_embed_url": "https://archive.org/embed/cochwy-CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Centers",
+  "archive_stream_url": "https://archive.org/download/cochwy-CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Centers/CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Centers.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_03",
+      "clips_count": 16,
+      "size_bytes": 139844401,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_01_Voice_Cluster_03_16_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_08",
+      "clips_count": 19,
+      "size_bytes": 156776251,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_02_Voice_Cluster_08_19_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_04",
+      "clips_count": 9,
+      "size_bytes": 43200698,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_03_Voice_Cluster_04_09_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_01",
+      "clips_count": 4,
+      "size_bytes": 7443245,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_04_Voice_Cluster_01_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_02",
+      "clips_count": 3,
+      "size_bytes": 8740867,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_05_Voice_Cluster_02_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_06",
+      "clips_count": 3,
+      "size_bytes": 1689679,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_06_Voice_Cluster_06_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_05",
+      "clips_count": 1,
+      "size_bytes": 371218,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_07_Voice_Cluster_05_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_07",
+      "clips_count": 1,
+      "size_bytes": 853692,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-19-ata_Centers/Speaker_08_Voice_Cluster_07_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 56
+}
