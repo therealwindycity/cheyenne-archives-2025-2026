@@ -1,0 +1,134 @@
+{
+  "identifier": "cochwy-City_Council_-_01-12-26",
+  "title": "City Council - 01-12-26",
+  "date": "2026-01-13",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-01-13-_-_01-12-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-01-13-_-_01-12-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_-_01-12-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_-_01-12-26/City_Council_-_01-12-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 49,
+      "size_bytes": 90295551,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_01_Voice_Cluster_02_49_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 87,
+      "size_bytes": 717548648,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_02_Voice_Cluster_01_87_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_07",
+      "clips_count": 60,
+      "size_bytes": 113347283,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_03_Voice_Cluster_07_60_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_03",
+      "clips_count": 7,
+      "size_bytes": 4476847,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_05_Voice_Cluster_03_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_06",
+      "clips_count": 4,
+      "size_bytes": 3145445,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_06_Voice_Cluster_06_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_05",
+      "clips_count": 6,
+      "size_bytes": 6100178,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_07_Voice_Cluster_05_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Meeting_Chair",
+      "clips_count": 12,
+      "size_bytes": 20280408,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_08_Meeting_Chair_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Meeting_Clerk",
+      "clips_count": 3,
+      "size_bytes": 7694867,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_09_Meeting_Clerk_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_10",
+      "clips_count": 2,
+      "size_bytes": 1696322,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_10_Voice_Cluster_10_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_09",
+      "clips_count": 1,
+      "size_bytes": 771030,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_11_Voice_Cluster_09_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_12_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 11628098,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_12_Voice_Cluster_04_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_13_Clarence_Fischer",
+      "clips_count": 1,
+      "size_bytes": 5967187,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_13_Clarence_Fischer_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_14_John_Pulse",
+      "clips_count": 1,
+      "size_bytes": 6255418,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-13-_-_01-12-26/Speaker_14_John_Pulse_01_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 174.239,
+      "hms": "00h02m54s",
+      "summary": "Number six, election of city council president for 2026."
+    },
+    {
+      "start": 525.8389999999999,
+      "hms": "00h08m46s",
+      "summary": "Number 8B. Public hearing for a transfer of ownership of retail liquor license application filed with the city clerk's office for AC's range LLC doing business as AC's range 1505 Pioneer Avenue Cheyenne Wyoming license currently held by FNG Corporation doing business as the green"
+    },
+    {
+      "start": 1055.039,
+      "hms": "00h17m35s",
+      "summary": "Number 8 C. Public hearing for a transfer of ownership of retail liquor license application filed with the city clerk's office for Westby Edge LLC doing business as Westby Edge Brewing 714 West 20th Street Cheyenne Wyoming license currently held by Scooters Scoreboard Bar Inc."
+    },
+    {
+      "start": 1531.039,
+      "hms": "00h25m31s",
+      "summary": "This ordinance is approved on third and final reading. [clears throat]"
+    },
+    {
+      "start": 1535.36,
+      "hms": "00h25m35s",
+      "summary": "Number 10, ordinance, second reading, creating chapter 1.28, administrative inspection warrants, establishing authority for their issuance, and amending the municipal code of the city of Cheyenne, Wyoming, to authorize certain city officials as specified to apply for administrati"
+    },
+    {
+      "start": 7392.639,
+      "hms": "02h03m13s",
+      "summary": "I see none. All right, the motion is before us is to approve the ordinance on second reading. All those in favor, please signify by saying I."
+    },
+    {
+      "start": 7402.639,
+      "hms": "02h03m23s",
+      "summary": "Those opposed? [No.] Dr. Aldridge, Mr. Moody, and Dr. Renie are nos. The ordinance is approved on second reading. Mr."
+    },
+    {
+      "start": 7548.639,
+      "hms": "02h05m49s",
+      "summary": "We're taking a good news? to order, sir. please. Number 11, ordinance, first reading, annexing to the city of Cheyenne, Wyoming, various tracks of land completely surrounded by current city limits situally located south of Story Boulevard, east of Powder House Road, north of Del "
+    }
+  ],
+  "turns_count": 235
+}
