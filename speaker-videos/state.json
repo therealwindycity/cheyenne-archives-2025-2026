@@ -1986,6 +1986,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_Council_Update_December_2025": {
+      "identifier": "cochwy-City_Council_Update_December_2025",
+      "date": "2025-12-31",
+      "title": "City Council Update December 2025",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-12-31-cember_2025",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-31-cember_2025",
+      "index_path": "speaker-videos/2025-12-31_City_Council_Update_December_2025/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-12-31_City_Council_Update_December_2025/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
