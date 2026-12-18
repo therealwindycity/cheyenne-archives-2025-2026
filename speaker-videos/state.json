@@ -2051,6 +2051,19 @@
       "speakers": 11,
       "clips": 72,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_10-12-25_-_Cheyenne_Regional_Airport_Master_Plan_Presentation": {
+      "identifier": "cochwy-Work_Session_-_10-12-25_-_Cheyenne_Regional_Airport_Master_Plan_Presentation",
+      "date": "2025-12-13",
+      "title": "Work Session - 10-12-25 - Cheyenne Regional Airport Master Plan Presentation",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-12-13-resentation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-13-resentation",
+      "index_path": "speaker-videos/2025-12-13_Work_Session_-_10-12-25_-_Cheyenne_Regional_Airpo/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-12-13_Work_Session_-_10-12-25_-_Cheyenne_Regional_Airpo/episode.json",
+      "speakers": 9,
+      "clips": 64,
+      "status": "published"
     }
   }
 }
