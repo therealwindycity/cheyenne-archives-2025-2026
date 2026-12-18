@@ -1,0 +1,92 @@
+{
+  "identifier": "cochwy-Finance_Committee_01-06-26",
+  "title": "Finance Committee 01-06-26",
+  "date": "2026-01-06",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-01-06-ee_01-06-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-01-06-ee_01-06-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Finance_Committee_01-06-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Finance_Committee_01-06-26/Finance_Committee_01-06-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_06",
+      "clips_count": 14,
+      "size_bytes": 96374516,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_01_Voice_Cluster_06_14_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_04",
+      "clips_count": 13,
+      "size_bytes": 19973515,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_02_Voice_Cluster_04_13_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 5,
+      "size_bytes": 15186867,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_03_Voice_Cluster_01_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Meeting_Chair",
+      "clips_count": 7,
+      "size_bytes": 11109042,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_04_Meeting_Chair_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_05",
+      "clips_count": 1,
+      "size_bytes": 692571,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_05_Voice_Cluster_05_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Meeting_Clerk",
+      "clips_count": 2,
+      "size_bytes": 3168294,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_06_Meeting_Clerk_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_03",
+      "clips_count": 1,
+      "size_bytes": 4091277,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_07_Voice_Cluster_03_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Amy_Gorby",
+      "clips_count": 1,
+      "size_bytes": 4118851,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_08_Amy_Gorby_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_08",
+      "clips_count": 2,
+      "size_bytes": 1557141,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_10_Voice_Cluster_08_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_07",
+      "clips_count": 3,
+      "size_bytes": 2266346,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_11_Voice_Cluster_07_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_12_Voice_Cluster_02",
+      "clips_count": 5,
+      "size_bytes": 9381715,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-06-ee_01-06-26/Speaker_12_Voice_Cluster_02_05_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 188.72,
+      "hms": "00h03m09s",
+      "summary": "Number 16. Resolution approving a sponsorship by Bison Beverage for Cheyenne Frontier Days events occurring July 17th through July 26th of 2026, July 23rd through August 1st, 2027, and July 21st through July 30th of 2028."
+    },
+    {
+      "start": 873.199,
+      "hms": "00h14m33s",
+      "summary": "Number 18 C. the agreement between the city of Cheyenne and Ring Central LLC for providing cloud-based enterprise telecom services for all city departments and divisions from the general fund"
+    }
+  ],
+  "turns_count": 54
+}
