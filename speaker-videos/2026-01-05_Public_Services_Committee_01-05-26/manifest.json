@@ -1,0 +1,272 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 64.96,
+    "end": 105.83,
+    "hms": "00h01m05s-00h01m46s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h01m05s-00h01m46s.mp4",
+    "text_preview": "a lot of people here. January 5th, 2026 public services committee. Um I would ask that anyone in the room silence your phone or your electronics if you could please. Uh we have one item on the agenda today. That's the on"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 105.84,
+    "end": 125.11,
+    "hms": "00h01m46s-00h02m05s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn01_global002_00h01m46s-00h02m05s.mp4",
+    "text_preview": "Number nine, ordinance, second reading, creating chapter 1.28, 28 administrative inspection warrants establishing authority for their issuance and amending the municipal code of the city of Cheyenne, Wyoming to authorize"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 125.12,
+    "end": 139.11,
+    "hms": "00h02m05s-00h02m19s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global003_00h02m05s-00h02m19s.mp4",
+    "text_preview": "And could we have a staff report, please? Hopinson, deputy city attorney. Welcome."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 139.12,
+    "end": 274.23,
+    "hms": "00h02m19s-00h04m34s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn02_global004_00h02m19s-00h04m34s.mp4",
+    "text_preview": "Um, I was just going to give kind of a brief overview about inspection warrants generally and I would defer kind of the policy to the uh the chief building official or uh the fire chief to speak to the uh the committee a"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 274.24,
+    "end": 278.55,
+    "hms": "00h04m34s-00h04m39s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global005_00h04m34s-00h04m39s.mp4",
+    "text_preview": "Thank you, David. Questions from the committee for staff. Dr."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 278.56,
+    "end": 325.59,
+    "hms": "00h04m39s-00h05m26s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn03_global006_00h04m39s-00h05m26s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Um, can you just give me an example of when we would use this? Sure. So, um, I think one of the kind of genesis for for this stems from, you know, if there's an abandoned property, uh, and they we c"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 325.6,
+    "end": 373.99,
+    "hms": "00h05m26s-00h06m14s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn01_global007_00h05m26s-00h06m14s.mp4",
+    "text_preview": "Dr. Aldridge. Chairman Crave for you. So, if we had an individual um who had a property that had been red tagged um many months ago and the building inspector has basically said, \"This property needs to be inspected befo"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 374.0,
+    "end": 413.03,
+    "hms": "00h06m14s-00h06m53s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn04_global008_00h06m14s-00h06m53s.mp4",
+    "text_preview": "Uh so potentially yes. You know they they still have the requirement to seek out consent. That's one thing that this does require prior to getting a warrant. They have to seek consent. if they can't obtain consent, but t"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 413.04,
+    "end": 416.95,
+    "hms": "00h06m53s-00h06m57s",
+    "file_name": "Speaker_04_Meeting_Chair_turn01_global009_00h06m53s-00h06m57s.mp4",
+    "text_preview": "Councilman White. Any questions for staff?"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 416.96,
+    "end": 425.51,
+    "hms": "00h06m57s-00h07m06s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn01_global010_00h06m57s-00h07m06s.mp4",
+    "text_preview": "No, I don't have any questions. I think Dr. Aldridge um asked a question that gave me more information. So, thank you."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 425.52,
+    "end": 581.91,
+    "hms": "00h07m06s-00h09m42s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn05_global011_00h07m06s-00h09m42s.mp4",
+    "text_preview": "All right. Thank you, sir. Appreciate it. We'll open it up for public comment. Uh is there anyone in the room or um online that would like to speak to us? Chief Fire Rescue. Um just to to kind of elaborate on some of tha"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 581.92,
+    "end": 609.99,
+    "hms": "00h09m42s-00h10m10s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn02_global012_00h09m42s-00h10m10s.mp4",
+    "text_preview": "Chairman Crave through you. I was I'm just wondering what have we because I'm guessing and knowing that we there have been properties we've had to um access in order to board up and things like that where we might not ha"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 610.0,
+    "end": 674.07,
+    "hms": "00h10m10s-00h11m14s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn06_global013_00h10m10s-00h11m14s.mp4",
+    "text_preview": "Um no. We typically pause and and try to gain who who the property owner is, get a hold of them. Um we just had one recently down on First and Mory where we had trouble getting hold of the property owner. Um but some aba"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 674.08,
+    "end": 686.63,
+    "hms": "00h11m14s-00h11m27s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn03_global014_00h11m14s-00h11m27s.mp4",
+    "text_preview": "That that was going to be my next question. Chairman Crave, do we have any other tools that would could be utilized in place of this administrative warrant in order to gain access?"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 686.64,
+    "end": 688.23,
+    "hms": "00h11m27s-00h11m28s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn02_global015_00h11m27s-00h11m28s.mp4",
+    "text_preview": "Legally speaking,"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 688.24,
+    "end": 712.07,
+    "hms": "00h11m28s-00h11m52s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn07_global016_00h11m28s-00h11m52s.mp4",
+    "text_preview": "well, preferably, yes. or or hardware speaking like we we do have we do have tools as far as as drones and things like that but even that is I I would defer again to the attorney's office of where some of that you know e"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 712.08,
+    "end": 721.75,
+    "hms": "00h11m52s-00h12m02s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn04_global017_00h11m52s-00h12m02s.mp4",
+    "text_preview": "that's my understanding as well is that with drones that there is a state statute that's been passed in recently in the last few years that does limit the access we have for drone footage."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_02_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 721.76,
+    "end": 796.31,
+    "hms": "00h12m02s-00h13m16s",
+    "file_name": "Speaker_02_Voice_Cluster_04_turn08_global018_00h12m02s-00h13m16s.mp4",
+    "text_preview": "Sure. And and state statute really leans us instead and states that our department's responsible for doing these things, but it doesn't give us the tool to actually do it as well as the fire code. Um it states we should "
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 796.32,
+    "end": 801.91,
+    "hms": "00h13m16s-00h13m22s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global019_00h13m16s-00h13m22s.mp4",
+    "text_preview": "Thank you. Councilman White, any uh questions?"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 801.92,
+    "end": 864.71,
+    "hms": "00h13m22s-00h14m25s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn03_global020_00h13m22s-00h14m25s.mp4",
+    "text_preview": "Um, no, sir. I I would just point out that I appreciate uh Chief Daicorn's uh testimony and it's very timely because um this past Saturday we had a ward one counsel and coffee and we had I had a constituent show me pictu"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 864.72,
+    "end": 955.27,
+    "hms": "00h14m25s-00h15m55s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn05_global021_00h14m25s-00h15m55s.mp4",
+    "text_preview": "Thank you. Thank you, Chief. Any other uh, public comments? Yes, sir. David. to clarify one thing about how it's currently drafted. It generally doesn't apply to what you can might think of as the nuisance statutes or co"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 955.28,
+    "end": 970.63,
+    "hms": "00h15m55s-00h16m11s",
+    "file_name": "Speaker_04_Meeting_Chair_turn02_global022_00h15m55s-00h16m11s.mp4",
+    "text_preview": "thank you. Thank you. Is there anyone else uh in the room or online that would like to make a public comment? Jennifer, anybody? Could we have a motion, please?"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 970.64,
+    "end": 972.31,
+    "hms": "00h16m11s-00h16m12s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global023_00h16m11s-00h16m12s.mp4",
+    "text_preview": "I would move to approve."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 973.04,
+    "end": 978.07,
+    "hms": "00h16m13s-00h16m18s",
+    "file_name": "Speaker_04_Meeting_Chair_turn03_global024_00h16m13s-00h16m18s.mp4",
+    "text_preview": "We have a motion to approve in a second. Discussion by the committee."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 978.08,
+    "end": 982.47,
+    "hms": "00h16m18s-00h16m22s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global025_00h16m18s-00h16m22s.mp4",
+    "text_preview": "Discussion. [Councilman White. Anything?] No. No, sir."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 982.48,
+    "end": 986.47,
+    "hms": "00h16m22s-00h16m26s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn04_global026_00h16m22s-00h16m26s.mp4",
+    "text_preview": "All right. All in favor signify by saying I. I. I"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 986.48,
+    "end": 994.52,
+    "hms": "00h16m26s-00h16m35s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global027_00h16m26s-00h16m35s.mp4",
+    "text_preview": "opposed. The recommendation for Monday night will be to approve. That's the end of our agenda. Thank you very much."
+  }
+]
