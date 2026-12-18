@@ -1,0 +1,69 @@
+{
+  "identifier": "cochwy-Work_Session_-_10-12-25_-_Cheyenne_Regional_Airport_Master_Plan_Presentation",
+  "title": "Work Session - 10-12-25 - Cheyenne Regional Airport Master Plan Presentation",
+  "date": "2025-12-13",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-12-13-resentation",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-13-resentation",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Work_Session_-_10-12-25_-_Cheyenne_Regional_Airport_Master_Plan_Presentation",
+  "archive_stream_url": "https://archive.org/download/cochwy-Work_Session_-_10-12-25_-_Cheyenne_Regional_Airport_Master_Plan_Presentation/Work_Session_-_10-12-25_-_Cheyenne_Regional_Airport_Master_Plan_Presentation.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_05",
+      "clips_count": 9,
+      "size_bytes": 18225269,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_01_Voice_Cluster_05_09_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 12,
+      "size_bytes": 12500647,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_02_Voice_Cluster_02_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 10,
+      "size_bytes": 51033581,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_03_Voice_Cluster_01_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_08",
+      "clips_count": 12,
+      "size_bytes": 158336632,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_04_Voice_Cluster_08_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_07",
+      "clips_count": 6,
+      "size_bytes": 50188080,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_05_Voice_Cluster_07_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_04",
+      "clips_count": 8,
+      "size_bytes": 10432673,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_06_Voice_Cluster_04_08_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_06",
+      "clips_count": 3,
+      "size_bytes": 15658491,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_07_Voice_Cluster_06_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_09",
+      "clips_count": 3,
+      "size_bytes": 7936654,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_08_Voice_Cluster_09_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Voice_Cluster_03",
+      "clips_count": 1,
+      "size_bytes": 1433465,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-13-resentation/Speaker_09_Voice_Cluster_03_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 64
+}
