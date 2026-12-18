@@ -2012,6 +2012,19 @@
       "speakers": 15,
       "clips": 167,
       "status": "published"
+    },
+    "cochwy-CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Centers": {
+      "identifier": "cochwy-CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Centers",
+      "date": "2025-12-19",
+      "title": "CTAC Fireside Chat - Cortney Thompson - Data Centers",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-12-19-ata_Centers",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-19-ata_Centers",
+      "index_path": "speaker-videos/2025-12-19_CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Cent/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-12-19_CTAC_Fireside_Chat_-_Cortney_Thompson_-_Data_Cent/episode.json",
+      "speakers": 8,
+      "clips": 56,
+      "status": "published"
     }
   }
 }
