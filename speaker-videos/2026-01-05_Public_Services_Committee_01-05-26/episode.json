@@ -1,0 +1,51 @@
+{
+  "identifier": "cochwy-Public_Services_Committee_01-05-26",
+  "title": "Public Services Committee 01-05-26",
+  "date": "2026-01-05",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-01-05-ee_01-05-26",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-01-05-ee_01-05-26",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Public_Services_Committee_01-05-26",
+  "archive_stream_url": "https://archive.org/download/cochwy-Public_Services_Committee_01-05-26/Public_Services_Committee_01-05-26.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 7,
+      "size_bytes": 10926795,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-05-ee_01-05-26/Speaker_01_Voice_Cluster_02_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_04",
+      "clips_count": 8,
+      "size_bytes": 59734956,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-05-ee_01-05-26/Speaker_02_Voice_Cluster_04_08_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 5,
+      "size_bytes": 19375802,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-05-ee_01-05-26/Speaker_03_Voice_Cluster_01_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Meeting_Chair",
+      "clips_count": 3,
+      "size_bytes": 4261546,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-05-ee_01-05-26/Speaker_04_Meeting_Chair_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_03",
+      "clips_count": 4,
+      "size_bytes": 9179293,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-01-05-ee_01-05-26/Speaker_05_Voice_Cluster_03_04_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 105.84,
+      "hms": "00h01m46s",
+      "summary": "Number nine, ordinance, second reading, creating chapter 1.28, 28 administrative inspection warrants establishing authority for their issuance and amending the municipal code of the city of Cheyenne, Wyoming to authorize certain city officials as specified to apply for administra"
+    }
+  ],
+  "turns_count": 27
+}
