@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_Council_Update_November_2025",
+  "title": "City Council Update November 2025",
+  "date": "2025-12-31",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-12-31-vember_2025",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-31-vember_2025",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_Update_November_2025",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_Update_November_2025/City_Council_Update_November_2025.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 42753815,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-12-31-vember_2025/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
