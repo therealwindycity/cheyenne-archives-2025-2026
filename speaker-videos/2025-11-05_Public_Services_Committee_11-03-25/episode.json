@@ -1,0 +1,45 @@
+{
+  "identifier": "cochwy-Public_Services_Committee_11-03-25",
+  "title": "Public Services Committee 11-03-25",
+  "date": "2025-11-05",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-11-05-ee_11-03-25",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-11-05-ee_11-03-25",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Public_Services_Committee_11-03-25",
+  "archive_stream_url": "https://archive.org/download/cochwy-Public_Services_Committee_11-03-25/Public_Services_Committee_11-03-25.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 6,
+      "size_bytes": 21131953,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-05-ee_11-03-25/Speaker_01_Voice_Cluster_01_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Meeting_Clerk",
+      "clips_count": 1,
+      "size_bytes": 4303634,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-05-ee_11-03-25/Speaker_02_Meeting_Clerk_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_02",
+      "clips_count": 6,
+      "size_bytes": 25137276,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-05-ee_11-03-25/Speaker_03_Voice_Cluster_02_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Meeting_Chair",
+      "clips_count": 4,
+      "size_bytes": 34094076,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-05-ee_11-03-25/Speaker_04_Meeting_Chair_04_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 96.96000000000001,
+      "hms": "00h01m37s",
+      "summary": "Number 10, ordinance, third reading, amendments amending sections 1.4.3, 1.4.4, 5.1.4, 5.7.10, and 5.8.2. 2 of the unified development code to define recreational vehicle parks and campgrounds. Designate zone districts for their operation. Create specific use standards for recrea"
+    }
+  ],
+  "turns_count": 17
+}
