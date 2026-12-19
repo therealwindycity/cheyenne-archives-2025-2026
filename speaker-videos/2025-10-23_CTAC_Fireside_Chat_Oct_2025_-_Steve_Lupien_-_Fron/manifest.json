@@ -1,0 +1,522 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 28.56,
+    "end": 43.99,
+    "hms": "00h00m29s-00h00m44s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h00m29s-00h00m44s.mp4",
+    "text_preview": "tokens here in Wyoming. I'm Summer Wson from the Cheyenne Technology Advisory Council or CATAC and I'm joined today by our SeaTac President Matt Fields and fellow members Caitlyn Russ and Paul Ogle. You guys want to say "
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 44.0,
+    "end": 46.15,
+    "hms": "00h00m44s-00h00m46s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn01_global002_00h00m44s-00h00m46s.mp4",
+    "text_preview": "Hey Summer. Thanks. Hello."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 46.16,
+    "end": 47.51,
+    "hms": "00h00m46s-00h00m48s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn01_global003_00h00m46s-00h00m48s.mp4",
+    "text_preview": "Hello."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 47.52,
+    "end": 62.31,
+    "hms": "00h00m48s-00h01m02s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global004_00h00m48s-00h01m02s.mp4",
+    "text_preview": "All right. Um, so today we're talking about Wyoming's crypto landscape. Um, so a quick poll here. How many of us I guess show hands or just a quick hello. How many of you have dabbled in cryptocurrency?"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 62.32,
+    "end": 64.15,
+    "hms": "00h01m02s-00h01m04s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn01_global005_00h01m02s-00h01m04s.mp4",
+    "text_preview": "Yeah,"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 64.16,
+    "end": 71.75,
+    "hms": "00h01m04s-00h01m12s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn01_global006_00h01m04s-00h01m12s.mp4",
+    "text_preview": "wallets. Yeah, wallets, mining, exchanges. So,"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 71.76,
+    "end": 126.23,
+    "hms": "00h01m12s-00h02m06s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global007_00h01m12s-00h02m06s.mp4",
+    "text_preview": "of course, Steve has, right? Um, well, Wyoming is known for its wide open spaces, but it's also pioneering in in a way too in the world of finance. So, uh, the state of Wyoming has just launched the Frontier Stable token"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 126.24,
+    "end": 206.47,
+    "hms": "00h02m06s-00h03m26s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn01_global008_00h02m06s-00h03m26s.mp4",
+    "text_preview": "Well, sure. Thank you. Thank you so much, Summer, and rest of the panel. Thank you for uh for inviting me. Um yeah, I'm um I'm a faculty member at the University of Wyoming. I teach in accounting and finance and I lead t"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 206.48,
+    "end": 226.71,
+    "hms": "00h03m26s-00h03m47s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn04_global009_00h03m26s-00h03m47s.mp4",
+    "text_preview": "Fantastic. Thanks, Steve. Um, so to kind of help unpack this for our audience, um, who could be the general public, they could be other tech experts as well, but I mean just to kind of lay a good foundation, what exactly"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 226.72,
+    "end": 684.63,
+    "hms": "00h03m47s-00h11m25s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn02_global010_00h03m47s-00h11m25s.mp4",
+    "text_preview": "Yeah, let me take one little bit of a step back. Um, and I want to I want to kind of introduce the audience the same way I would in my uh academic programs because a lot of people um are often um they intermix terms some"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 684.64,
+    "end": 715.91,
+    "hms": "00h11m25s-00h11m56s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn01_global011_00h11m25s-00h11m56s.mp4",
+    "text_preview": "Okay. So, Steve, real quick, I want to jump on two things. The fourth leg you just talked about where it's an NFT, a representation of something that actually exists. Mhm. I mean, that's pretty similar to you going down "
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 715.92,
+    "end": 718.63,
+    "hms": "00h11m56s-00h11m59s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn02_global012_00h11m56s-00h11m59s.mp4",
+    "text_preview": "Matt, is it the same thing?"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 718.64,
+    "end": 953.67,
+    "hms": "00h11m59s-00h15m54s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn03_global013_00h11m59s-00h15m54s.mp4",
+    "text_preview": "Is it the same thing? Well, except there's an intermediary involved. Okay. Why do we need the government to tell me I own a car? Okay. Can't technology solve that problem for us? You know, when I go and get a title for m"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 953.68,
+    "end": 968.95,
+    "hms": "00h15m54s-00h16m09s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn02_global014_00h15m54s-00h16m09s.mp4",
+    "text_preview": "Yeah. I mean, going back to your same vehicle case, then if you were to buy a vehicle with the blockchain in the background, it's no different than going to Carfax and checking the history of a VIN number, you're going t"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 968.96,
+    "end": 992.07,
+    "hms": "00h16m09s-00h16m32s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn04_global015_00h16m09s-00h16m32s.mp4",
+    "text_preview": "Um, I I don't want to disparage a company, so I won't mention one, but a company like Carfax um was actually implicated in rolling back odometer numbers on some of the cars that they were selling. Okay. to increase their"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 992.08,
+    "end": 997.35,
+    "hms": "00h16m32s-00h16m37s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn03_global016_00h16m32s-00h16m37s.mp4",
+    "text_preview": "Yeah. So, I guess that immutable piece of trust is pretty pretty critical for this."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 997.76,
+    "end": 1089.03,
+    "hms": "00h16m38s-00h18m09s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn05_global017_00h16m38s-00h18m09s.mp4",
+    "text_preview": "So, and and and this technology does that perfectly because of the immutability of the data. And by the way, that's equally important if we go back to the stablecoin question because, you know, I I'm I I I serve uh on a "
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_09_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 1090.64,
+    "end": 1092.47,
+    "hms": "00h18m11s-00h18m12s",
+    "file_name": "Speaker_09_Voice_Cluster_10_turn01_global018_00h18m11s-00h18m12s.mp4",
+    "text_preview": "I guess I would agree."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 1092.48,
+    "end": 1108.95,
+    "hms": "00h18m12s-00h18m29s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn05_global019_00h18m12s-00h18m29s.mp4",
+    "text_preview": "Oh, go ahead, Caitlyn. No, I was just going to ask about um you know the risk of cyber attacks. We're talking about you know how this data is trustworthy and I I do agree with that. Um, but what protections are in place "
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 1108.96,
+    "end": 1322.23,
+    "hms": "00h18m29s-00h22m02s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn06_global020_00h18m29s-00h22m02s.mp4",
+    "text_preview": "That's a great that's a great question. Um, uh, Caitlyn, and and quite honestly, technology does a wonderful job of solving the problems that are created by technology. Uh, I've been in the digital asset space going back"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1325.2,
+    "end": 1327.59,
+    "hms": "00h22m05s-00h22m08s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn03_global021_00h22m05s-00h22m08s.mp4",
+    "text_preview": "Summer, you had a question."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 1327.6,
+    "end": 1349.91,
+    "hms": "00h22m08s-00h22m30s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn06_global022_00h22m08s-00h22m30s.mp4",
+    "text_preview": "Yeah. Um, so the state has already used FR&T and pilot programs to reduce contractor payments from like 45 days to a few seconds. So what kind of real world problems can a stable coin like FR&T solve for Wyoming business"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 7,
+    "start": 1350.8,
+    "end": 1481.75,
+    "hms": "00h22m31s-00h24m42s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn07_global023_00h22m31s-00h24m42s.mp4",
+    "text_preview": "Yeah. The the the promise it really brings um in my opinion are really twofold. Um yes, using some of the new electronic systems like Fed Now, um you know, through the banking system, you do get relatively quick payments"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 1481.76,
+    "end": 1484.63,
+    "hms": "00h24m42s-00h24m45s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn07_global024_00h24m42s-00h24m45s.mp4",
+    "text_preview": "with the backing of that immutable record. um"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 1484.64,
+    "end": 1486.79,
+    "hms": "00h24m45s-00h24m47s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn02_global025_00h24m45s-00h24m47s.mp4",
+    "text_preview": "with the backing of your record."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 1486.8,
+    "end": 1538.87,
+    "hms": "00h24m47s-00h25m39s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn08_global026_00h24m47s-00h25m39s.mp4",
+    "text_preview": "Uh one of the things that I really love about technology is the ability to streamline and make processes better faster. And I think because of that, I like, you know, making systems digitized. But if we go back to like t"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 8,
+    "start": 1538.88,
+    "end": 1936.07,
+    "hms": "00h25m39s-00h32m16s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn08_global027_00h25m39s-00h32m16s.mp4",
+    "text_preview": "and and there's something else too that we haven't talked about yet which is an important component as well too which is programmable money and um programmable money I think has a incredibly positive side but also a pote"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 1937.28,
+    "end": 1984.31,
+    "hms": "00h32m17s-00h33m04s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn04_global028_00h32m17s-00h33m04s.mp4",
+    "text_preview": "So Steve, I guess one question I would have in terms of programmable money. So F FRST basically or front FR&T actually is considered programmable money and from the standpoint within the state as a business if I was to t"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 9,
+    "start": 1984.32,
+    "end": 2142.71,
+    "hms": "00h33m04s-00h35m43s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn09_global029_00h33m04s-00h35m43s.mp4",
+    "text_preview": "Well, Matt, by the way, that is the million-dollar question. you you zoomed right in on the um the biggest challenge that the state has today. Okay, this is brand new. Okay, you know, um this type of payment system is go"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_05_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 2142.72,
+    "end": 2147.11,
+    "hms": "00h35m43s-00h35m47s",
+    "file_name": "Speaker_05_Voice_Cluster_04_turn04_global030_00h35m43s-00h35m47s.mp4",
+    "text_preview": "Okay, Paul, you had a question."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_10_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 2147.12,
+    "end": 2161.43,
+    "hms": "00h35m47s-00h36m01s",
+    "file_name": "Speaker_10_Voice_Cluster_08_turn01_global031_00h35m47s-00h36m01s.mp4",
+    "text_preview": "Yeah, shout out to the University of Wyoming. I guess I graduated like a few years too early to get on board with crypto, but I got my CS degree. I got my CS degree from there. So, uh, we were just beginning to, I think,"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 2161.44,
+    "end": 2162.23,
+    "hms": "00h36m01s-00h36m02s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn01_global032_00h36m01s-00h36m02s.mp4",
+    "text_preview": "We have a dope"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 2162.24,
+    "end": 2164.39,
+    "hms": "00h36m02s-00h36m04s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn02_global033_00h36m02s-00h36m04s.mp4",
+    "text_preview": "moment. Paul, welcome back. Come on, man."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_10_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 2165.28,
+    "end": 2224.87,
+    "hms": "00h36m05s-00h37m05s",
+    "file_name": "Speaker_10_Voice_Cluster_08_turn02_global034_00h36m05s-00h37m05s.mp4",
+    "text_preview": "maybe, maybe I'll have to go see if I I paid all my, uh, my trans park bills. But to go back to that point, I think you know, Bitcoin has been around for so long and I remember the poor sap story where was like the first"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 10,
+    "start": 2224.88,
+    "end": 2390.07,
+    "hms": "00h37m05s-00h39m50s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn10_global035_00h37m05s-00h39m50s.mp4",
+    "text_preview": "Well, first of all, Paul, 15 years is not that long. And and one of the interesting things, and the Bitcoin maxis are going to yell at me when I make this next statement, so please I'm I'm a I'm a Bitcoin maxi. I'm weari"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 2390.08,
+    "end": 2399.19,
+    "hms": "00h39m50s-00h39m59s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn05_global036_00h39m50s-00h39m59s.mp4",
+    "text_preview": "Yeah, he did the that that person did state recently that he does not regret that transaction, right? That he's essentially the history."
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_10_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 2399.2,
+    "end": 2401.03,
+    "hms": "00h39m59s-00h40m01s",
+    "file_name": "Speaker_10_Voice_Cluster_08_turn03_global037_00h39m59s-00h40m01s.mp4",
+    "text_preview": "I regret it every day of my life."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 11,
+    "start": 2401.04,
+    "end": 2414.55,
+    "hms": "00h40m01s-00h40m15s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn11_global038_00h40m01s-00h40m15s.mp4",
+    "text_preview": "Yeah. Matt, what are you gonna What are you going to say either? you know, gee, you want two pizzas or be a or be a billionaire 15 years later. But you you're absolutely right. Yeah. I I recently saw an interview with hi"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_10_Voice_Cluster_08",
+    "speaker_turn": 4,
+    "start": 2415.52,
+    "end": 2434.87,
+    "hms": "00h40m16s-00h40m35s",
+    "file_name": "Speaker_10_Voice_Cluster_08_turn04_global039_00h40m16s-00h40m35s.mp4",
+    "text_preview": "I have one more question along with stable and then I can pass to Caitlin if that's all right. But we talked about stable coins, but what about the unstable coins that are rugps, right? All these individuals coming out w"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 12,
+    "start": 2434.88,
+    "end": 2601.35,
+    "hms": "00h40m35s-00h43m21s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn12_global040_00h40m35s-00h43m21s.mp4",
+    "text_preview": "Another great question, Paul. You know, one of the things we really teach in our program is understanding utility. You know, there are over 20,000 coins out there. Quite frankly, um I think there's, you know, 20 or 30 th"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 2601.36,
+    "end": 2613.35,
+    "hms": "00h43m21s-00h43m33s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn09_global041_00h43m21s-00h43m33s.mp4",
+    "text_preview": "sure. My my question is just real quick about the critical mass. Um so how can Wyomingites get involved to help increase the critical mass use in Wyoming?"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 13,
+    "start": 2613.36,
+    "end": 2783.43,
+    "hms": "00h43m33s-00h46m23s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn13_global042_00h43m33s-00h46m23s.mp4",
+    "text_preview": "Um to some extent. Um this is not going to be a popular answer. Right now, I think it's incumbent more on um the governor's office and the stable coin commission, which by the way, I think has done a wonderful job. Um I "
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 2783.44,
+    "end": 2835.59,
+    "hms": "00h46m23s-00h47m16s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn10_global043_00h46m23s-00h47m16s.mp4",
+    "text_preview": "And that's that is a great question, Caitlyn. I was going to ask something similar in that, you know, it's not available to the public yet. And if we want to grow and create awareness around it, which will in turn scale "
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 14,
+    "start": 2835.6,
+    "end": 2928.39,
+    "hms": "00h47m16s-00h48m48s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn14_global044_00h47m16s-00h48m48s.mp4",
+    "text_preview": "And if I could come over a little bit of the top on this as well, too. Since the Genius Act was passed in Washington several months ago, Genius Act was a a bipartisan bill that passed through Congress. That alone is shoc"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 2928.4,
+    "end": 2957.99,
+    "hms": "00h48m48s-00h49m18s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn06_global045_00h48m48s-00h49m18s.mp4",
+    "text_preview": "No, that's great. Well, Steve, I think we've run out of time here. So, everyone on on the CAT panel, thank you so much for joining in. Um, for anyone that's interested in it, you can go check out the uh the stable token."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 15,
+    "start": 2958.0,
+    "end": 2973.83,
+    "hms": "00h49m18s-00h49m34s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn15_global046_00h49m18s-00h49m34s.mp4",
+    "text_preview": "If anybody wants to reach out to If anyone wants to reach out to me directly at the university, please feel free to do so. Um, that is part of my responsibility at the university is is public outreach and I'm more than h"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 2974.48,
+    "end": 2978.79,
+    "hms": "00h49m34s-00h49m39s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn11_global047_00h49m34s-00h49m39s.mp4",
+    "text_preview": "Before we let Steve go, Blockchain Stampede next week."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_06_Voice_Cluster_09",
+    "speaker_turn": 16,
+    "start": 2978.8,
+    "end": 3063.19,
+    "hms": "00h49m39s-00h51m03s",
+    "file_name": "Speaker_06_Voice_Cluster_09_turn16_global048_00h49m39s-00h51m03s.mp4",
+    "text_preview": "Correct. Thank you for bringing that up. Um, Monday and Tuesday, the Wyoming Legislators Select Committee will be meeting on campus in the co- library. I believe it's 504. Um so if you want to see how the digital asset l"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 3063.2,
+    "end": 3070.39,
+    "hms": "00h51m03s-00h51m10s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn12_global049_00h51m03s-00h51m10s.mp4",
+    "text_preview": "Yeah. So, every year around this time, expect to look into the the blockchain stampede."
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 3070.4,
+    "end": 3071.83,
+    "hms": "00h51m10s-00h51m12s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn02_global050_00h51m10s-00h51m12s.mp4",
+    "text_preview": "Thanks, Matt."
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 3071.84,
+    "end": 3074.71,
+    "hms": "00h51m12s-00h51m15s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn03_global051_00h51m12s-00h51m15s.mp4",
+    "text_preview": "Awesome. All right. Thanks everyone."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 3074.72,
+    "end": 3079.88,
+    "hms": "00h51m15s-00h51m20s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn02_global052_00h51m15s-00h51m20s.mp4",
+    "text_preview": "Thank you everybody. All right. See you."
+  }
+]
