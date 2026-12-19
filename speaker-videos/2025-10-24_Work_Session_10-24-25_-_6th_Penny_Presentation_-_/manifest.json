@@ -1,0 +1,472 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 15.2,
+    "end": 28.47,
+    "hms": "00h00m15s-00h00m28s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn01_global001_00h00m15s-00h00m28s.mp4",
+    "text_preview": "we're just having online."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 38.72,
+    "end": 79.99,
+    "hms": "00h00m39s-00h01m20s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn01_global002_00h00m39s-00h01m20s.mp4",
+    "text_preview": "I wasn't there. 24th. Good afternoon. There, that's better. And welcome to the October 24th work session. Uh we're going to hear from the engineering department today. Director, do you want questions as we go along or yo"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 80.0,
+    "end": 2062.95,
+    "hms": "00h01m20s-00h34m23s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn01_global003_00h01m20s-00h34m23s.mp4",
+    "text_preview": "Uh Chairman Cra, either way works with me. I'm fine. You can stop me as we go. If you have a question, I'm fine. Okay. Very good. Uh there will be no additional uh questions from the audience or comments. So purely educa"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 2062.96,
+    "end": 2071.59,
+    "hms": "00h34m23s-00h34m32s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn02_global004_00h34m23s-00h34m32s.mp4",
+    "text_preview": "Not at all. Okay, we have questions from the committee. Um, let's start at Lauren. Dr."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 2071.6,
+    "end": 2099.67,
+    "hms": "00h34m32s-00h35m00s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn02_global005_00h34m32s-00h35m00s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Um, I have a couple questions. Um, one is, excuse me, what is the length of the five penny period? Four years. Okay. Um, Mr. Chair, we're good. My other question is um while the this is based on the"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 2099.68,
+    "end": 2116.87,
+    "hms": "00h35m00s-00h35m17s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn02_global006_00h35m00s-00h35m17s.mp4",
+    "text_preview": "Chairman through you to to Dr. Emmens. Dr. Emmens the only thing that I can predict is it does not know because um but obviously we get a little bit of a break on those because the service life as I showed you that graph"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 2117.68,
+    "end": 2190.07,
+    "hms": "00h35m18s-00h36m30s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn01_global007_00h35m18s-00h36m30s.mp4",
+    "text_preview": "Good. I was going to ask you about the your funding request and then whether or not that was keeping up with cost of materials, but you answered that because we all know uh the costs of whether it be road materials, cons"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_07_Tom_Cobb_City_Engineer",
+    "speaker_turn": 1,
+    "start": 2190.08,
+    "end": 2229.75,
+    "hms": "00h36m30s-00h37m10s",
+    "file_name": "Speaker_07_Tom_Cobb_City_Engineer_turn01_global008_00h36m30s-00h37m10s.mp4",
+    "text_preview": "Chairman Cra through you to to Councilman White. I I'm not 100% sure right now, but I think I'm going to give you my guess. So, this is Tom Cobb estimated engineer guess. A lot of it has to do with labor availability. Ok"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_08_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 2229.76,
+    "end": 2232.31,
+    "hms": "00h37m10s-00h37m12s",
+    "file_name": "Speaker_08_Voice_Cluster_08_turn01_global009_00h37m10s-00h37m12s.mp4",
+    "text_preview": "I appreciate appreciate the answer, Tom. Thank you,"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 2232.32,
+    "end": 2234.07,
+    "hms": "00h37m12s-00h37m14s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn03_global010_00h37m12s-00h37m14s.mp4",
+    "text_preview": "Dr. W."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 2234.08,
+    "end": 2346.87,
+    "hms": "00h37m14s-00h39m07s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn01_global011_00h37m14s-00h39m07s.mp4",
+    "text_preview": "Thank you, Chairman Crave. I have several questions. Um first and foremost, thank you for all your hard work because um it is definitely uh a difficult task, I think, given the dollars that you have to work with and it's"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 2346.88,
+    "end": 2381.03,
+    "hms": "00h39m07s-00h39m41s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn03_global012_00h39m07s-00h39m41s.mp4",
+    "text_preview": "Excuse me. Chairman Sra through you to Dr. I we do um because again the but the camera is only looking at it does look at the whole picture but the payment distresses it kind of starts to get a little rough when you get "
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 2381.04,
+    "end": 2407.67,
+    "hms": "00h39m41s-00h40m08s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn02_global013_00h39m41s-00h40m08s.mp4",
+    "text_preview": "You talked about your budget of $5.5 million per year. That's actually out of fifth penny, correct? That is correct, ma'am. I'm sorry. So you have that 5.5 million plus whatever you're able to ascertain through six penny"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 2407.68,
+    "end": 2420.63,
+    "hms": "00h40m08s-00h40m21s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn04_global014_00h40m08s-00h40m21s.mp4",
+    "text_preview": "Chairman Crave through you to Dr. Aldrich. As I indicated in my I did say that um it was we I've been able to leverage some overage from the fifth penny to to do some more work but Other note then over other than that"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 2420.64,
+    "end": 2421.43,
+    "hms": "00h40m21s-00h40m21s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn01_global015_00h40m21s-00h40m21s.mp4",
+    "text_preview": "fund. No ma'am"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 2421.44,
+    "end": 2423.99,
+    "hms": "00h40m21s-00h40m24s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn03_global016_00h40m21s-00h40m24s.mp4",
+    "text_preview": "we're not investing in our own roads."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 2424.0,
+    "end": 2426.15,
+    "hms": "00h40m24s-00h40m26s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn02_global017_00h40m24s-00h40m26s.mp4",
+    "text_preview": "Not that I'm aware of."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 2426.16,
+    "end": 2459.35,
+    "hms": "00h40m26s-00h40m59s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn04_global018_00h40m26s-00h40m59s.mp4",
+    "text_preview": "So I just I just have a a quick thought and that's that uh what you represent and the work that you represent is one of the statutory requirements by cities um to be responsible for in their funding models. And um I woul"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 2459.36,
+    "end": 2464.63,
+    "hms": "00h40m59s-00h41m05s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn04_global019_00h40m59s-00h41m05s.mp4",
+    "text_preview": "Thank you Dr. Aldrich. Councilman Moody online. Uh do you have any questions?"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 2464.64,
+    "end": 2510.07,
+    "hms": "00h41m05s-00h41m50s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn02_global020_00h41m05s-00h41m50s.mp4",
+    "text_preview": "Uh yes sir, Mr. Chairman. Uh thank you Mr. Cop for being here. Um, and I do want to concur with my colleague from WI 3. Um, especially on the, you know, drainage here. I know K Hill Drive was one of those and luckily we "
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 2510.08,
+    "end": 2530.07,
+    "hms": "00h41m50s-00h42m10s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn05_global021_00h41m50s-00h42m10s.mp4",
+    "text_preview": "chairman for you to council Moody. Yes, sir. I did. I didn't mention them, but I did also uh scam north to Casper. We have contacts all over the all over the state. Um, as engineers we do we do meet regularly. Um, I and "
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 2531.84,
+    "end": 2535.59,
+    "hms": "00h42m12s-00h42m16s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn05_global022_00h42m12s-00h42m16s.mp4",
+    "text_preview": "Anything further, Councilman Woody?"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 2535.6,
+    "end": 2537.67,
+    "hms": "00h42m16s-00h42m18s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn03_global023_00h42m16s-00h42m18s.mp4",
+    "text_preview": "No, sir. That's all I had. Thank you."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 2537.68,
+    "end": 2556.71,
+    "hms": "00h42m18s-00h42m37s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn06_global024_00h42m18s-00h42m37s.mp4",
+    "text_preview": "Thank you. I have just a couple of questions then if you have any additional price of oil. How does that affect your per mile cost? because oil right now is lower than it used to be. I don't know that I would consider it"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 2556.72,
+    "end": 2598.47,
+    "hms": "00h42m37s-00h43m18s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn06_global025_00h42m37s-00h43m18s.mp4",
+    "text_preview": "Chairman Crave. So, obviously, as I told you, the 1.5 million is just an estimate. So, I take an average over the long term. Um, we've had years where that that price has gone low. I've had years that it's been really hi"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 2598.48,
+    "end": 2618.71,
+    "hms": "00h43m18s-00h43m39s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn07_global026_00h43m18s-00h43m39s.mp4",
+    "text_preview": "How about technology? Is there anything on the horizon and thinking equipment wise that might offset some of these labor costs AI computational math mathematics robots 24hour anything you see anything anything on the hor"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 2618.72,
+    "end": 2686.31,
+    "hms": "00h43m39s-00h44m46s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn07_global027_00h43m39s-00h44m46s.mp4",
+    "text_preview": "well chairman serve I I think that you're to to to actually to follow on your point I mean just for this summer we can see when we did the work on at night right we we It's much more efficient. We were less disruptive of"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 2686.32,
+    "end": 2700.47,
+    "hms": "00h44m46s-00h45m00s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn08_global028_00h44m46s-00h45m00s.mp4",
+    "text_preview": "One final question from me. um concrete versus asphalt and I'm thinking of our main main roads. Um I know there's probably additional costs there, but would those roads last longer and require less maintenance?"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 2700.48,
+    "end": 2712.63,
+    "hms": "00h45m00s-00h45m13s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn08_global029_00h45m00s-00h45m13s.mp4",
+    "text_preview": "Councilman Crave. Yes, sir. That is true. And so the next section of Dell Range, you'll see on Dell Range East, I'm all concrete because I can get a 30-year service life with only one treatment in 30 years."
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 2712.64,
+    "end": 2732.15,
+    "hms": "00h45m13s-00h45m32s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn09_global030_00h45m13s-00h45m32s.mp4",
+    "text_preview": "But the area I grew up in, all the roads are concrete. you just don't see the asphalt. You see it in parking lots, but not on the roads. And I don't know if that's just a a philosophical difference, but that's how they w"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_01_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 2732.16,
+    "end": 2749.27,
+    "hms": "00h45m32s-00h45m49s",
+    "file_name": "Speaker_01_Voice_Cluster_07_turn03_global031_00h45m32s-00h45m49s.mp4",
+    "text_preview": "Thank you, Mr. Chair. So, when you say that you go to meetings with other people like you, um is the labor issue a nationwide issue or is it lo localized to us? Chairman Crave through threw you to Dr. Emmens. Dr. Emmens,"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 2749.28,
+    "end": 2753.43,
+    "hms": "00h45m49s-00h45m53s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn03_global032_00h45m49s-00h45m53s.mp4",
+    "text_preview": "It's it's in every industry, even even my own."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_05_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 2755.28,
+    "end": 2767.19,
+    "hms": "00h45m55s-00h46m07s",
+    "file_name": "Speaker_05_Voice_Cluster_05_turn04_global033_00h45m55s-00h46m07s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Uh to your point, what is the cost differential in going in in doing concrete roads compared to asphalt roads?"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 2767.2,
+    "end": 2837.03,
+    "hms": "00h46m07s-00h47m17s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn09_global034_00h46m07s-00h47m17s.mp4",
+    "text_preview": "Chairman Crave through you to Councilman White. So, the answer is it it's slightly more slightly more. So, but when and the reason we're more asphalt, I'm going to it's not even a question you gave me, but but several ye"
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 2837.04,
+    "end": 2839.75,
+    "hms": "00h47m17s-00h47m20s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn10_global035_00h47m17s-00h47m20s.mp4",
+    "text_preview": "Questions Dr."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 2839.76,
+    "end": 2883.67,
+    "hms": "00h47m20s-00h48m04s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn05_global036_00h47m20s-00h48m04s.mp4",
+    "text_preview": "um Chairman Craig through you. I'm also just curious about, you know, we've annexed a lot of roads and a lot of neighborhoods over the last five years and a lot of those have dirt roads and we've um as part of the incent"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 2883.68,
+    "end": 2982.95,
+    "hms": "00h48m04s-00h49m43s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn10_global037_00h48m04s-00h49m43s.mp4",
+    "text_preview": "Councilman Crave, Chairman, through you to Dr. Aldridge. So, I'm going to say to you that I have strategically picked a few streets that we could potentially improve. Those costs again are roughly we're we're looking abo"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_09_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 2982.96,
+    "end": 2996.47,
+    "hms": "00h49m43s-00h49m56s",
+    "file_name": "Speaker_09_Voice_Cluster_04_turn06_global038_00h49m43s-00h49m56s.mp4",
+    "text_preview": "We get those phone calls too on a regular basis on Birch and Macan and especially in W three. Well, thank you for the work you're doing. Um it's definitely a yman's task."
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 2996.48,
+    "end": 3000.55,
+    "hms": "00h49m56s-00h50m01s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn11_global039_00h49m56s-00h50m01s.mp4",
+    "text_preview": "Last chance for questions from the committee. Do you have more?"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 3000.56,
+    "end": 3005.03,
+    "hms": "00h50m01s-00h50m05s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn11_global040_00h50m01s-00h50m05s.mp4",
+    "text_preview": "I just the only thing I have is if you want to cover what's I've got planned for next year, but it's up to you if you want."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_06_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 3005.04,
+    "end": 3007.59,
+    "hms": "00h50m05s-00h50m08s",
+    "file_name": "Speaker_06_Voice_Cluster_02_turn04_global041_00h50m05s-00h50m08s.mp4",
+    "text_preview": "Please, don't you do that for us."
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 12,
+    "start": 3007.6,
+    "end": 3335.35,
+    "hms": "00h50m08s-00h55m35s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn12_global042_00h50m08s-00h55m35s.mp4",
+    "text_preview": "I won't even tell you cost because it'll scare us all. So, we won't do that. Actually, I should. I'll just tell you the end task. Okay. Just go to that very second to last slide, please. So, I did a little bit different."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 3335.36,
+    "end": 3356.87,
+    "hms": "00h55m35s-00h55m57s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn12_global043_00h55m35s-00h55m57s.mp4",
+    "text_preview": "Director under the capital I think it was capital improvements. Can you bring that last slide back? I think you missed the second one. It was u [Did I miss one?] Yellow Yellowstone and Dell range. under capital construct"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 13,
+    "start": 3356.88,
+    "end": 3368.31,
+    "hms": "00h55m57s-00h56m08s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn13_global044_00h55m57s-00h56m08s.mp4",
+    "text_preview": "Yes, because I'm trying to fasttrack it. I'm going to get it done and we're going to get it out. So, it's going quick soon as he gets it. I want it built next summer. We may be we may be midsummer, but we're going to get"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 3368.32,
+    "end": 3379.67,
+    "hms": "00h56m08s-00h56m20s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn13_global045_00h56m08s-00h56m20s.mp4",
+    "text_preview": "Okay. Any questions? Anyone? Councilman Moody? [No, sir.] Thank you. All right. Uh, anything else? director."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_03_Voice_Cluster_03",
+    "speaker_turn": 14,
+    "start": 3379.68,
+    "end": 3383.43,
+    "hms": "00h56m20s-00h56m23s",
+    "file_name": "Speaker_03_Voice_Cluster_03_turn14_global046_00h56m20s-00h56m23s.mp4",
+    "text_preview": "No, sir. Thank you. Sorry, I'm a little more long-winded than I thought. I apologize."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 3383.44,
+    "end": 3388.68,
+    "hms": "00h56m23s-00h56m29s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn14_global047_00h56m23s-00h56m29s.mp4",
+    "text_preview": "Thank you all very much. Our meeting is a journey."
+  }
+]
