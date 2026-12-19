@@ -2194,6 +2194,13 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_11-07-25_-_Revenue_Sub_Committee_-_City_Properties": {
+      "identifier": "cochwy-Work_Session_-_11-07-25_-_Revenue_Sub_Committee_-_City_Properties",
+      "status": "error",
+      "date": "2025-11-07",
+      "attempts": 1,
+      "error": "Cosine affinity cannot be used when X contains zero vectors"
     }
   }
 }
