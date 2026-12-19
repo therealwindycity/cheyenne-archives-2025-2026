@@ -2266,6 +2266,19 @@
       "speakers": 8,
       "clips": 47,
       "status": "published"
+    },
+    "cochwy-CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Frontier_Stable_Token": {
+      "identifier": "cochwy-CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Frontier_Stable_Token",
+      "date": "2025-10-23",
+      "title": "CTAC Fireside Chat Oct 2025 - Steve Lupien - Frontier Stable Token",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-10-23-table_Token",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-10-23-table_Token",
+      "index_path": "speaker-videos/2025-10-23_CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Fron/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-10-23_CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Fron/episode.json",
+      "speakers": 10,
+      "clips": 52,
+      "status": "published"
     }
   }
 }
