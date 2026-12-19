@@ -2199,7 +2199,7 @@
       "identifier": "cochwy-Work_Session_-_11-07-25_-_Revenue_Sub_Committee_-_City_Properties",
       "status": "error",
       "date": "2025-11-07",
-      "attempts": 2,
+      "attempts": 3,
       "error": "Cosine affinity cannot be used when X contains zero vectors"
     },
     "cochwy-Finance_Committee_11-04-25": {
