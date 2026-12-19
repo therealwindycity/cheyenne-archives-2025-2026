@@ -2090,6 +2090,19 @@
       "speakers": 9,
       "clips": 54,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_12-05-25_-_Laramie_County_Community_College_Updates_Rebranding": {
+      "identifier": "cochwy-Work_Session_-_12-05-25_-_Laramie_County_Community_College_Updates_Rebranding",
+      "date": "2025-12-05",
+      "title": "Work Session - 12-05-25 - Laramie County Community College Updates & Rebranding",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-12-05-_Rebranding",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-12-05-_Rebranding",
+      "index_path": "speaker-videos/2025-12-05_Work_Session_-_12-05-25_-_Laramie_County_Communit/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-12-05_Work_Session_-_12-05-25_-_Laramie_County_Communit/episode.json",
+      "speakers": 9,
+      "clips": 60,
+      "status": "published"
     }
   }
 }
