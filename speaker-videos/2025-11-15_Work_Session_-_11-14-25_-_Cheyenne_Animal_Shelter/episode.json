@@ -1,0 +1,63 @@
+{
+  "identifier": "cochwy-Work_Session_-_11-14-25_-_Cheyenne_Animal_Shelter_Updates",
+  "title": "Work Session - 11-14-25 - Cheyenne Animal Shelter Updates",
+  "date": "2025-11-15",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-11-15-ter_Updates",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-11-15-ter_Updates",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Work_Session_-_11-14-25_-_Cheyenne_Animal_Shelter_Updates",
+  "archive_stream_url": "https://archive.org/download/cochwy-Work_Session_-_11-14-25_-_Cheyenne_Animal_Shelter_Updates/Work_Session_-_11-14-25_-_Cheyenne_Animal_Shelter_Updates.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_04",
+      "clips_count": 10,
+      "size_bytes": 16207585,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_01_Voice_Cluster_04_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 16,
+      "size_bytes": 282126770,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_02_Voice_Cluster_01_16_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_09",
+      "clips_count": 6,
+      "size_bytes": 4419634,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_03_Voice_Cluster_09_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_02",
+      "clips_count": 10,
+      "size_bytes": 34965021,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_04_Voice_Cluster_02_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_03",
+      "clips_count": 1,
+      "size_bytes": 665728,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_05_Voice_Cluster_03_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_08",
+      "clips_count": 3,
+      "size_bytes": 2480636,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_06_Voice_Cluster_08_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_07",
+      "clips_count": 1,
+      "size_bytes": 997526,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_07_Voice_Cluster_07_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Voice_Cluster_06",
+      "clips_count": 1,
+      "size_bytes": 843146,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-11-15-ter_Updates/Speaker_09_Voice_Cluster_06_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 48
+}
