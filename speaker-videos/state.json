@@ -2240,6 +2240,19 @@
       "speakers": 10,
       "clips": 69,
       "status": "published"
+    },
+    "cochwy-City_Council_Meeting_10-27-25": {
+      "identifier": "cochwy-City_Council_Meeting_10-27-25",
+      "date": "2025-10-28",
+      "title": "City Council Meeting 10-27-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-10-28-ng_10-27-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-10-28-ng_10-27-25",
+      "index_path": "speaker-videos/2025-10-28_City_Council_Meeting_10-27-25/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-10-28_City_Council_Meeting_10-27-25/episode.json",
+      "speakers": 10,
+      "clips": 87,
+      "status": "published"
     }
   }
 }
