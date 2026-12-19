@@ -1,0 +1,482 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 25.28,
+    "end": 40.71,
+    "hms": "00h00m25s-00h00m41s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn01_global001_00h00m25s-00h00m41s.mp4",
+    "text_preview": "late. Sorry. Um, we will call this work session to order. This is to hear information from the animal shelter. Um so Councilwoman Aldrich, you're the council's rep for the animal shelter. Do you want to add anything befo"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 40.72,
+    "end": 1385.19,
+    "hms": "00h00m41s-00h23m05s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn01_global002_00h00m41s-00h23m05s.mp4",
+    "text_preview": "Yes, please. Um President Renie, um through you, I just first and foremost um am so thankful that you were able to find time in the work session schedule um for this presentation. I know that uh the animal shelter has ta"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 1385.2,
+    "end": 1388.39,
+    "hms": "00h23m05s-00h23m08s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn02_global003_00h23m05s-00h23m08s.mp4",
+    "text_preview": "Okay, questions. Councilwoman Emmens."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 1388.4,
+    "end": 1405.19,
+    "hms": "00h23m08s-00h23m25s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn02_global004_00h23m08s-00h23m25s.mp4",
+    "text_preview": "Thank you, Mr. Chair. Um, Britney, when you say a million dollars, is a million dollars from the city or a million dollars from the county and the city? Mr. Chairman, through you to Councilwoman Emmens. Uh it is a combin"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 1405.2,
+    "end": 1408.15,
+    "hms": "00h23m25s-00h23m28s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn01_global005_00h23m25s-00h23m28s.mp4",
+    "text_preview": "Thank you,"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 1408.16,
+    "end": 1409.99,
+    "hms": "00h23m28s-00h23m30s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn03_global006_00h23m28s-00h23m30s.mp4",
+    "text_preview": "Councilwoman Aldrich."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 1410.0,
+    "end": 1535.11,
+    "hms": "00h23m30s-00h25m35s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn03_global007_00h23m30s-00h25m35s.mp4",
+    "text_preview": "Uh President Renee through you. So, I have a a list of questions here. I know that surprises everybody, but um we're going to be here a long time. um the percentage of activity used for expenses on um the breakdown where"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 1535.12,
+    "end": 1538.47,
+    "hms": "00h25m35s-00h25m38s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn02_global008_00h25m35s-00h25m38s.mp4",
+    "text_preview": "Yes, sir. Um,"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 1538.48,
+    "end": 1911.43,
+    "hms": "00h25m38s-00h31m51s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn04_global009_00h25m38s-00h31m51s.mp4",
+    "text_preview": "that's that's correct. So that those are considered part of our arrangement with the county. We do not have specific arrangements with those particular municipalities. Great. Thank you. And then I also just wanted to ask"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 1911.44,
+    "end": 1915.03,
+    "hms": "00h31m51s-00h31m55s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn04_global010_00h31m51s-00h31m55s.mp4",
+    "text_preview": "Councilwoman, are you finished? Councilman Esabel."
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 1915.04,
+    "end": 1923.51,
+    "hms": "00h31m55s-00h32m04s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn01_global011_00h31m55s-00h32m04s.mp4",
+    "text_preview": "Thank you, Mr. Chair. through you, Britney, on the grants. Is it one of your staff members that writes those grants?"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 1923.52,
+    "end": 2029.67,
+    "hms": "00h32m04s-00h33m50s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn05_global012_00h32m04s-00h33m50s.mp4",
+    "text_preview": "Uh, Chairman Winnie through you to to Councilman Esel. This is a mouthful. Uh, uh, the answer is yes. And it's whoever we can get to do it in the moment. So, I write some of them, our development director writes some, ou"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 2029.68,
+    "end": 2046.87,
+    "hms": "00h33m50s-00h34m07s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn02_global013_00h33m50s-00h34m07s.mp4",
+    "text_preview": "Interesting. Uh, one other question on the banking and credit card fees. Have you looked at uh trying to possibly find a company that would give you a low nonprofit rate?"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 2046.88,
+    "end": 2096.07,
+    "hms": "00h34m07s-00h34m56s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn06_global014_00h34m07s-00h34m56s.mp4",
+    "text_preview": "Yeah, it's it's a lot, isn't it? Um, [go ahead.] Yeah, sorry. Thank you. Um, yes and no. It hasn't been a high priority thing for us to look at. A lot of our fees are processed through our so our donor software program. "
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 2096.08,
+    "end": 2102.31,
+    "hms": "00h34m56s-00h35m02s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn03_global015_00h34m56s-00h35m02s.mp4",
+    "text_preview": "And finally, how often does someone adopt a pet and then decide they don't want it and bring it back?"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 2102.32,
+    "end": 2115.51,
+    "hms": "00h35m02s-00h35m16s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn07_global016_00h35m02s-00h35m16s.mp4",
+    "text_preview": "Sure. Uh, chairman running through you to to Mr. Esabel. Um, rarely. our our adoption return rate is um at or lower than 10% most of the time."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_06_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 2115.52,
+    "end": 2116.87,
+    "hms": "00h35m16s-00h35m17s",
+    "file_name": "Speaker_06_Voice_Cluster_08_turn01_global017_00h35m16s-00h35m17s.mp4",
+    "text_preview": "That's all I have, Mr. Chair."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 2116.88,
+    "end": 2123.51,
+    "hms": "00h35m17s-00h35m24s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn05_global018_00h35m17s-00h35m24s.mp4",
+    "text_preview": "Thank you, Mr. Esel. I'm going to go to Councilman White for the first time and then back to Councilwoman Emmens."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 2123.52,
+    "end": 2181.03,
+    "hms": "00h35m24s-00h36m21s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn04_global019_00h35m24s-00h36m21s.mp4",
+    "text_preview": "Thank you, Mr. uh President Renie through you. Britney, um I really appreciate the new methodology explanation. I know that a lot of these points have been um kind of there's been some back and forth over explanation of "
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 2181.04,
+    "end": 2193.99,
+    "hms": "00h36m21s-00h36m34s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn08_global020_00h36m21s-00h36m34s.mp4",
+    "text_preview": "I'll go back and look. Yeah, you can you can definitely go back and look. It's there's a significant number of individual animals. I don't think it comprises a significant percentage of the total animals, but I don't kno"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_07_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 2194.0,
+    "end": 2194.95,
+    "hms": "00h36m34s-00h36m35s",
+    "file_name": "Speaker_07_Voice_Cluster_07_turn01_global021_00h36m34s-00h36m35s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 2197.04,
+    "end": 2281.43,
+    "hms": "00h36m37s-00h38m01s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn09_global022_00h36m37s-00h38m01s.mp4",
+    "text_preview": "Um, thank you, Mr. President. Um, what has been your census trajectory and do you anticipate it's going to I'm assuming it's going up and, uh, what do you anticipate for the future numbers wise? Yeah, thank you. Uh, Pres"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 3,
+    "start": 2281.44,
+    "end": 2282.95,
+    "hms": "00h38m01s-00h38m03s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn03_global023_00h38m01s-00h38m03s.mp4",
+    "text_preview": "Councilman Crave."
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 2282.96,
+    "end": 2308.39,
+    "hms": "00h38m03s-00h38m28s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn05_global024_00h38m03s-00h38m28s.mp4",
+    "text_preview": "Thank you, President Renie. Um I don't really have a question. I just want to thank you. Um this is very beneficial. Um I echo Councilman White's comments. so I can at least explain some things, you know, when asked. And"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 2308.4,
+    "end": 2323.99,
+    "hms": "00h38m28s-00h38m44s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn06_global025_00h38m28s-00h38m44s.mp4",
+    "text_preview": "Just for information, in their fourth quarter report, they had three DOAs. I Oh, go ahead. Councilwoman at Aldridge, go ahead."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 2324.0,
+    "end": 2629.83,
+    "hms": "00h38m44s-00h43m50s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn10_global026_00h38m44s-00h43m50s.mp4",
+    "text_preview": "Uh, President Renie through I just thought it was important to note too that um the shelter has utilizes or tries to utilize interns from CSU u veterinarian school on a pretty regular basis to assist um their uh full-tim"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 4,
+    "start": 2629.84,
+    "end": 2633.27,
+    "hms": "00h43m50s-00h43m53s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn04_global027_00h43m50s-00h43m53s.mp4",
+    "text_preview": "Good job, Councilman Esel."
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 2633.28,
+    "end": 2658.47,
+    "hms": "00h43m53s-00h44m18s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn06_global028_00h43m53s-00h44m18s.mp4",
+    "text_preview": "Thank you, Mr. Chair. interview, it kind of raises another question. At least in my experience, when I see a couple in the the neighborhood walking a new dog, and I ask them where they got the dog, usually they spend tho"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 2658.48,
+    "end": 2699.27,
+    "hms": "00h44m18s-00h44m59s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn11_global029_00h44m18s-00h44m59s.mp4",
+    "text_preview": "Yeah. Uh, President Renee, for you to Councilman Escoel, uh, the answer is a lot. Um, and it's a frustration for us, too. We do see many purebred dogs or dogs that people have spent obviously a significant amount of mone"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 2699.28,
+    "end": 2718.95,
+    "hms": "00h44m59s-00h45m19s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn07_global030_00h44m59s-00h45m19s.mp4",
+    "text_preview": "I I don't know how you would measure. I'm just going based on the people I talked to. So, it just seems like more and more people are looking for those types of purebred dogs that are, like I said, in the thousands of do"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 2718.96,
+    "end": 2757.51,
+    "hms": "00h45m19s-00h45m58s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn12_global031_00h45m19s-00h45m58s.mp4",
+    "text_preview": "Yeah, it's it's true. Yeah, we do have nationwide a decline in adoption numbers. So, um, I think the highest we've ever gotten as an industry in terms of the percentage of people that acquire their pet from an animal she"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 2757.52,
+    "end": 2769.19,
+    "hms": "00h45m58s-00h46m09s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn08_global032_00h45m58s-00h46m09s.mp4",
+    "text_preview": "and then maybe just a comment, Mr. Chair, that uh I've noticed through AKC some crossbreeds are now starting to be recognized as as a breed."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_06_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 2769.6,
+    "end": 2772.47,
+    "hms": "00h46m10s-00h46m12s",
+    "file_name": "Speaker_06_Voice_Cluster_08_turn02_global033_00h46m10s-00h46m12s.mp4",
+    "text_preview": "So, for example, we had a Borador"
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 2772.48,
+    "end": 2776.31,
+    "hms": "00h46m12s-00h46m16s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn09_global034_00h46m12s-00h46m16s.mp4",
+    "text_preview": "and it was recognized as a as a as a breed."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_06_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 2776.32,
+    "end": 2781.43,
+    "hms": "00h46m16s-00h46m21s",
+    "file_name": "Speaker_06_Voice_Cluster_08_turn03_global035_00h46m16s-00h46m21s.mp4",
+    "text_preview": "But it was part Border Collie, part Labrador. That that's another conversation."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_05_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 2781.44,
+    "end": 2782.87,
+    "hms": "00h46m21s-00h46m23s",
+    "file_name": "Speaker_05_Voice_Cluster_03_turn01_global036_00h46m21s-00h46m23s.mp4",
+    "text_preview": "Yeah."
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 2783.76,
+    "end": 2787.27,
+    "hms": "00h46m24s-00h46m27s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn07_global037_00h46m24s-00h46m27s.mp4",
+    "text_preview": "Councilman White, you had your light on briefly, did you?"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 13,
+    "start": 2787.28,
+    "end": 2865.83,
+    "hms": "00h46m27s-00h47m46s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn13_global038_00h46m27s-00h47m46s.mp4",
+    "text_preview": "No. I I was just going to ask Miss Tenant, you know, when when that situation arises, is there any way you can screen that, but it seems like that would be very difficult to do. Chairman Renie for you to councilman White"
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 2865.84,
+    "end": 2873.91,
+    "hms": "00h47m46s-00h47m54s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn08_global039_00h47m46s-00h47m54s.mp4",
+    "text_preview": "Pritney, I know you have all of our emails. you might send out a joint email the next time there's an opportunity to do that."
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 14,
+    "start": 2873.92,
+    "end": 2879.35,
+    "hms": "00h47m54s-00h47m59s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn14_global040_00h47m54s-00h47m59s.mp4",
+    "text_preview": "It I would just like to say it's on the record that you invited more emails from me."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_09_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 2880.0,
+    "end": 2885.51,
+    "hms": "00h48m00s-00h48m06s",
+    "file_name": "Speaker_09_Voice_Cluster_06_turn01_global041_00h48m00s-00h48m06s.mp4",
+    "text_preview": "one more they are coming. Um one more monthly one I guess"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 15,
+    "start": 2885.52,
+    "end": 2976.79,
+    "hms": "00h48m06s-00h49m37s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn15_global042_00h48m06s-00h49m37s.mp4",
+    "text_preview": "I just uh think may I comment on on Dr. year-old, which is um it it really is a cool thing. And one of the reasons I think that the vaccine clinics in particular are so popular is because they're on the weekend. And so j"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_04_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 2976.8,
+    "end": 3104.23,
+    "hms": "00h49m37s-00h51m44s",
+    "file_name": "Speaker_04_Voice_Cluster_02_turn10_global043_00h49m37s-00h51m44s.mp4",
+    "text_preview": "Thank you. Uh, Director Brittany, this is uh quite an experience for me personally looking back over the years and all the trouble that's uh you've had to resolve. It is uh really something and I particularly want to emp"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 3104.24,
+    "end": 3122.07,
+    "hms": "00h51m44s-00h52m02s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn09_global044_00h51m44s-00h52m02s.mp4",
+    "text_preview": "Okay. If there another I do have one question if nobody else and it going back um to your report on the transfers from other agencies. Do you collect a fee when you take an animal from another agency because obviously yo"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 16,
+    "start": 3122.08,
+    "end": 3148.47,
+    "hms": "00h52m02s-00h52m28s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn16_global045_00h52m02s-00h52m28s.mp4",
+    "text_preview": "Uh President Renie, we always collect an adoption fee. Yeah. When we're able to. We don't um charge the transferring organization to transfer the animal. Um, and I will tell you that most of our transfers are actually ex"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 5,
+    "start": 3148.48,
+    "end": 3151.11,
+    "hms": "00h52m28s-00h52m31s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn05_global046_00h52m28s-00h52m31s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 10,
+    "start": 3151.12,
+    "end": 3193.35,
+    "hms": "00h52m31s-00h53m13s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn10_global047_00h52m31s-00h53m13s.mp4",
+    "text_preview": "All right. If there are no other questions, no other comments, um, I have one final thing. When um Councilman Roy Bal died, we took a collection from the council, we did buy some flowers to display at his service. We tho"
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_03_Voice_Cluster_09",
+    "speaker_turn": 6,
+    "start": 3194.8,
+    "end": 3197.8,
+    "hms": "00h53m15s-00h53m18s",
+    "file_name": "Speaker_03_Voice_Cluster_09_turn06_global048_00h53m15s-00h53m18s.mp4",
+    "text_preview": "Okay."
+  }
+]
