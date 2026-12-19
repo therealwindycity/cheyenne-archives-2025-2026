@@ -1,0 +1,75 @@
+{
+  "identifier": "cochwy-CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Frontier_Stable_Token",
+  "title": "CTAC Fireside Chat Oct 2025 - Steve Lupien - Frontier Stable Token",
+  "date": "2025-10-23",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-10-23-table_Token",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-10-23-table_Token",
+  "archive_embed_url": "https://archive.org/embed/cochwy-CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Frontier_Stable_Token",
+  "archive_stream_url": "https://archive.org/download/cochwy-CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Frontier_Stable_Token/CTAC_Fireside_Chat_Oct_2025_-_Steve_Lupien_-_Frontier_Stable_Token.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 12,
+      "size_bytes": 32281186,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_01_Voice_Cluster_01_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 3,
+      "size_bytes": 1504602,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_02_Voice_Cluster_02_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_05",
+      "clips_count": 2,
+      "size_bytes": 888627,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_03_Voice_Cluster_05_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_07",
+      "clips_count": 2,
+      "size_bytes": 1072493,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_04_Voice_Cluster_07_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_04",
+      "clips_count": 4,
+      "size_bytes": 2953334,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_05_Voice_Cluster_04_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_09",
+      "clips_count": 16,
+      "size_bytes": 251241364,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_06_Voice_Cluster_09_16_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_06",
+      "clips_count": 6,
+      "size_bytes": 16974453,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_07_Voice_Cluster_06_06_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_03",
+      "clips_count": 2,
+      "size_bytes": 1000841,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_08_Voice_Cluster_03_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Voice_Cluster_10",
+      "clips_count": 1,
+      "size_bytes": 1189936,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_09_Voice_Cluster_10_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_08",
+      "clips_count": 4,
+      "size_bytes": 4960973,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-23-table_Token/Speaker_10_Voice_Cluster_08_04_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 52
+}
