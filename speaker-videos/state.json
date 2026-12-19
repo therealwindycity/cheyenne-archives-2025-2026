@@ -2253,6 +2253,19 @@
       "speakers": 10,
       "clips": 87,
       "status": "published"
+    },
+    "cochwy-Work_Session_10-24-25_-_6th_Penny_Presentation_-_Road_Maintenance_Engineering_Department_U": {
+      "identifier": "cochwy-Work_Session_10-24-25_-_6th_Penny_Presentation_-_Road_Maintenance_Engineering_Department_U",
+      "date": "2025-10-24",
+      "title": "Work Session 10-24-25 - 6th Penny Presentation - Road Maintenance & Engineering Department Updates",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-10-24-epartment_U",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-10-24-epartment_U",
+      "index_path": "speaker-videos/2025-10-24_Work_Session_10-24-25_-_6th_Penny_Presentation_-_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-10-24_Work_Session_10-24-25_-_6th_Penny_Presentation_-_/episode.json",
+      "speakers": 8,
+      "clips": 47,
+      "status": "published"
     }
   }
 }
