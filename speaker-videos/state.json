@@ -2181,6 +2181,19 @@
       "speakers": 10,
       "clips": 42,
       "status": "published"
+    },
+    "cochwy-TEST_11-10-25": {
+      "identifier": "cochwy-TEST_11-10-25",
+      "date": "2025-11-10",
+      "title": "TEST 11-10-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-11-10-ST_11-10-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-11-10-ST_11-10-25",
+      "index_path": "speaker-videos/2025-11-10_TEST_11-10-25/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-11-10_TEST_11-10-25/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
