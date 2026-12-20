@@ -1,0 +1,27 @@
+{
+  "identifier": "cochwy-Public_Services_Committee_-_10-06-25",
+  "title": "Public Services Committee - 10-06-25",
+  "date": "2025-10-06",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-10-06-_-_10-06-25",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-10-06-_-_10-06-25",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Public_Services_Committee_-_10-06-25",
+  "archive_stream_url": "https://archive.org/download/cochwy-Public_Services_Committee_-_10-06-25/Public_Services_Committee_-_10-06-25.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 2,
+      "size_bytes": 1493005,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-06-_-_10-06-25/Speaker_01_Voice_Cluster_01_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 3,
+      "size_bytes": 6067899,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-10-06-_-_10-06-25/Speaker_02_Voice_Cluster_02_03_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 5
+}
