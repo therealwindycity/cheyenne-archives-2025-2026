@@ -1,0 +1,612 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 3.76,
+    "end": 59.67,
+    "hms": "00h00m04s-00h01m00s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h00m04s-00h01m00s.mp4",
+    "text_preview": "everyone please mute their cell phones and when making public comment, please identify yourself. Make public comment online, use the raised hand function. In person, approach the microphone and please make sure it's on. "
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 59.68,
+    "end": 88.07,
+    "hms": "00h01m00s-00h01m28s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn01_global002_00h01m00s-00h01m28s.mp4",
+    "text_preview": "Mr. Chairman and members of the committee, Kylie Sen, city clerk, the item before you is an application for a transfer of ownership of retail liquor license for Apple Colorado LLC doing business as Applebee's Neighborhoo"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 88.08,
+    "end": 101.35,
+    "hms": "00h01m28s-00h01m41s",
+    "file_name": "Speaker_03_Meeting_Chair_turn01_global003_00h01m28s-00h01m41s.mp4",
+    "text_preview": "Any questions? Not hearing any. Um public comment We have a motion please."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 101.36,
+    "end": 103.83,
+    "hms": "00h01m41s-00h01m44s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn01_global004_00h01m41s-00h01m44s.mp4",
+    "text_preview": "Uh Mr. Chairman, I move to approve."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 103.84,
+    "end": 111.91,
+    "hms": "00h01m44s-00h01m52s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn01_global005_00h01m44s-00h01m52s.mp4",
+    "text_preview": "Second move by Moody. Seconded by Crave. Any questions or comments from the committee?"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 113.12,
+    "end": 114.31,
+    "hms": "00h01m53s-00h01m54s",
+    "file_name": "Speaker_03_Meeting_Chair_turn02_global006_00h01m53s-00h01m54s.mp4",
+    "text_preview": "all those in favor?"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 114.32,
+    "end": 116.15,
+    "hms": "00h01m54s-00h01m56s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn01_global007_00h01m54s-00h01m56s.mp4",
+    "text_preview": "Oh,"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 116.16,
+    "end": 146.23,
+    "hms": "00h01m56s-00h02m26s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn01_global008_00h01m56s-00h02m26s.mp4",
+    "text_preview": "excuse me. that a bar and grill license fits this establishment better. After all, bar and grill is in the name. And I know they had questions about the transferability of a bar and grill license as opposed to therefore "
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 146.24,
+    "end": 171.83,
+    "hms": "00h02m26s-00h02m52s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global009_00h02m26s-00h02m52s.mp4",
+    "text_preview": "Um, is there a representative here from the applicant? them. Um, I don't know that the clerk has any answer to that. would you mind um repeating your question? I didn't quite hear it. I didn't hear that. I"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 171.84,
+    "end": 224.79,
+    "hms": "00h02m52s-00h03m45s",
+    "file_name": "Speaker_03_Meeting_Chair_turn03_global010_00h02m52s-00h03m45s.mp4",
+    "text_preview": "My comment was the same as I made at the meeting last week that or two weeks ago that a bar and grill license fits this establishment better than a full retail license does. I know they were concerned about the transfera"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 225.28,
+    "end": 231.75,
+    "hms": "00h03m45s-00h03m52s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn02_global011_00h03m45s-00h03m52s.mp4",
+    "text_preview": "I"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 238.8,
+    "end": 252.55,
+    "hms": "00h03m59s-00h04m13s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn01_global012_00h03m59s-00h04m13s.mp4",
+    "text_preview": "Number 18E, professional services agreement between the city of Cheyenne and Plan One Architects for the municipal building renovation design project from the 2021 specific purpose option tax."
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_10_Adele_Bartell",
+    "speaker_turn": 1,
+    "start": 252.56,
+    "end": 273.19,
+    "hms": "00h04m13s-00h04m33s",
+    "file_name": "Speaker_10_Adele_Bartell_turn01_global013_00h04m13s-00h04m33s.mp4",
+    "text_preview": "Adele Bartell, public works um staff engineer. For a total of $1,474,550, provide a complete renovation design for the municipal building which would include landscaping and exterior lighting. We'll take any questions."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_08_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 273.2,
+    "end": 274.47,
+    "hms": "00h04m33s-00h04m34s",
+    "file_name": "Speaker_08_Voice_Cluster_05_turn01_global014_00h04m33s-00h04m34s.mp4",
+    "text_preview": "Any questions from committee?"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 274.48,
+    "end": 275.83,
+    "hms": "00h04m34s-00h04m36s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn03_global015_00h04m34s-00h04m36s.mp4",
+    "text_preview": "Mr. Chairman,"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 275.84,
+    "end": 318.07,
+    "hms": "00h04m36s-00h05m18s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global016_00h04m36s-00h05m18s.mp4",
+    "text_preview": "go ahead through you, Mr. Chairman. Can you expand upon that? What what does a complete what does that mean and how does that how does that impact our current situation? Um Mr. Chairman through you. So um the complete re"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_11_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 318.08,
+    "end": 318.95,
+    "hms": "00h05m18s-00h05m19s",
+    "file_name": "Speaker_11_Voice_Cluster_06_turn01_global017_00h05m18s-00h05m19s.mp4",
+    "text_preview": "Follow up, Mr."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 319.92,
+    "end": 411.27,
+    "hms": "00h05m20s-00h06m51s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global018_00h05m20s-00h06m51s.mp4",
+    "text_preview": "Three, Mr. Chair. It's my understanding when the current building was designed, it was designed as more of an open concept and over the decades we have created offices and and conference rooms and things that have closed"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 2,
+    "start": 411.28,
+    "end": 507.19,
+    "hms": "00h06m51s-00h08m27s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn02_global019_00h06m51s-00h08m27s.mp4",
+    "text_preview": "Have you thought about where that might be? we have planned, but being this far out in the future, it's hard. I know that when the state displaced their employees during their rebuild, there was a lot of office space lef"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_12_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 507.2,
+    "end": 508.47,
+    "hms": "00h08m27s-00h08m28s",
+    "file_name": "Speaker_12_Voice_Cluster_09_turn01_global020_00h08m27s-00h08m28s.mp4",
+    "text_preview": "Good. Thank you,"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 508.48,
+    "end": 509.83,
+    "hms": "00h08m28s-00h08m30s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn02_global021_00h08m28s-00h08m30s.mp4",
+    "text_preview": "Mr. Moody."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 509.84,
+    "end": 539.35,
+    "hms": "00h08m30s-00h08m59s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn02_global022_00h08m30s-00h08m59s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. hear you. Uh thank you sir. Um is this the same uh company that did the work session showing the designs [through you chair? No it's not.] Okay. And then follow Mr. Chairman. Go ahead. Um looking"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 3,
+    "start": 541.28,
+    "end": 572.79,
+    "hms": "00h09m01s-00h09m33s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn03_global023_00h09m01s-00h09m33s.mp4",
+    "text_preview": "Thank you. Morgan with Plan One Architects. Uh through you, Mr. Chair. Um the landscaping originally was just around the new exterior edition and so the additional landscaping is the entire site. um and including possibl"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 572.8,
+    "end": 575.83,
+    "hms": "00h09m33s-00h09m36s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn04_global024_00h09m33s-00h09m36s.mp4",
+    "text_preview": "Thank you."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 575.84,
+    "end": 677.59,
+    "hms": "00h09m36s-00h11m18s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global025_00h09m36s-00h11m18s.mp4",
+    "text_preview": "Well, I I got a couple comments to make myself. Um I think it is u displacement of the staff and us really calls for some more immediiacy to this issue than previously existed. I think and we all know that uh the sixth p"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_12_Voice_Cluster_09",
+    "speaker_turn": 2,
+    "start": 677.6,
+    "end": 679.19,
+    "hms": "00h11m18s-00h11m19s",
+    "file_name": "Speaker_12_Voice_Cluster_09_turn02_global026_00h11m18s-00h11m19s.mp4",
+    "text_preview": "How about Kim?"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 679.2,
+    "end": 685.67,
+    "hms": "00h11m19s-00h11m26s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn05_global027_00h11m19s-00h11m26s.mp4",
+    "text_preview": "Is there a a raised hand?"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_13_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 687.84,
+    "end": 692.79,
+    "hms": "00h11m28s-00h11m33s",
+    "file_name": "Speaker_13_Voice_Cluster_10_turn01_global028_00h11m28s-00h11m33s.mp4",
+    "text_preview": "Public comment. [Excuse me.] Oh, did you want to ask for a public comment?"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 692.8,
+    "end": 714.47,
+    "hms": "00h11m33s-00h11m54s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global029_00h11m33s-00h11m54s.mp4",
+    "text_preview": "Yes. Public comments. I want to overlook public comment. Any public comment here today? please? Mr. Chairman, I move to approve an amount not to exceed 1,474,550."
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 717.2,
+    "end": 722.71,
+    "hms": "00h11m57s-00h12m03s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn03_global030_00h11m57s-00h12m03s.mp4",
+    "text_preview": "Moved by Crave, second by Moody. Further discussion, Mr. Moody."
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 722.72,
+    "end": 751.19,
+    "hms": "00h12m03s-00h12m31s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn03_global031_00h12m03s-00h12m31s.mp4",
+    "text_preview": "Uh, thank you, Mr. Chairman, through you. Uh, thank for your presentation. Um, I'm going to vote no on this today because I do think this is important for council to discuss, especially looking at using a municipal build"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 751.2,
+    "end": 758.15,
+    "hms": "00h12m31s-00h12m38s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn04_global032_00h12m31s-00h12m38s.mp4",
+    "text_preview": "Thank you. Any further questions or discussion? Hearing none. All in favor?"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 758.16,
+    "end": 763.75,
+    "hms": "00h12m38s-00h12m44s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn06_global033_00h12m38s-00h12m44s.mp4",
+    "text_preview": "I I. [All opposed?] No."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 763.76,
+    "end": 774.95,
+    "hms": "00h12m44s-00h12m55s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global034_00h12m44s-00h12m55s.mp4",
+    "text_preview": "Thank you. The recommendation for Monday night be to approve in an amount not to exceed 1,474,550."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 776.24,
+    "end": 791.83,
+    "hms": "00h12m56s-00h13m12s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn02_global035_00h12m56s-00h13m12s.mp4",
+    "text_preview": "Number 20 C. Consideration to purchase between the city of Cheyenne and Cone Incorporated for the George Cox parking facility elevator modernization from the 2019 to 2022 optional 1% sales tax fund."
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 4,
+    "start": 791.84,
+    "end": 843.59,
+    "hms": "00h13m12s-00h14m04s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn04_global036_00h13m12s-00h14m04s.mp4",
+    "text_preview": "Staff report. Vicki Nichek public works. This is to uh modernize or refurbish the uh elevator at the Cox parking facility. This is the original elevator from when it was first built. I believe that was in 93. Um we have "
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 843.6,
+    "end": 857.91,
+    "hms": "00h14m04s-00h14m18s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn07_global037_00h14m04s-00h14m18s.mp4",
+    "text_preview": "Any questions from committee? none. Um, any public comment?"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 860.32,
+    "end": 867.91,
+    "hms": "00h14m20s-00h14m28s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn04_global038_00h14m20s-00h14m28s.mp4",
+    "text_preview": "Uh, Mr. Chairman, I move to accept the bid amount not to exceed $27,420."
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 868.72,
+    "end": 873.83,
+    "hms": "00h14m29s-00h14m34s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn05_global039_00h14m29s-00h14m34s.mp4",
+    "text_preview": "Moved by Moody, seconded by Crave. Uh, any further discussion, Mr. Moody?"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 873.84,
+    "end": 894.39,
+    "hms": "00h14m34s-00h14m54s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn05_global040_00h14m34s-00h14m54s.mp4",
+    "text_preview": "Uh, yes, Mr. Chairman. Thank you. I just want to say this is definitely needed. I visited this morning and for the public this is how bad shape it's in. So, and again we've heard people being stuck. Plus, we also have to"
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 894.4,
+    "end": 930.47,
+    "hms": "00h14m54s-00h15m30s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn06_global041_00h14m54s-00h15m30s.mp4",
+    "text_preview": "Thank you, Mr. Moody. And so uh I do want to comment that this is part of an essential I hope towards the final step of everything we're doing in the structure to make it uh to really update the things that uh go way bac"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_03_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 930.48,
+    "end": 932.47,
+    "hms": "00h15m30s-00h15m32s",
+    "file_name": "Speaker_03_Meeting_Chair_turn04_global042_00h15m30s-00h15m32s.mp4",
+    "text_preview": "Okay. Um all those in favor"
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 932.88,
+    "end": 937.27,
+    "hms": "00h15m33s-00h15m37s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn08_global043_00h15m33s-00h15m37s.mp4",
+    "text_preview": "I I"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 937.28,
+    "end": 945.59,
+    "hms": "00h15m37s-00h15m46s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn07_global044_00h15m37s-00h15m46s.mp4",
+    "text_preview": "uh evidently no opposed. The recommendation for Monday's meeting will be to accept this bid. Next item please."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 945.6,
+    "end": 960.87,
+    "hms": "00h15m46s-00h16m01s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn03_global045_00h15m46s-00h16m01s.mp4",
+    "text_preview": "Number 20B. consideration of bid number S-20-26 for an agreement between the city of Cheyenne and Richardson Construction Incorporated for the depot renovation project from the 2021 specific purpose option tax fund."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 5,
+    "start": 960.88,
+    "end": 1115.11,
+    "hms": "00h16m01s-00h18m35s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn05_global046_00h16m01s-00h18m35s.mp4",
+    "text_preview": "Mr. Chair, Jason Sanchez, Community Wreck and Events. So, this is the phase two of our renovation projects at the depot. And what this base consists of would be to replace all of the carpet on both the second and third f"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 1115.12,
+    "end": 1122.55,
+    "hms": "00h18m35s-00h18m43s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn09_global047_00h18m35s-00h18m43s.mp4",
+    "text_preview": "And when would that be accomplished? contracts."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 6,
+    "start": 1122.56,
+    "end": 1126.71,
+    "hms": "00h18m43s-00h18m47s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn06_global048_00h18m43s-00h18m47s.mp4",
+    "text_preview": "According to Christie, that would be completed by the spring of 2026."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 1126.72,
+    "end": 1145.19,
+    "hms": "00h18m47s-00h19m05s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn08_global049_00h18m47s-00h19m05s.mp4",
+    "text_preview": "So um it's exciting to hear about that improvement to the plaza itself. So those designs that are currently there that are that I appreciate uh your department painting um are we going to tear that all out and redo it fo"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_02_Voice_Cluster_08",
+    "speaker_turn": 7,
+    "start": 1145.2,
+    "end": 1227.27,
+    "hms": "00h19m05s-00h20m27s",
+    "file_name": "Speaker_02_Voice_Cluster_08_turn07_global050_00h19m05s-00h20m27s.mp4",
+    "text_preview": "Mr. Chair, so the the brick and the track will go through the center. But to answer your question, yes, we would pressure wash all the paint off so those silhouettes would no longer exist. Uh the the pattern and the foca"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 1227.28,
+    "end": 1231.83,
+    "hms": "00h20m27s-00h20m32s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn09_global051_00h20m27s-00h20m32s.mp4",
+    "text_preview": "I see. Thank you. Um Mr. Moody"
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 1231.84,
+    "end": 1240.07,
+    "hms": "00h20m32s-00h20m40s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn10_global052_00h20m32s-00h20m40s.mp4",
+    "text_preview": "any any questions from committee? Any comments from the public"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 1243.6,
+    "end": 1251.43,
+    "hms": "00h20m44s-00h20m51s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn08_global053_00h20m44s-00h20m51s.mp4",
+    "text_preview": "Mr. Chairman, I move to accept the bid in an amount not to exceed $1,874,421."
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 1253.6,
+    "end": 1262.07,
+    "hms": "00h20m54s-00h21m02s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn10_global054_00h20m54s-00h21m02s.mp4",
+    "text_preview": "Moved by Crave, seconded by Moody. Any further discussion from committee? [Mr.] Go ahead, Mr. Crave."
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 1262.08,
+    "end": 1306.07,
+    "hms": "00h21m02s-00h21m46s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn09_global055_00h21m02s-00h21m46s.mp4",
+    "text_preview": "I would just like to thank Mr. Sanchez and all the folks that have been involved with this. U it's been about 25 years since we renovated the depot and at least to my knowledge, this is the first major um upgrade or impr"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 11,
+    "start": 1306.08,
+    "end": 1308.47,
+    "hms": "00h21m46s-00h21m48s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn11_global056_00h21m46s-00h21m48s.mp4",
+    "text_preview": "Thank you, uh Mr. Moody."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 1308.48,
+    "end": 1338.79,
+    "hms": "00h21m48s-00h22m19s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn06_global057_00h21m48s-00h22m19s.mp4",
+    "text_preview": "Thank you, Mr. Chairman. And I definitely concur with my uh colleague from war 2 and also our constituents voted you know 61% for this. It is a historic site and it does bring in a lot of tourists as well. Okay. I know p"
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 12,
+    "start": 1338.8,
+    "end": 1385.43,
+    "hms": "00h22m19s-00h23m05s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn12_global058_00h22m19s-00h23m05s.mp4",
+    "text_preview": "Uh thank you. I would have to say that uh I consider the depot and the plaza to be our pride and joy and uh I know that many locals do and people that visit uh some of the really fantastic improvements. Um I think that w"
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_07_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 1385.44,
+    "end": 1389.03,
+    "hms": "00h23m05s-00h23m09s",
+    "file_name": "Speaker_07_Voice_Cluster_03_turn11_global059_00h23m05s-00h23m09s.mp4",
+    "text_preview": "Yes. Yes. [All those in favor? Hi.] Hi."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_06_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 1389.04,
+    "end": 1391.99,
+    "hms": "00h23m09s-00h23m12s",
+    "file_name": "Speaker_06_Voice_Cluster_07_turn02_global060_00h23m09s-00h23m12s.mp4",
+    "text_preview": "Hi."
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 1392.0,
+    "end": 1404.0,
+    "hms": "00h23m12s-00h23m24s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn10_global061_00h23m12s-00h23m24s.mp4",
+    "text_preview": "No. Recommendation for Monday night. So, um this concludes our business for today and"
+  }
+]
