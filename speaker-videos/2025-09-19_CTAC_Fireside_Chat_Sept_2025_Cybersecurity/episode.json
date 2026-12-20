@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-CTAC_Fireside_Chat_Sept_2025_Cybersecurity",
+  "title": "CTAC Fireside Chat Sept 2025 Cybersecurity",
+  "date": "2025-09-19",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-09-19-bersecurity",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-09-19-bersecurity",
+  "archive_embed_url": "https://archive.org/embed/cochwy-CTAC_Fireside_Chat_Sept_2025_Cybersecurity",
+  "archive_stream_url": "https://archive.org/download/cochwy-CTAC_Fireside_Chat_Sept_2025_Cybersecurity/CTAC_Fireside_Chat_Sept_2025_Cybersecurity.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 219036972,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-09-19-bersecurity/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
