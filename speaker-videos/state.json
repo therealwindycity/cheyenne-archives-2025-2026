@@ -2396,6 +2396,19 @@
       "speakers": 10,
       "clips": 145,
       "status": "published"
+    },
+    "cochwy-CTAC_Fireside_Chat_Sept_2025_Cybersecurity": {
+      "identifier": "cochwy-CTAC_Fireside_Chat_Sept_2025_Cybersecurity",
+      "date": "2025-09-19",
+      "title": "CTAC Fireside Chat Sept 2025 Cybersecurity",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-09-19-bersecurity",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-09-19-bersecurity",
+      "index_path": "speaker-videos/2025-09-19_CTAC_Fireside_Chat_Sept_2025_Cybersecurity/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-09-19_CTAC_Fireside_Chat_Sept_2025_Cybersecurity/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
