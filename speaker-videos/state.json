@@ -2552,6 +2552,19 @@
       "speakers": 10,
       "clips": 41,
       "status": "published"
+    },
+    "cochwy-Council_Update_August_2025": {
+      "identifier": "cochwy-Council_Update_August_2025",
+      "date": "2025-08-14",
+      "title": "Council Update August 2025",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-08-14-August_2025",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-08-14-August_2025",
+      "index_path": "speaker-videos/2025-08-14_Council_Update_August_2025/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-08-14_Council_Update_August_2025/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
