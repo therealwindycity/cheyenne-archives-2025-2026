@@ -2539,6 +2539,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_08-15-25_-_City_Communication_Public_Engagement": {
+      "identifier": "cochwy-Work_Session_-_08-15-25_-_City_Communication_Public_Engagement",
+      "date": "2025-08-15",
+      "title": "Work Session - 08-15-25 - City Communication & Public Engagement",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-08-15-_Engagement",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-08-15-_Engagement",
+      "index_path": "speaker-videos/2025-08-15_Work_Session_-_08-15-25_-_City_Communication_Publ/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-08-15_Work_Session_-_08-15-25_-_City_Communication_Publ/episode.json",
+      "speakers": 10,
+      "clips": 41,
+      "status": "published"
     }
   }
 }
