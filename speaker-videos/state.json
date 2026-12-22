@@ -2695,6 +2695,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_6th_Penny_Projects-_Aquatic_and_Greenway": {
+      "identifier": "cochwy-Work_Session_-_6th_Penny_Projects-_Aquatic_and_Greenway",
+      "date": "2025-07-12",
+      "title": "Work Session - 6th Penny Projects- Aquatic and Greenway",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-07-12-nd_Greenway",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-07-12-nd_Greenway",
+      "index_path": "speaker-videos/2025-07-12_Work_Session_-_6th_Penny_Projects-_Aquatic_and_Gr/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-07-12_Work_Session_-_6th_Penny_Projects-_Aquatic_and_Gr/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
