@@ -1,0 +1,512 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 24.16,
+    "end": 117.03,
+    "hms": "00h00m24s-00h01m57s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn01_global001_00h00m24s-00h01m57s.mp4",
+    "text_preview": "good afternoon. Welcome to the July 22nd, 2025 finance committee meeting. Like everyone to uh pay attention to their cell phone and either mute it or turn it off when making public comment. Clearly identify yourself. To "
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 117.04,
+    "end": 128.63,
+    "hms": "00h01m57s-00h02m09s",
+    "file_name": "Speaker_02_Meeting_Chair_turn01_global002_00h01m57s-00h02m09s.mp4",
+    "text_preview": "Second. Moved by Roy Ball, seconded by Moody. Uh, any further comment from committee? Hearing none. All those in favor?"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 128.64,
+    "end": 132.07,
+    "hms": "00h02m09s-00h02m12s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn01_global003_00h02m09s-00h02m12s.mp4",
+    "text_preview": "I I those opposed."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 132.08,
+    "end": 133.67,
+    "hms": "00h02m12s-00h02m14s",
+    "file_name": "Speaker_02_Meeting_Chair_turn02_global004_00h02m12s-00h02m14s.mp4",
+    "text_preview": "Next item, please."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_04_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 133.68,
+    "end": 148.31,
+    "hms": "00h02m14s-00h02m28s",
+    "file_name": "Speaker_04_Meeting_Clerk_turn01_global005_00h02m14s-00h02m28s.mp4",
+    "text_preview": "Number 22A, memorandum of understanding between the police department and Lurmy County School District. Number one for the school resource officers program revenue to the city."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 2,
+    "start": 149.44,
+    "end": 173.51,
+    "hms": "00h02m29s-00h02m54s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn02_global006_00h02m29s-00h02m54s.mp4",
+    "text_preview": "Mr. Chairman, committee members, uh, Sergeant Pete with the school resource unit. No major changes to theou. The only thing we did add was the city now provides cell phones. The school district will pay the um all the se"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 173.52,
+    "end": 178.95,
+    "hms": "00h02m54s-00h02m59s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn02_global007_00h02m54s-00h02m59s.mp4",
+    "text_preview": "Any questions? Mr. Chair."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 178.96,
+    "end": 185.59,
+    "hms": "00h02m59s-00h03m06s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn01_global008_00h02m59s-00h03m06s.mp4",
+    "text_preview": "Oh, yeah. Through you, uh, how many officers do we have right now that are doing resource?"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 3,
+    "start": 185.6,
+    "end": 192.95,
+    "hms": "00h03m06s-00h03m13s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn03_global009_00h03m06s-00h03m13s.mp4",
+    "text_preview": "We have seven SRO's. Uh, the three high schools, the one alternative high school, and the three middle schools."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 192.96,
+    "end": 200.07,
+    "hms": "00h03m13s-00h03m20s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn03_global010_00h03m13s-00h03m20s.mp4",
+    "text_preview": "Thank you. Any public comment?"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 201.76,
+    "end": 207.83,
+    "hms": "00h03m22s-00h03m28s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn02_global011_00h03m22s-00h03m28s.mp4",
+    "text_preview": "Mr. Chairman, I move to approve. Moved by Moody, seconded by Esabel."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 207.84,
+    "end": 219.11,
+    "hms": "00h03m28s-00h03m39s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn04_global012_00h03m28s-00h03m39s.mp4",
+    "text_preview": "Thank you. Any further discussion from committee? I I"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 4,
+    "start": 219.12,
+    "end": 342.95,
+    "hms": "00h03m39s-00h05m43s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn04_global013_00h03m39s-00h05m43s.mp4",
+    "text_preview": "uh the recommendation for Monday night will be to approve. Number 22B, professional services agreement between the city of Cheyenne and GLM Design Group, LLC for the Clear Creek Inline storm water detention facility proj"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_06_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 342.96,
+    "end": 343.83,
+    "hms": "00h05m43s-00h05m44s",
+    "file_name": "Speaker_06_Voice_Cluster_05_turn01_global014_00h05m43s-00h05m44s.mp4",
+    "text_preview": "Mr. Roy Ball,"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 5,
+    "start": 343.84,
+    "end": 389.35,
+    "hms": "00h05m44s-00h06m29s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn05_global015_00h05m44s-00h06m29s.mp4",
+    "text_preview": "Mr. Chair through you. You uh mentioned the flooding maps. Will that help take knock that 500 year flood plane thing down or the 100red-year flood? I don't anticipate it um changing the Crow Creek 100-year flood plane th"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 389.36,
+    "end": 391.67,
+    "hms": "00h06m29s-00h06m32s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn05_global016_00h06m29s-00h06m32s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 6,
+    "start": 392.32,
+    "end": 413.35,
+    "hms": "00h06m32s-00h06m53s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn06_global017_00h06m32s-00h06m53s.mp4",
+    "text_preview": "Uh thank you Mr. Chairman through you. Um just a question about the remapping. Where are you going to obtain data and the geospatial data? Mr. chair. Um portions of it will be you um be based on our GIS topography and th"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 413.36,
+    "end": 416.87,
+    "hms": "00h06m53s-00h06m57s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn06_global018_00h06m53s-00h06m57s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 416.88,
+    "end": 438.95,
+    "hms": "00h06m57s-00h07m19s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn01_global019_00h06m57s-00h07m19s.mp4",
+    "text_preview": "So Mr. B, I'm trying to myself a little bit more about this project. So, basically, you're talking about creating the uh wetland or the wetland detention area there uh to the immediate east of the existing uh drainage wa"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 438.96,
+    "end": 441.27,
+    "hms": "00h07m19s-00h07m21s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn03_global020_00h07m19s-00h07m21s.mp4",
+    "text_preview": "Yeah, Mr. Chair, that is correct."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_09_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 441.28,
+    "end": 445.03,
+    "hms": "00h07m21s-00h07m25s",
+    "file_name": "Speaker_09_Voice_Cluster_07_turn01_global021_00h07m21s-00h07m25s.mp4",
+    "text_preview": "And how big do you think that anticipated being?"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 7,
+    "start": 445.04,
+    "end": 452.31,
+    "hms": "00h07m25s-00h07m32s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn07_global022_00h07m25s-00h07m32s.mp4",
+    "text_preview": "Um, Mr. Chair, I can give you an answer to that as soon as we start doing the design. Uh I'm I'm not sure,"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 452.32,
+    "end": 455.91,
+    "hms": "00h07m32s-00h07m36s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn07_global023_00h07m32s-00h07m36s.mp4",
+    "text_preview": "but you're thinking pretty big"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 8,
+    "start": 455.92,
+    "end": 459.35,
+    "hms": "00h07m36s-00h07m39s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn08_global024_00h07m36s-00h07m39s.mp4",
+    "text_preview": "in in relative terms. Yeah, probably pretty big."
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 459.36,
+    "end": 469.19,
+    "hms": "00h07m39s-00h07m49s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn02_global025_00h07m39s-00h07m49s.mp4",
+    "text_preview": "And so the funding mechanism for this um probably is going to involve the storm water fee. Is that correct?"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 9,
+    "start": 469.2,
+    "end": 488.15,
+    "hms": "00h07m49s-00h08m08s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn09_global026_00h07m49s-00h08m08s.mp4",
+    "text_preview": "Mr. chair, not this portion of the project for but the construction of the project would be um part of the storm water fee funds and hopefully we can go after a FEMA grant for the construction. So it would be part of the"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 488.16,
+    "end": 493.59,
+    "hms": "00h08m08s-00h08m14s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn08_global027_00h08m08s-00h08m14s.mp4",
+    "text_preview": "Thank you. Any public comment?"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 493.6,
+    "end": 496.95,
+    "hms": "00h08m14s-00h08m17s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn03_global028_00h08m14s-00h08m17s.mp4",
+    "text_preview": "Hearing none. May I have a motion?"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_05_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 496.96,
+    "end": 503.59,
+    "hms": "00h08m17s-00h08m24s",
+    "file_name": "Speaker_05_Voice_Cluster_01_turn04_global029_00h08m17s-00h08m24s.mp4",
+    "text_preview": "Mr. Chair, I move to approve in the amount not to exceed $43,742.16. [Music]"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 504.32,
+    "end": 509.67,
+    "hms": "00h08m24s-00h08m30s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn04_global030_00h08m24s-00h08m30s.mp4",
+    "text_preview": "Moved by Esabel, seconded by Moody. Any further questions?"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_02_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 509.68,
+    "end": 511.75,
+    "hms": "00h08m30s-00h08m32s",
+    "file_name": "Speaker_02_Meeting_Chair_turn03_global031_00h08m30s-00h08m32s.mp4",
+    "text_preview": "Hearing none. All those in favor?"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 511.76,
+    "end": 515.43,
+    "hms": "00h08m32s-00h08m35s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn09_global032_00h08m32s-00h08m35s.mp4",
+    "text_preview": "I I."
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_02_Meeting_Chair",
+    "speaker_turn": 4,
+    "start": 515.44,
+    "end": 528.47,
+    "hms": "00h08m35s-00h08m48s",
+    "file_name": "Speaker_02_Meeting_Chair_turn04_global033_00h08m35s-00h08m48s.mp4",
+    "text_preview": "Recommendation for Monday's meeting will be will be to approve in the amount not to exceed $43,742. next item, please."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_04_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 528.48,
+    "end": 549.51,
+    "hms": "00h08m48s-00h09m10s",
+    "file_name": "Speaker_04_Meeting_Clerk_turn02_global034_00h08m48s-00h09m10s.mp4",
+    "text_preview": "Number 23A, contract modification number one to contract number 8098 between the city of and fence track incorporated doing business as full tilt services for additional work associated with the Belgore Ranch trail head "
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_10_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 549.52,
+    "end": 551.11,
+    "hms": "00h09m10s-00h09m11s",
+    "file_name": "Speaker_10_Voice_Cluster_08_turn01_global035_00h09m10s-00h09m11s.mp4",
+    "text_preview": "Mr. Cobb,"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 10,
+    "start": 551.12,
+    "end": 702.55,
+    "hms": "00h09m11s-00h11m43s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn10_global036_00h09m11s-00h11m43s.mp4",
+    "text_preview": "Chairman Labour, members of the finance committee, Tom Cobb, city engineer. um before you and for your consideration is contract modification number one as stated between the city of Cheyenne and full tilt services for a"
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 702.56,
+    "end": 713.91,
+    "hms": "00h11m43s-00h11m54s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn05_global037_00h11m43s-00h11m54s.mp4",
+    "text_preview": "Thank you. No further questions. Um questions from commit from the public hearing. None. I have a motion."
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 11,
+    "start": 713.92,
+    "end": 721.83,
+    "hms": "00h11m54s-00h12m02s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn11_global038_00h11m54s-00h12m02s.mp4",
+    "text_preview": "Mr. Chair, I move to approve in the amount not to exceed $120,556.50."
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 723.44,
+    "end": 730.31,
+    "hms": "00h12m03s-00h12m10s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn06_global039_00h12m03s-00h12m10s.mp4",
+    "text_preview": "Moved by Roy Ball, seconded by Esabel. Uh, any questions from committee?"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_06_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 730.32,
+    "end": 731.75,
+    "hms": "00h12m10s-00h12m12s",
+    "file_name": "Speaker_06_Voice_Cluster_05_turn02_global040_00h12m10s-00h12m12s.mp4",
+    "text_preview": "Mr. Moody."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 12,
+    "start": 731.76,
+    "end": 758.07,
+    "hms": "00h12m12s-00h12m38s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn12_global041_00h12m12s-00h12m38s.mp4",
+    "text_preview": "Uh, thank you, Mr. Chairman, through you. Um, I'll be unknown on this today because I do want to hear more from the actual energy company, uh, the potential dangers cuz I'll be honest, I drive by the King Ranch, I see ca"
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 758.08,
+    "end": 767.67,
+    "hms": "00h12m38s-00h12m48s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn10_global042_00h12m38s-00h12m48s.mp4",
+    "text_preview": "Any further comments? I opposed. No."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 13,
+    "start": 767.68,
+    "end": 776.23,
+    "hms": "00h12m48s-00h12m56s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn13_global043_00h12m48s-00h12m56s.mp4",
+    "text_preview": "The recommendation for Monday's meeting will be to approve an amount not to exceed $120,556."
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_04_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 778.0,
+    "end": 797.27,
+    "hms": "00h12m58s-00h13m17s",
+    "file_name": "Speaker_04_Meeting_Clerk_turn03_global044_00h12m58s-00h13m17s.mp4",
+    "text_preview": "Number 24E. consideration to purchase between the city of Cheyenne and critical facilities technology Schneider Electric for the Cheyenne Public Safety Center modular power revitalization service from 2012 specific purpo"
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 11,
+    "start": 797.28,
+    "end": 799.19,
+    "hms": "00h13m17s-00h13m19s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn11_global045_00h13m17s-00h13m19s.mp4",
+    "text_preview": "staff report."
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 14,
+    "start": 799.2,
+    "end": 844.15,
+    "hms": "00h13m19s-00h14m04s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn14_global046_00h13m19s-00h14m04s.mp4",
+    "text_preview": "Good afternoon, Mr. Chair, members of the committee. Uh, Lieutenant Dan Long, Shine Police Department. before use a consideration to purchase the modular power revitalization service for $92,526. Uh so what this is is it"
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 844.16,
+    "end": 854.79,
+    "hms": "00h14m04s-00h14m15s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn07_global047_00h14m04s-00h14m15s.mp4",
+    "text_preview": "Any questions? Um seems pretty important. Um any comments from the public? Hearing none. Can I have a motion, please?"
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_01_Voice_Cluster_06",
+    "speaker_turn": 15,
+    "start": 854.8,
+    "end": 861.43,
+    "hms": "00h14m15s-00h14m21s",
+    "file_name": "Speaker_01_Voice_Cluster_06_turn15_global048_00h14m15s-00h14m21s.mp4",
+    "text_preview": "Mr. Chairman, I move to approve an amount not to exceed $92,526."
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_02_Meeting_Chair",
+    "speaker_turn": 5,
+    "start": 865.84,
+    "end": 871.03,
+    "hms": "00h14m26s-00h14m31s",
+    "file_name": "Speaker_02_Meeting_Chair_turn05_global049_00h14m26s-00h14m31s.mp4",
+    "text_preview": "Any further questions? Hearing none. All those in favor?"
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_03_Voice_Cluster_02",
+    "speaker_turn": 12,
+    "start": 871.04,
+    "end": 872.95,
+    "hms": "00h14m31s-00h14m33s",
+    "file_name": "Speaker_03_Voice_Cluster_02_turn12_global050_00h14m31s-00h14m33s.mp4",
+    "text_preview": "I [I] I"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_08_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 872.96,
+    "end": 900.6,
+    "hms": "00h14m33s-00h15m01s",
+    "file_name": "Speaker_08_Voice_Cluster_03_turn08_global051_00h14m33s-00h15m01s.mp4",
+    "text_preview": "I the recommendation for Monday's meeting will to be approved in amount not to exceed $92,526. finance committee. Go have a great frontier week. Pretty good."
+  }
+]
