@@ -1,0 +1,75 @@
+{
+  "identifier": "cochwy-Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Cheyenne_Police_Department",
+  "title": "Work Session - 08-01-25 - 6th Penny Projects - Cheyenne Police Department",
+  "date": "2025-08-02",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-08-02-_Department",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-08-02-_Department",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Cheyenne_Police_Department",
+  "archive_stream_url": "https://archive.org/download/cochwy-Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Cheyenne_Police_Department/Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Cheyenne_Police_Department.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 15,
+      "size_bytes": 22484630,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_01_Voice_Cluster_02_15_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_03",
+      "clips_count": 35,
+      "size_bytes": 202673119,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_02_Voice_Cluster_03_35_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 11,
+      "size_bytes": 12483540,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_03_Voice_Cluster_01_11_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_09",
+      "clips_count": 3,
+      "size_bytes": 2311432,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_04_Voice_Cluster_09_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_04",
+      "clips_count": 22,
+      "size_bytes": 22578759,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_05_Voice_Cluster_04_22_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_07",
+      "clips_count": 3,
+      "size_bytes": 2460107,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_07_Voice_Cluster_07_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_06",
+      "clips_count": 7,
+      "size_bytes": 6856347,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_08_Voice_Cluster_06_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Voice_Cluster_05",
+      "clips_count": 1,
+      "size_bytes": 375702,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_09_Voice_Cluster_05_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Brenda_Maro",
+      "clips_count": 1,
+      "size_bytes": 1786567,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_10_Brenda_Maro_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_08",
+      "clips_count": 4,
+      "size_bytes": 5002171,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-02-_Department/Speaker_11_Voice_Cluster_08_04_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 102
+}
