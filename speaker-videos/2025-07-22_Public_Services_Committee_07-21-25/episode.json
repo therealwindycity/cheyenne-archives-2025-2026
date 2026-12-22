@@ -1,0 +1,95 @@
+{
+  "identifier": "cochwy-Public_Services_Committee_07-21-25",
+  "title": "Public Services Committee 07-21-25",
+  "date": "2025-07-22",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-07-22-ee_07-21-25",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-07-22-ee_07-21-25",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Public_Services_Committee_07-21-25",
+  "archive_stream_url": "https://archive.org/download/cochwy-Public_Services_Committee_07-21-25/Public_Services_Committee_07-21-25.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_09",
+      "clips_count": 18,
+      "size_bytes": 45225672,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_01_Voice_Cluster_09_18_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_07",
+      "clips_count": 19,
+      "size_bytes": 16361676,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_02_Voice_Cluster_07_19_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 339066,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_03_Voice_Cluster_01_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_02",
+      "clips_count": 14,
+      "size_bytes": 14062164,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_05_Voice_Cluster_02_14_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_04",
+      "clips_count": 13,
+      "size_bytes": 10072939,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_06_Voice_Cluster_04_13_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_05",
+      "clips_count": 2,
+      "size_bytes": 1218890,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_07_Voice_Cluster_05_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Meeting_Chair",
+      "clips_count": 5,
+      "size_bytes": 6967937,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_08_Meeting_Chair_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_03",
+      "clips_count": 1,
+      "size_bytes": 1026486,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_10_Voice_Cluster_03_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Meeting_Clerk",
+      "clips_count": 5,
+      "size_bytes": 12778748,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-22-ee_07-21-25/Speaker_11_Meeting_Clerk_05_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 437.52,
+      "hms": "00h07m18s",
+      "summary": "Number 13, ordinance, second reading, amending the official zoning map of the city of Cheyenne, establishing the zoning classifications of AR, agricultural residential, MR medium density residential, HR, highdensity residential, CB community business, and MUR mixeduse residential"
+    },
+    {
+      "start": 570.88,
+      "hms": "00h09m31s",
+      "summary": "Number 14. Ordinance second reading amending the official zoning map of the city of Cheyenne changing the zoning classification for land located south of Interstate 80 and west of Round Top Road from Li Light Industrial to BP Business Park. and a staff report. Director Bloom, we'"
+    },
+    {
+      "start": 740.079,
+      "hms": "00h12m20s",
+      "summary": "Number 16, ordinance, second reading to a to amend the official zoning map of the of Cheyenne Unified Devel. Sorry, I'm just reading that weird. to amend the official zoning map of the Cheyenne Unified Development Code for property located east of South Gley Highway and north of "
+    },
+    {
+      "start": 992.16,
+      "hms": "00h16m32s",
+      "summary": "Number 21. resolution certifying compliance with Wyoming state statute 15-1-402 for the city initiated annexation of various tracks of land completely surrounded by current city limits situate and east Cheyenne generally located south of Del Range Boulevard west of Dry Creek east"
+    },
+    {
+      "start": 1303.36,
+      "hms": "00h21m43s",
+      "summary": "Number 22C, right away license agreement between the city of Cheyenne and First National Bank of Omaha for existing on-site parking in the rights ofway of East Persian Boulevard and East 23rd Street and an existing pole sign located in the rightway of Persian Boulevard."
+    }
+  ],
+  "turns_count": 78
+}
