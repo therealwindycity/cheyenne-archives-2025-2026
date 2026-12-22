@@ -2604,6 +2604,19 @@
       "speakers": 8,
       "clips": 41,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Cheyenne_Police_Department": {
+      "identifier": "cochwy-Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Cheyenne_Police_Department",
+      "date": "2025-08-02",
+      "title": "Work Session - 08-01-25 - 6th Penny Projects - Cheyenne Police Department",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-08-02-_Department",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-08-02-_Department",
+      "index_path": "speaker-videos/2025-08-02_Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Ch/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-08-02_Work_Session_-_08-01-25_-_6th_Penny_Projects_-_Ch/episode.json",
+      "speakers": 10,
+      "clips": 102,
+      "status": "published"
     }
   }
 }
