@@ -1,0 +1,79 @@
+{
+  "identifier": "cochwy-Public_Services_Committee_08-04-25",
+  "title": "Public Services Committee 08-04-25",
+  "date": "2025-08-04",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-08-04-ee_08-04-25",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-08-04-ee_08-04-25",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Public_Services_Committee_08-04-25",
+  "archive_stream_url": "https://archive.org/download/cochwy-Public_Services_Committee_08-04-25/Public_Services_Committee_08-04-25.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_06",
+      "clips_count": 12,
+      "size_bytes": 18524780,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_01_Voice_Cluster_06_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 7,
+      "size_bytes": 13944615,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_02_Voice_Cluster_01_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_05",
+      "clips_count": 5,
+      "size_bytes": 12412964,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_03_Voice_Cluster_05_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_02",
+      "clips_count": 3,
+      "size_bytes": 1647182,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_04_Voice_Cluster_02_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_03",
+      "clips_count": 3,
+      "size_bytes": 2872113,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_05_Voice_Cluster_03_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Meeting_Chair",
+      "clips_count": 7,
+      "size_bytes": 14501949,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_06_Meeting_Chair_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Meeting_Clerk",
+      "clips_count": 2,
+      "size_bytes": 3404105,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_07_Meeting_Clerk_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 7456877,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-08-04-ee_08-04-25/Speaker_08_Voice_Cluster_04_02_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 108.56,
+      "hms": "00h01m49s",
+      "summary": "Number eight, ordinance, third reading. Annexing to the city of Cheyenne, Wyoming, various tracks of land completely surrounded by current city limits, but in eastern Cheyenne, generally located south of Del Range Boulevard, east of Dry Creek, west of Whitney Road, and north of C"
+    },
+    {
+      "start": 316.4,
+      "hms": "00h05m16s",
+      "summary": "Number 10, ordinance, third reading, amending the official zoning map of the city of Cheyenne, changing the zoning classification for land located south of Interstate 80 and west of Roundtop Road from LI Light Industrial to BP Business Park."
+    },
+    {
+      "start": 461.44,
+      "hms": "00h07m41s",
+      "summary": "Number 15 D. Fence installation and access license agreement between the city of Cheyenne and Richard Minkin for fence installation on city- owned property described as lot 6 block 3 camp stool edition third filing city of Cheyenne Larmy County Wyoming"
+    }
+  ],
+  "turns_count": 41
+}
