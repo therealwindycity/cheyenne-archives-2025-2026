@@ -2643,6 +2643,19 @@
       "speakers": 10,
       "clips": 160,
       "status": "published"
+    },
+    "cochwy-Council_Update_July_2025_-_Dr._Rinne": {
+      "identifier": "cochwy-Council_Update_July_2025_-_Dr._Rinne",
+      "date": "2025-07-28",
+      "title": "Council Update July 2025 - Dr. Rinne",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-07-28-_Dr._Rinne",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-07-28-_Dr._Rinne",
+      "index_path": "speaker-videos/2025-07-28_Council_Update_July_2025_-_Dr._Rinne/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-07-28_Council_Update_July_2025_-_Dr._Rinne/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
