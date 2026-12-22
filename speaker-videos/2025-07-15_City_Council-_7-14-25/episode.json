@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_Council-_7-14-25",
+  "title": "City Council- 7-14-25",
+  "date": "2025-07-15",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-07-15-il-_7-14-25",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-07-15-il-_7-14-25",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council-_7-14-25",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council-_7-14-25/City_Council-_7-14-25.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Roger_Barnes",
+      "clips_count": 1,
+      "size_bytes": 1111322543,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-07-15-il-_7-14-25/Speaker_01_Roger_Barnes_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
