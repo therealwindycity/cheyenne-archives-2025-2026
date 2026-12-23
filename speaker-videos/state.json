@@ -2799,6 +2799,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I": {
+      "identifier": "cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I",
+      "date": "2026-12-22",
+      "title": "Finance Committee - 12-22-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-12-22-3QOZMKJU1I",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-22-3QOZMKJU1I",
+      "index_path": "speaker-videos/2026-12-22_Finance_Committee_-_12-22-26/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-12-22_Finance_Committee_-_12-22-26/episode.json",
+      "speakers": 11,
+      "clips": 111,
+      "status": "published"
     }
   }
 }
