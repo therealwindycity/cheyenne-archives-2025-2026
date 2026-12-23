@@ -1,0 +1,102 @@
+{
+  "identifier": "cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I",
+  "title": "Finance Committee - 12-22-26",
+  "date": "2026-12-22",
+  "season": 15,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2026-12-22-3QOZMKJU1I",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-22-3QOZMKJU1I",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I",
+  "archive_stream_url": "https://archive.org/download/cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I/Finance_Committee_-_12-22-26--3QOZMKJU1I.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 20,
+      "size_bytes": 38090106,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_01_Voice_Cluster_02_20_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_05",
+      "clips_count": 3,
+      "size_bytes": 27648129,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_02_Voice_Cluster_05_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 12,
+      "size_bytes": 12238002,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_03_Voice_Cluster_01_12_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_07",
+      "clips_count": 18,
+      "size_bytes": 31932795,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_04_Voice_Cluster_07_18_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_09",
+      "clips_count": 15,
+      "size_bytes": 70170853,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_05_Voice_Cluster_09_15_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_08",
+      "clips_count": 30,
+      "size_bytes": 316187200,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_06_Voice_Cluster_08_30_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Meeting_Chair",
+      "clips_count": 3,
+      "size_bytes": 7487769,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_07_Meeting_Chair_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 1535958,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_08_Voice_Cluster_04_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Meeting_Clerk",
+      "clips_count": 4,
+      "size_bytes": 34698112,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_09_Meeting_Clerk_04_clips.zip"
+    },
+    {
+      "speaker": "Speaker_11_Voice_Cluster_03",
+      "clips_count": 3,
+      "size_bytes": 2220333,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_11_Voice_Cluster_03_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_12_Voice_Cluster_10",
+      "clips_count": 1,
+      "size_bytes": 2423144,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2026-12-22-3QOZMKJU1I/Speaker_12_Voice_Cluster_10_01_clips.zip"
+    }
+  ],
+  "ordinances": [
+    {
+      "start": 1004.56,
+      "hms": "00h16m45s",
+      "summary": "Number 16, ordinance, second reading, amending section 3.1 of ordinance number 3979, the natural gas franchise granted to Cheyen Light Fuel and Power Company to increase the franchise fee from 2% to 2 and 1/2% of gross revenues derived from customers within the city pursuant to t"
+    },
+    {
+      "start": 1764.72,
+      "hms": "00h29m25s",
+      "summary": "number 21 resolution designating depositories for municipal funds and authorizing the city treasurer to invest city funds."
+    },
+    {
+      "start": 1852.0,
+      "hms": "00h30m52s",
+      "summary": "number 22 resolution approving an infrastructure development agreement between the city of Cheyenne and the Microsoft Corporation and authorizing the mayor to execute the agreement."
+    },
+    {
+      "start": 4148.88,
+      "hms": "01h09m09s",
+      "summary": "number 26 C, contract modification number one to contract number 8424 between the city of Cheyenne and Group for phase two of repurposing the pump house."
+    }
+  ],
+  "turns_count": 111
+}
