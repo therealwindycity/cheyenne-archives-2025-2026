@@ -2825,6 +2825,19 @@
       "speakers": 14,
       "clips": 200,
       "status": "published"
+    },
+    "cochwy-December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU": {
+      "identifier": "cochwy-December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU",
+      "date": "2026-12-18",
+      "title": "December 17, 2026, Cheyenne Board of Adjustment Meeting",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-12-18-X3qsfqtPplU",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-18-X3qsfqtPplU",
+      "index_path": "speaker-videos/2026-12-18_December_17_2026_Cheyenne_Board_of_Adjustment_Mee/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-12-18_December_17_2026_Cheyenne_Board_of_Adjustment_Mee/episode.json",
+      "speakers": 11,
+      "clips": 54,
+      "status": "published"
     }
   }
 }
