@@ -1,0 +1,1172 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 43.8,
+    "end": 61.07,
+    "hms": "00h00m44s-00h01m01s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn01_global001_00h00m44s-00h01m01s.mp4",
+    "text_preview": "December 7th, 2026 City of Cheyenne Planning Commission meeting. It's now 6 01 and we'll call this meeting to order. Staff, please call roll."
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 61.08,
+    "end": 62.51,
+    "hms": "00h01m01s-00h01m03s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn01_global002_00h01m01s-00h01m03s.mp4",
+    "text_preview": "Daryl Hibbens."
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 1,
+    "start": 62.52,
+    "end": 67.91,
+    "hms": "00h01m03s-00h01m08s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn01_global003_00h01m03s-00h01m08s.mp4",
+    "text_preview": "Here. Megan Connor."
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 1,
+    "start": 67.92,
+    "end": 70.79,
+    "hms": "00h01m08s-00h01m11s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn01_global004_00h01m08s-00h01m11s.mp4",
+    "text_preview": "Present remotely."
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 2,
+    "start": 72.32,
+    "end": 75.83,
+    "hms": "00h01m12s-00h01m16s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn02_global005_00h01m12s-00h01m16s.mp4",
+    "text_preview": "Here. Amy Hernandez."
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 75.84,
+    "end": 77.63,
+    "hms": "00h01m16s-00h01m18s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn02_global006_00h01m16s-00h01m18s.mp4",
+    "text_preview": "Present via Zoom."
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 3,
+    "start": 78.92,
+    "end": 90.51,
+    "hms": "00h01m19s-00h01m31s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn03_global007_00h01m19s-00h01m31s.mp4",
+    "text_preview": "Here. Justin Tripp. Here through Zoom. [Boyd Wigham.] Present. Miss Chair, we do have a quorum."
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 90.52,
+    "end": 104.67,
+    "hms": "00h01m31s-00h01m45s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn01_global008_00h01m31s-00h01m45s.mp4",
+    "text_preview": "Okay. Um the minutes for October 19th of 2026."
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 4,
+    "start": 108.06,
+    "end": 110.73,
+    "hms": "00h01m48s-00h01m51s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn04_global009_00h01m48s-00h01m51s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 110.74,
+    "end": 136.34,
+    "hms": "00h01m51s-00h02m16s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn03_global010_00h01m51s-00h02m16s.mp4",
+    "text_preview": "Are there any amendments, modifications, corrections that need to be made to the minutes? Do we need a roll call? I can never remember. Okay. All uh all in favor of the motion to approve the minutes for October 19th, 202"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_06_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 136.35,
+    "end": 137.68,
+    "hms": "00h02m16s-00h02m18s",
+    "file_name": "Speaker_06_Voice_Cluster_03_turn01_global011_00h02m16s-00h02m18s.mp4",
+    "text_preview": "Aye. [Aye.] Aye."
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 138.91,
+    "end": 149.54,
+    "hms": "00h02m19s-00h02m30s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn04_global012_00h02m19s-00h02m30s.mp4",
+    "text_preview": "Opposed? Motion carries. I'm now looking for a motion to approve the minutes for the November 2nd, 2026 meeting, please."
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 149.55,
+    "end": 151.3,
+    "hms": "00h02m30s-00h02m31s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn02_global013_00h02m30s-00h02m31s.mp4",
+    "text_preview": "So moved."
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 151.31,
+    "end": 153.42,
+    "hms": "00h02m31s-00h02m33s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn02_global014_00h02m31s-00h02m33s.mp4",
+    "text_preview": "It's been moved. Do we have a second?"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 5,
+    "start": 153.43,
+    "end": 154.98,
+    "hms": "00h02m33s-00h02m35s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn05_global015_00h02m33s-00h02m35s.mp4",
+    "text_preview": "Third."
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 5,
+    "start": 154.99,
+    "end": 173.78,
+    "hms": "00h02m35s-00h02m54s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn05_global016_00h02m35s-00h02m54s.mp4",
+    "text_preview": "It's been moved and seconded. Do we have any corrections, amendments, uh additions that need to be made to the minutes as written? of the minutes, please say aye."
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 6,
+    "start": 174.49,
+    "end": 176.9,
+    "hms": "00h02m54s-00h02m57s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn06_global017_00h02m54s-00h02m57s.mp4",
+    "text_preview": "Aye. Aye."
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 176.91,
+    "end": 225.04,
+    "hms": "00h02m57s-00h03m45s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn03_global018_00h02m57s-00h03m45s.mp4",
+    "text_preview": "Opposed, same sign. Renee? Okay. That motion carries. Before we get into our projects, uh does anybody have any kind of disclosures, ex parte communications, conflicts of interest that they need to make the public aware "
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 225.05,
+    "end": 227.84,
+    "hms": "00h03m45s-00h03m48s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn03_global019_00h03m45s-00h03m48s.mp4",
+    "text_preview": "Mister, that would be staff."
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 6,
+    "start": 227.85,
+    "end": 237.12,
+    "hms": "00h03m48s-00h03m57s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn06_global020_00h03m48s-00h03m57s.mp4",
+    "text_preview": "On the assigned zoning? Agent, I've got a an agent Shane Hansen here. Correct, for the Oh, I guess for the exchange. Okay. For the annexation."
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 237.13,
+    "end": 247.28,
+    "hms": "00h03m57s-00h04m07s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn04_global021_00h03m57s-00h04m07s.mp4",
+    "text_preview": "Okay. I I'm easily confused. Uh will staff please present uh the staff report."
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 7,
+    "start": 247.29,
+    "end": 323.5,
+    "hms": "00h04m07s-00h05m24s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn07_global022_00h04m07s-00h05m24s.mp4",
+    "text_preview": "Chair members of the commission, Connor White, planning and development department. The application before you is an assigned zoning for a proposed annexation. Uh the project is located southwest of the intersection of C"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 323.51,
+    "end": 366.24,
+    "hms": "00h05m24s-00h06m06s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn05_global023_00h05m24s-00h06m06s.mp4",
+    "text_preview": "Hey, thank you. Questions for staff from the commission. that were on Zoom. I'll open this item up for public comment. Are there any members of the public who wish to comment or ask questions on this item? Are there any "
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 8,
+    "start": 376.13,
+    "end": 399.99,
+    "hms": "00h06m16s-00h06m40s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn08_global024_00h06m16s-00h06m40s.mp4",
+    "text_preview": "Mr. Chair, I make the motion. I move to recommend the governing body approve the assigned zoning for land southwest of the intersection of Christensen Road and US 30 to AG agriculture agricultural as shown in the attache"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 7,
+    "start": 401.89,
+    "end": 404.56,
+    "hms": "00h06m42s-00h06m45s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn07_global025_00h06m42s-00h06m45s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 404.57,
+    "end": 417.32,
+    "hms": "00h06m45s-00h06m57s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn06_global026_00h06m45s-00h06m57s.mp4",
+    "text_preview": "Moved and seconded. Any discussion from the commission? Any proposed amendments? Hearing none, will staff please call roll."
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 8,
+    "start": 417.33,
+    "end": 423.38,
+    "hms": "00h06m57s-00h07m03s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn08_global027_00h06m57s-00h07m03s.mp4",
+    "text_preview": "Tony Lair. Yes. Meg Connor."
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 424.77,
+    "end": 426.29,
+    "hms": "00h07m05s-00h07m06s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn04_global028_00h07m05s-00h07m06s.mp4",
+    "text_preview": "Amy Hernandez."
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 9,
+    "start": 427.54,
+    "end": 432.64,
+    "hms": "00h07m08s-00h07m13s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn09_global029_00h07m08s-00h07m13s.mp4",
+    "text_preview": "Justin Tripp. Yes. [Bob Matthey.] Yes."
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 434.65,
+    "end": 443.52,
+    "hms": "00h07m15s-00h07m24s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn07_global030_00h07m15s-00h07m24s.mp4",
+    "text_preview": "Miss Chair, the motion passes. item B into the record?"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 1,
+    "start": 443.54,
+    "end": 447.29,
+    "hms": "00h07m24s-00h07m27s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn01_global031_00h07m24s-00h07m27s.mp4",
+    "text_preview": "Item B, PUDC-26-252"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 9,
+    "start": 451.36,
+    "end": 484.49,
+    "hms": "00h07m31s-00h08m04s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn09_global032_00h07m31s-00h08m04s.mp4",
+    "text_preview": "Okay, and do we want to read uh item C and as well? It looks like perhaps we'll be discussing them both or do we want to deal with them separately? Uh Mr. Chair, that is up to the commission if you want to discuss them b"
+  },
+  {
+    "global_idx": 33,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 10,
+    "start": 484.5,
+    "end": 485.82,
+    "hms": "00h08m04s-00h08m06s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn10_global033_00h08m04s-00h08m06s.mp4",
+    "text_preview": "Okay."
+  },
+  {
+    "global_idx": 34,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 10,
+    "start": 485.83,
+    "end": 494.69,
+    "hms": "00h08m06s-00h08m15s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn10_global034_00h08m06s-00h08m15s.mp4",
+    "text_preview": "Thank you. Item C PUDC-26-253 Taylor's Crossing expedited plat."
+  },
+  {
+    "global_idx": 35,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 11,
+    "start": 494.7,
+    "end": 503.79,
+    "hms": "00h08m15s-00h08m24s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn11_global035_00h08m15s-00h08m24s.mp4",
+    "text_preview": "Okay. Now, can I ask the agent for the applicant to please come forward?"
+  },
+  {
+    "global_idx": 36,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 11,
+    "start": 506.18,
+    "end": 646.85,
+    "hms": "00h08m26s-00h10m47s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn11_global036_00h08m26s-00h10m47s.mp4",
+    "text_preview": "Good afternoon. Shane Hassen, Civil Engineering Services. We're here to discuss the uh zone change and the expedited plat. We also have the members of the development team here that can answer any questions you may have."
+  },
+  {
+    "global_idx": 37,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 12,
+    "start": 646.86,
+    "end": 650.77,
+    "hms": "00h10m47s-00h10m51s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn12_global037_00h10m47s-00h10m51s.mp4",
+    "text_preview": "Um"
+  },
+  {
+    "global_idx": 38,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 12,
+    "start": 652.3,
+    "end": 862.53,
+    "hms": "00h10m52s-00h14m23s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn12_global038_00h10m52s-00h14m23s.mp4",
+    "text_preview": "We're going through the zone change anyway, so might as well do it now in lieu of waiting until there's something determined. It's a pre it's a holding area for whatever we plan or whatever the development team plans to "
+  },
+  {
+    "global_idx": 39,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 13,
+    "start": 866.98,
+    "end": 1332.69,
+    "hms": "00h14m27s-00h22m13s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn13_global039_00h14m27s-00h22m13s.mp4",
+    "text_preview": "Well, let me just ask one more. I was going to kind of wait for staff on this, but it it doesn't really matter. They can jump in. But the so the right of way for this uh frontage road that uh goes between your two lots i"
+  },
+  {
+    "global_idx": 40,
+    "speaker": "Speaker_11_Voice_Cluster_10",
+    "speaker_turn": 1,
+    "start": 1334.88,
+    "end": 1337.6,
+    "hms": "00h22m15s-00h22m18s",
+    "file_name": "Speaker_11_Voice_Cluster_10_turn01_global040_00h22m15s-00h22m18s.mp4",
+    "text_preview": "Uh come here Commissioner Hernandez."
+  },
+  {
+    "global_idx": 41,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 14,
+    "start": 1337.61,
+    "end": 1400.62,
+    "hms": "00h22m18s-00h23m21s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn14_global041_00h22m18s-00h23m21s.mp4",
+    "text_preview": "Um yeah, my only question is did you get any feedback from the residents, the church around the surrounding area regarding this? Chair through you. So the I'll actually pull up um use this one. The church to the west is "
+  },
+  {
+    "global_idx": 42,
+    "speaker": "Speaker_07_Voice_Cluster_06",
+    "speaker_turn": 1,
+    "start": 1400.63,
+    "end": 1402.7,
+    "hms": "00h23m21s-00h23m23s",
+    "file_name": "Speaker_07_Voice_Cluster_06_turn01_global042_00h23m21s-00h23m23s.mp4",
+    "text_preview": "No, thank you."
+  },
+  {
+    "global_idx": 43,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 15,
+    "start": 1402.71,
+    "end": 1577.12,
+    "hms": "00h23m23s-00h26m17s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn15_global043_00h23m23s-00h26m17s.mp4",
+    "text_preview": "And correct me if I'm wrong, the the the developed parcel to the immediate east is also a church? Miss Chair, through you. Um the one on the corner that's in the mixed use zone district. Yes, that is also a church. And t"
+  },
+  {
+    "global_idx": 44,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 1577.13,
+    "end": 1581.64,
+    "hms": "00h26m17s-00h26m22s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn05_global044_00h26m17s-00h26m22s.mp4",
+    "text_preview": "Miss Chair, through you, I have not received any comments about that."
+  },
+  {
+    "global_idx": 45,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 16,
+    "start": 1581.65,
+    "end": 1591.74,
+    "hms": "00h26m22s-00h26m32s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn16_global045_00h26m22s-00h26m32s.mp4",
+    "text_preview": "Okay, thank you. Any other questions from the commission about either the the rezoning or the plat? Yes, Mr. Chairman,"
+  },
+  {
+    "global_idx": 46,
+    "speaker": "Speaker_12_Justin_Tripp",
+    "speaker_turn": 1,
+    "start": 1591.75,
+    "end": 1594.26,
+    "hms": "00h26m32s-00h26m34s",
+    "file_name": "Speaker_12_Justin_Tripp_turn01_global046_00h26m32s-00h26m34s.mp4",
+    "text_preview": "through you, this is Justin Tripp."
+  },
+  {
+    "global_idx": 47,
+    "speaker": "Speaker_10_Voice_Cluster_08",
+    "speaker_turn": 1,
+    "start": 1594.27,
+    "end": 1596.78,
+    "hms": "00h26m34s-00h26m37s",
+    "file_name": "Speaker_10_Voice_Cluster_08_turn01_global047_00h26m34s-00h26m37s.mp4",
+    "text_preview": "Uh proceed."
+  },
+  {
+    "global_idx": 48,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 17,
+    "start": 1596.79,
+    "end": 1789.78,
+    "hms": "00h26m37s-00h29m50s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn17_global048_00h26m37s-00h29m50s.mp4",
+    "text_preview": "So I have a question regarding traffic. So I know exactly the location where this is at. The traffic study is not done. So what, adding 85 residents and then an item B, we don't, we're basically going to rezone for futur"
+  },
+  {
+    "global_idx": 49,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 2,
+    "start": 1789.79,
+    "end": 1791.18,
+    "hms": "00h29m50s-00h29m51s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn02_global049_00h29m50s-00h29m51s.mp4",
+    "text_preview": "Commissioner, go ahead."
+  },
+  {
+    "global_idx": 50,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 18,
+    "start": 1791.19,
+    "end": 1809.9,
+    "hms": "00h29m51s-00h30m10s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn18_global050_00h29m51s-00h30m10s.mp4",
+    "text_preview": "Um just kind of following up on Trip, uh Commissioner Trip. I am also wondering, so when is the traffic study going to be completed? It's currently Are you There is They're currently studying it right now, right?"
+  },
+  {
+    "global_idx": 51,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 13,
+    "start": 1812.05,
+    "end": 1820.28,
+    "hms": "00h30m12s-00h30m20s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn13_global051_00h30m12s-00h30m20s.mp4",
+    "text_preview": "We we heard you. I I think we're waiting for an engineer to answer your question."
+  },
+  {
+    "global_idx": 52,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 19,
+    "start": 1821.93,
+    "end": 2151.26,
+    "hms": "00h30m22s-00h35m51s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn19_global052_00h30m22s-00h35m51s.mp4",
+    "text_preview": "All right. Uh Mr. Chairman, members of the commission, Chris Levis, Levis Engineering. I'm here also representing the developer. Um I can answer a a few of those questions and comments um from the the commissioners. Um f"
+  },
+  {
+    "global_idx": 53,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 20,
+    "start": 2152.35,
+    "end": 2166.86,
+    "hms": "00h35m52s-00h36m07s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn20_global053_00h35m52s-00h36m07s.mp4",
+    "text_preview": "It'll be I think it's listed in the site plan process as uh so there's several different categories of open space. Um this one's going to be, I believe, a green space is what it's called."
+  },
+  {
+    "global_idx": 54,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 14,
+    "start": 2166.87,
+    "end": 2172.78,
+    "hms": "00h36m07s-00h36m13s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn14_global054_00h36m07s-00h36m13s.mp4",
+    "text_preview": "Okay. Thank you."
+  },
+  {
+    "global_idx": 55,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 21,
+    "start": 2177.63,
+    "end": 2237.51,
+    "hms": "00h36m18s-00h37m18s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn21_global055_00h36m18s-00h37m18s.mp4",
+    "text_preview": "Well, uh go ahead, Commissioner on Zoom. Sorry, through you. Um so green space, I guess I'm just having an is that just grass? there's several um several uses that can be implemented within the green space. I don't think"
+  },
+  {
+    "global_idx": 56,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 15,
+    "start": 2239.32,
+    "end": 2241.03,
+    "hms": "00h37m19s-00h37m21s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn15_global056_00h37m19s-00h37m21s.mp4",
+    "text_preview": "Mr. Chair."
+  },
+  {
+    "global_idx": 57,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 22,
+    "start": 2242.24,
+    "end": 2602.23,
+    "hms": "00h37m22s-00h43m22s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn22_global057_00h37m22s-00h43m22s.mp4",
+    "text_preview": "Mr. Chair, through you, I guess I just wanted to maybe more for staff a little bit. Um so this lot 10, they undeveloped lot or the undesignated lot that's not part of the fourplexes, um a little over an acre. Could that "
+  },
+  {
+    "global_idx": 58,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 16,
+    "start": 2602.24,
+    "end": 2605.51,
+    "hms": "00h43m22s-00h43m26s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn16_global058_00h43m22s-00h43m26s.mp4",
+    "text_preview": "Okay."
+  },
+  {
+    "global_idx": 59,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 23,
+    "start": 2606.4,
+    "end": 2623.53,
+    "hms": "00h43m26s-00h43m44s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn23_global059_00h43m26s-00h43m44s.mp4",
+    "text_preview": "Mr. Mr. Chair, real quick. [Yes.] The south frontage, you said 80, you came back and said 60. So what is it? Is it 60 or 80? It is. Okay, just making sure."
+  },
+  {
+    "global_idx": 60,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 24,
+    "start": 2623.78,
+    "end": 2690.81,
+    "hms": "00h43m44s-00h44m51s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn24_global060_00h43m44s-00h44m51s.mp4",
+    "text_preview": "Mr. Mr. Chair, I'll just add a couple of things. Conorway Planning and Development Department. [Please do.] The south frontage road, it is a dedicated 80 foot right of way uh that was platted in the county um along with "
+  },
+  {
+    "global_idx": 61,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 8,
+    "start": 2690.82,
+    "end": 2715.87,
+    "hms": "00h44m51s-00h45m16s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn08_global061_00h44m51s-00h45m16s.mp4",
+    "text_preview": "Thank you. That resolves that. I've got other big questions that are off map at this point because that sounds like a different Del Range realignment plan than I had in mind. Um are there any other questions of the commi"
+  },
+  {
+    "global_idx": 62,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 25,
+    "start": 2717.0,
+    "end": 3022.89,
+    "hms": "00h45m17s-00h50m23s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn25_global062_00h45m17s-00h50m23s.mp4",
+    "text_preview": "Yes, sir. Um Okay. Um a couple of the other commissioners mentioned earlier issues about traffic concerns, and I know you spoke about the survey that has been done. One of you gentlemen spoke about that. And if if I'm no"
+  },
+  {
+    "global_idx": 63,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 9,
+    "start": 3022.9,
+    "end": 3066.59,
+    "hms": "00h50m23s-00h51m07s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn09_global063_00h50m23s-00h51m07s.mp4",
+    "text_preview": "I'll I'll I'll I'll address that during commission discussion, I think. I think I think I've seen reports that or at least historically that might help you a little bit there. Any other questions for staff or for the app"
+  },
+  {
+    "global_idx": 64,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 26,
+    "start": 3066.61,
+    "end": 3154.59,
+    "hms": "00h51m07s-00h52m35s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn26_global064_00h51m07s-00h52m35s.mp4",
+    "text_preview": "Aaron, Ward One, can you hear me okay? Yes. apologize. I have a little bit of a cold. Um, but Aaron, Ward One, are these units going to be rentals or are they going to be owner occupied? applicants once we uh close publi"
+  },
+  {
+    "global_idx": 65,
+    "speaker": "Speaker_13_Meeting_Chair",
+    "speaker_turn": 1,
+    "start": 3154.61,
+    "end": 3171.39,
+    "hms": "00h52m35s-00h52m51s",
+    "file_name": "Speaker_13_Meeting_Chair_turn01_global065_00h52m35s-00h52m51s.mp4",
+    "text_preview": "Okay. Thank you. I'll be looking for motions and then we can discuss items once we have a motion before us."
+  },
+  {
+    "global_idx": 66,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 27,
+    "start": 3171.41,
+    "end": 3218.64,
+    "hms": "00h52m51s-00h53m39s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn27_global066_00h52m51s-00h53m39s.mp4",
+    "text_preview": "And Mr. Chair, just as a reminder, we will need two separate motions. And when we make the motion, try to keep the deliberation to that specific motion. So, with this first one, make sure your deliberation is on the zone"
+  },
+  {
+    "global_idx": 67,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 10,
+    "start": 3218.65,
+    "end": 3220.6,
+    "hms": "00h53m39s-00h53m41s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn10_global067_00h53m39s-00h53m41s.mp4",
+    "text_preview": "Thank you. Do we have a second?"
+  },
+  {
+    "global_idx": 68,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 28,
+    "start": 3221.73,
+    "end": 3779.32,
+    "hms": "00h53m42s-01h02m59s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn28_global068_00h53m42s-01h02m59s.mp4",
+    "text_preview": "Okay, it's been moved and seconded. I'm going to take the floor here, um trying to this is kind of where the two discussions, I think, about uh traffic and water are appropriate. Um I I would encourage other members of t"
+  },
+  {
+    "global_idx": 69,
+    "speaker": "Speaker_04_Voice_Cluster_07",
+    "speaker_turn": 3,
+    "start": 3779.33,
+    "end": 3780.88,
+    "hms": "01h02m59s-01h03m01s",
+    "file_name": "Speaker_04_Voice_Cluster_07_turn03_global069_01h02m59s-01h03m01s.mp4",
+    "text_preview": "Commissioner Tripp."
+  },
+  {
+    "global_idx": 70,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 29,
+    "start": 3780.89,
+    "end": 3910.28,
+    "hms": "01h03m01s-01h05m10s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn29_global070_01h03m01s-01h05m10s.mp4",
+    "text_preview": "It just to clarify, this um item B, the developer does not know what is going to put be put in here yet, correct? Commissioner. as I learn on the planning commission here, we we ask for a zone because we're in the proces"
+  },
+  {
+    "global_idx": 71,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 11,
+    "start": 3911.41,
+    "end": 3935.97,
+    "hms": "01h05m11s-01h05m36s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn11_global071_01h05m11s-01h05m36s.mp4",
+    "text_preview": "Uh how big is that northern parcel? How many is it two acres, three acres? What is it? know better than staff. I trust you. 4.79 acres. [4.7?] 4.79 is what I heard."
+  },
+  {
+    "global_idx": 72,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 30,
+    "start": 3935.97,
+    "end": 3986.99,
+    "hms": "01h05m36s-01h06m27s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn30_global072_01h05m36s-01h06m27s.mp4",
+    "text_preview": "Is is what's to the west of that? Is there Is that already used or Miss Chair Miss Chertriu, uh it's Yes. So, Miss Chertriu, the the lot that is basically next to the northern lot on the north side of the frontage road i"
+  },
+  {
+    "global_idx": 73,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 12,
+    "start": 3986.99,
+    "end": 3999.74,
+    "hms": "01h06m27s-01h06m40s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn12_global073_01h06m27s-01h06m40s.mp4",
+    "text_preview": "Okay. Any other discussion or questions? Comments by the commission. Hearing none, will staff please call roll?"
+  },
+  {
+    "global_idx": 74,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 3999.76,
+    "end": 4006.47,
+    "hms": "01h06m40s-01h06m46s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn06_global074_01h06m40s-01h06m46s.mp4",
+    "text_preview": "And as a reminder, we are on the zoning map amendment."
+  },
+  {
+    "global_idx": 75,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 17,
+    "start": 4007.95,
+    "end": 4024.39,
+    "hms": "01h06m48s-01h07m04s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn17_global075_01h06m48s-01h07m04s.mp4",
+    "text_preview": "Aye. Justin Tripp? Megan Connor? Aye. [Darryl Hibbens?] Yes."
+  },
+  {
+    "global_idx": 76,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 4024.39,
+    "end": 4027.43,
+    "hms": "01h07m04s-01h07m07s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn07_global076_01h07m04s-01h07m07s.mp4",
+    "text_preview": "Tony Laird? [Yes.] Bob Matheo?"
+  },
+  {
+    "global_idx": 77,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 18,
+    "start": 4027.43,
+    "end": 4030.66,
+    "hms": "01h07m07s-01h07m11s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn18_global077_01h07m07s-01h07m11s.mp4",
+    "text_preview": "Yes. Mr. Chair, that motion passes."
+  },
+  {
+    "global_idx": 78,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 13,
+    "start": 4030.68,
+    "end": 4048.93,
+    "hms": "01h07m11s-01h07m29s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn13_global078_01h07m11s-01h07m29s.mp4",
+    "text_preview": "Okay, thank you. The chair is now looking for a motion on the plat, the expedited plat. Crossing preliminary plat, advancing the final plat to the governing body."
+  },
+  {
+    "global_idx": 79,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 19,
+    "start": 4048.94,
+    "end": 4054.37,
+    "hms": "01h07m29s-01h07m34s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn19_global079_01h07m29s-01h07m34s.mp4",
+    "text_preview": "It's been moved. Do I have a second? Second."
+  },
+  {
+    "global_idx": 80,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 14,
+    "start": 4054.38,
+    "end": 4079.53,
+    "hms": "01h07m34s-01h08m00s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn14_global080_01h07m34s-01h08m00s.mp4",
+    "text_preview": "Thank you. It's been moved and seconded item C uh approving the expedited plat. Is there any discussion before I call roll from the commission? This is the plat map. roll on item C?"
+  },
+  {
+    "global_idx": 81,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 20,
+    "start": 4079.54,
+    "end": 4085.57,
+    "hms": "01h08m00s-01h08m06s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn20_global081_01h08m00s-01h08m06s.mp4",
+    "text_preview": "Darryl Hibbens. Yes. [Tony Lard.] Yes."
+  },
+  {
+    "global_idx": 82,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 4085.58,
+    "end": 4090.45,
+    "hms": "01h08m06s-01h08m10s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn08_global082_01h08m06s-01h08m10s.mp4",
+    "text_preview": "Bob Matheia. [Yes.] Amy Hernandez."
+  },
+  {
+    "global_idx": 83,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 21,
+    "start": 4091.74,
+    "end": 4098.81,
+    "hms": "01h08m12s-01h08m19s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn21_global083_01h08m12s-01h08m19s.mp4",
+    "text_preview": "Megan Connor. Aye. Justin Tripp. Yes."
+  },
+  {
+    "global_idx": 84,
+    "speaker": "Speaker_08_Voice_Cluster_09",
+    "speaker_turn": 1,
+    "start": 4098.82,
+    "end": 4107.89,
+    "hms": "01h08m19s-01h08m28s",
+    "file_name": "Speaker_08_Voice_Cluster_09_turn01_global084_01h08m19s-01h08m28s.mp4",
+    "text_preview": "Mr. Chair, that motion passes. Can you please read item D into the record?"
+  },
+  {
+    "global_idx": 85,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 2,
+    "start": 4107.9,
+    "end": 4197.33,
+    "hms": "01h08m28s-01h09m57s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn02_global085_01h08m28s-01h09m57s.mp4",
+    "text_preview": "Item D, PUDC-26-274, amendment. present this item? little loud. Sorry about that. Uh Ben Nimmit with Martin Martin Wyoming. I'm here on behalf of Laramie County School District number one. Um we are requesting a zone cha"
+  },
+  {
+    "global_idx": 86,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 31,
+    "start": 4197.34,
+    "end": 4306.09,
+    "hms": "01h09m57s-01h11m46s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn31_global086_01h09m57s-01h11m46s.mp4",
+    "text_preview": "That's my presentation. I'll stand by for any questions. Yeah, are there any questions of the commission for the applicant? Mr. Chair, through you [Commissioner.] What happens to the original building? So, through you, M"
+  },
+  {
+    "global_idx": 87,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 15,
+    "start": 4306.1,
+    "end": 4318.53,
+    "hms": "01h11m46s-01h11m59s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn15_global087_01h11m46s-01h11m59s.mp4",
+    "text_preview": "Okay. Like I said, it wasn't really relevant to zoning, but I was just checking. Any other questions? Can staff please provide the staff report? Thanks."
+  },
+  {
+    "global_idx": 88,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 32,
+    "start": 4318.54,
+    "end": 4387.35,
+    "hms": "01h11m59s-01h13m07s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn32_global088_01h11m59s-01h13m07s.mp4",
+    "text_preview": "Chair members of the commission, kind of way planning and development department. So this project is located south of and adjacent to Oak Valley Lane between Marshall Road and Syracuse Road. Uh this is the northern porti"
+  },
+  {
+    "global_idx": 89,
+    "speaker": "Speaker_13_Meeting_Chair",
+    "speaker_turn": 2,
+    "start": 4387.36,
+    "end": 4393.67,
+    "hms": "01h13m07s-01h13m14s",
+    "file_name": "Speaker_13_Meeting_Chair_turn02_global089_01h13m07s-01h13m14s.mp4",
+    "text_preview": "Okay. Thank you for that uh commission. Are there any questions for staff?"
+  },
+  {
+    "global_idx": 90,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 33,
+    "start": 4393.68,
+    "end": 4509.83,
+    "hms": "01h13m14s-01h15m10s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn33_global090_01h13m14s-01h15m10s.mp4",
+    "text_preview": "Uh maybe this is back for for the gentleman from the school city, but which way would the main entrance be for the new Which way would the main entrance face for the new school? Would it be north or south then? It'd be s"
+  },
+  {
+    "global_idx": 91,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 16,
+    "start": 4511.34,
+    "end": 4526.31,
+    "hms": "01h15m11s-01h15m26s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn16_global091_01h15m11s-01h15m26s.mp4",
+    "text_preview": "It's been moved and seconded. Any comments, questions, proposed amendments from the commission? Hearing none, will staff please call roll?"
+  },
+  {
+    "global_idx": 92,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 22,
+    "start": 4532.16,
+    "end": 4543.61,
+    "hms": "01h15m32s-01h15m44s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn22_global092_01h15m32s-01h15m44s.mp4",
+    "text_preview": "Bob Mathia. Amy Hernandez. Aye. Justin Tripp. Yes. [Daryl Hibbs.] Yes."
+  },
+  {
+    "global_idx": 93,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 23,
+    "start": 4544.58,
+    "end": 4556.29,
+    "hms": "01h15m45s-01h15m56s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn23_global093_01h15m45s-01h15m56s.mp4",
+    "text_preview": "Yes. Mr. Chair, that motion passes. Thank you. Staff, please read item E into the record."
+  },
+  {
+    "global_idx": 94,
+    "speaker": "Speaker_09_Meeting_Clerk",
+    "speaker_turn": 3,
+    "start": 4556.3,
+    "end": 5850.52,
+    "hms": "01h15m56s-01h37m31s",
+    "file_name": "Speaker_09_Meeting_Clerk_turn03_global094_01h15m56s-01h37m31s.mp4",
+    "text_preview": "Item Excuse [clears throat] me. Item E. Uh the Ridge Urban Renewal Plan and project. Do we have the agent for the applicant? Okay. Do we have an agent for the applicant here to present this item, please? name is Patrick "
+  },
+  {
+    "global_idx": 95,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 24,
+    "start": 5850.53,
+    "end": 5852.09,
+    "hms": "01h37m31s-01h37m32s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn24_global095_01h37m31s-01h37m32s.mp4",
+    "text_preview": "[clears throat]"
+  },
+  {
+    "global_idx": 96,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 34,
+    "start": 5852.1,
+    "end": 6187.85,
+    "hms": "01h37m32s-01h43m08s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn34_global096_01h37m32s-01h43m08s.mp4",
+    "text_preview": "So I would like to note that um in in this entire application process, provide a proforma of that also um will that will identify what their financial gap is and what their uh expected rate of return is to make sure that"
+  },
+  {
+    "global_idx": 97,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 25,
+    "start": 6187.86,
+    "end": 6191.93,
+    "hms": "01h43m08s-01h43m12s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn25_global097_01h43m08s-01h43m12s.mp4",
+    "text_preview": "Mr. Chair. Commissioner Laird."
+  },
+  {
+    "global_idx": 98,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 35,
+    "start": 6191.94,
+    "end": 6772.16,
+    "hms": "01h43m12s-01h52m52s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn35_global098_01h43m12s-01h52m52s.mp4",
+    "text_preview": "A couple for Charles. Um So just just refresh for me. I was trying to track the I was thinking the logistics of how all this works. The I think what you're saying is the developer will get financing, get a loan from some"
+  },
+  {
+    "global_idx": 99,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 26,
+    "start": 6772.17,
+    "end": 6781.68,
+    "hms": "01h52m52s-01h53m02s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn26_global099_01h52m52s-01h53m02s.mp4",
+    "text_preview": "Any Commissioner Lair."
+  },
+  {
+    "global_idx": 100,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 36,
+    "start": 6781.69,
+    "end": 6838.12,
+    "hms": "01h53m02s-01h53m58s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn36_global100_01h53m02s-01h53m58s.mp4",
+    "text_preview": "Mr. Chair, question for staff. Um I think I think there might be a typo here on page eight the list of uh condition or modifications that would be uh included in our motion for approval. The very last one F, 2F reads rem"
+  },
+  {
+    "global_idx": 101,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 17,
+    "start": 6838.13,
+    "end": 6868.4,
+    "hms": "01h53m58s-01h54m28s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn17_global101_01h53m58s-01h54m28s.mp4",
+    "text_preview": "Any other questions for the commission? For staff or the applicant? Hearing none. I'll now open this item up for public comment. Are there any members of the public who are either present here or via Zoom who wish to com"
+  },
+  {
+    "global_idx": 102,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 27,
+    "start": 6871.37,
+    "end": 6957.3,
+    "hms": "01h54m31s-01h55m57s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn27_global102_01h54m31s-01h55m57s.mp4",
+    "text_preview": "Brandon, you should be able to unmute yourself. We just can't hear you. there anybody else here or via Zoom who wants to speak on this item? Comment on this item. is Brandon's mouth moving? log on on a different account."
+  },
+  {
+    "global_idx": 103,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 37,
+    "start": 6961.77,
+    "end": 6972.4,
+    "hms": "01h56m02s-01h56m12s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn37_global103_01h56m02s-01h56m12s.mp4",
+    "text_preview": "Okay. Hey, first off, I appreciate your patience with me. Keep my comments brief. Uh honestly, I'm a huge supporter of this project. Uh Brandon Brandon, please provide your name and address."
+  },
+  {
+    "global_idx": 104,
+    "speaker": "Speaker_13_Meeting_Chair",
+    "speaker_turn": 3,
+    "start": 6972.41,
+    "end": 7035.96,
+    "hms": "01h56m12s-01h57m16s",
+    "file_name": "Speaker_13_Meeting_Chair_turn03_global104_01h56m12s-01h57m16s.mp4",
+    "text_preview": "Brandon Swain. Brandon Swain, 3201 Cheyenne Street. Sorry, I was a bit overzealous there. Uh anyhow, I'll keep my comments brief. I'm a big supporter of this uh project. I drive on Ridge Road northbound to Story Boulevar"
+  },
+  {
+    "global_idx": 105,
+    "speaker": "Speaker_11_Voice_Cluster_10",
+    "speaker_turn": 2,
+    "start": 7035.97,
+    "end": 7037.96,
+    "hms": "01h57m16s-01h57m18s",
+    "file_name": "Speaker_11_Voice_Cluster_10_turn02_global105_01h57m16s-01h57m18s.mp4",
+    "text_preview": "Thank you. It's been moved. Is there a second?"
+  },
+  {
+    "global_idx": 106,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 28,
+    "start": 7037.97,
+    "end": 7039.8,
+    "hms": "01h57m18s-01h57m20s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn28_global106_01h57m18s-01h57m20s.mp4",
+    "text_preview": "Second."
+  },
+  {
+    "global_idx": 107,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 18,
+    "start": 7039.81,
+    "end": 7057.16,
+    "hms": "01h57m20s-01h57m37s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn18_global107_01h57m20s-01h57m37s.mp4",
+    "text_preview": "Okay. I I was trying to do some quick research on statutory research. Does this require a majority of the entire board? Am I required to vote on this thing as chair? By statute."
+  },
+  {
+    "global_idx": 108,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 38,
+    "start": 7059.93,
+    "end": 7070.96,
+    "hms": "01h57m40s-01h57m51s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn38_global108_01h57m40s-01h57m51s.mp4",
+    "text_preview": "Chair, that is a really good question. Um you know, I do not Under the bylaws, you are only able to vote on anything in the case of a tie."
+  },
+  {
+    "global_idx": 109,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 19,
+    "start": 7070.97,
+    "end": 7086.96,
+    "hms": "01h57m51s-01h58m07s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn19_global109_01h57m51s-01h58m07s.mp4",
+    "text_preview": "Okay. We'll roll with that. Any comments or discussion from the commission beyond my trepidation about freezing the school district out from property taxes to build housing?"
+  },
+  {
+    "global_idx": 110,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 39,
+    "start": 7088.89,
+    "end": 7114.16,
+    "hms": "01h58m09s-01h58m34s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn39_global110_01h58m09s-01h58m34s.mp4",
+    "text_preview": "Just just just my little question back to the typo before. Is that okay that that's going to be corrected ultimately, cuz that is truly part of the motion since it's part of those modifications? Chair, members of the Pla"
+  },
+  {
+    "global_idx": 111,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 29,
+    "start": 7114.17,
+    "end": 7120.12,
+    "hms": "01h58m34s-01h58m40s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn29_global111_01h58m34s-01h58m40s.mp4",
+    "text_preview": "Or or would staff prefer an amendment to the motion?"
+  },
+  {
+    "global_idx": 112,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 40,
+    "start": 7120.13,
+    "end": 7130.76,
+    "hms": "01h58m40s-01h58m51s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn40_global112_01h58m40s-01h58m51s.mp4",
+    "text_preview": "Chair members of the Planning Commission, I really wouldn't we've noted it enough that it's it's there. Um an amendment would just complicate the memorandum that would go to the governing body."
+  },
+  {
+    "global_idx": 113,
+    "speaker": "Speaker_05_Voice_Cluster_02",
+    "speaker_turn": 20,
+    "start": 7130.77,
+    "end": 7158.8,
+    "hms": "01h58m51s-01h59m19s",
+    "file_name": "Speaker_05_Voice_Cluster_02_turn20_global113_01h58m51s-01h59m19s.mp4",
+    "text_preview": "Okay. Thank you. Any other comments, question, discussion by the commission? Commissioner [Go ahead.] No no, I see that your microphone is lit. Okay. Okay. Any any comment or discussion from commissioners online? Staff, "
+  },
+  {
+    "global_idx": 114,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 30,
+    "start": 7158.81,
+    "end": 7184.56,
+    "hms": "01h59m19s-01h59m45s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn30_global114_01h59m19s-01h59m45s.mp4",
+    "text_preview": "Amy Hernandez. Aye. Daryl Hibbins. Yes. [Bob Mathia.] Yes. Megan Conner. No. Justin Tripp. Yes. Tony Lair. Yes. Mr. Chair, that motion passes."
+  },
+  {
+    "global_idx": 115,
+    "speaker": "Speaker_01_Voice_Cluster_04",
+    "speaker_turn": 41,
+    "start": 7184.57,
+    "end": 7389.92,
+    "hms": "01h59m45s-02h03m10s",
+    "file_name": "Speaker_01_Voice_Cluster_04_turn41_global115_01h59m45s-02h03m10s.mp4",
+    "text_preview": "Okay, thank you. Other business, staff announcements. better announce that I intend to leave the commission effective at the end of the year. And just in case we don't have a another meeting. Or do we have a mid-month? a"
+  },
+  {
+    "global_idx": 116,
+    "speaker": "Speaker_02_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 7389.93,
+    "end": 7471.96,
+    "hms": "02h03m10s-02h04m32s",
+    "file_name": "Speaker_02_Voice_Cluster_01_turn09_global116_02h03m10s-02h04m32s.mp4",
+    "text_preview": "We can sort it out, I suppose, in a pinch. I don't have to take my next office until the 12th. have kicked off the comprehensive plan update. Um so that has been kicked off. Um you all should have had that email that I h"
+  },
+  {
+    "global_idx": 117,
+    "speaker": "Speaker_03_Voice_Cluster_05",
+    "speaker_turn": 31,
+    "start": 7471.97,
+    "end": 7474.17,
+    "hms": "02h04m32s-02h04m34s",
+    "file_name": "Speaker_03_Voice_Cluster_05_turn31_global117_02h04m32s-02h04m34s.mp4",
+    "text_preview": "Thank you."
+  }
+]
