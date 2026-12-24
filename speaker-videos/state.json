@@ -2838,6 +2838,19 @@
       "speakers": 11,
       "clips": 54,
       "status": "published"
+    },
+    "cochwy-December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys": {
+      "identifier": "cochwy-December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys",
+      "date": "2026-12-17",
+      "title": "December 7, 2026, Cheyenne Planning Commission Meeting",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-12-17-5SwTjMXigys",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-17-5SwTjMXigys",
+      "index_path": "speaker-videos/2026-12-17_December_7_2026_Cheyenne_Planning_Commission_Meet/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-12-17_December_7_2026_Cheyenne_Planning_Commission_Meet/episode.json",
+      "speakers": 13,
+      "clips": 117,
+      "status": "published"
     }
   }
 }
