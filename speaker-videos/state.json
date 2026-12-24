@@ -2916,6 +2916,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Cheyenne_Rail_Site_Study_Presentation_-05-30-25": {
+      "identifier": "cochwy-Work_Session_-_Cheyenne_Rail_Site_Study_Presentation_-05-30-25",
+      "date": "2025-05-31",
+      "title": "Work Session - Cheyenne Rail Site Study Presentation -05-30-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-05-31-n_-05-30-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-05-31-n_-05-30-25",
+      "index_path": "speaker-videos/2025-05-31_Work_Session_-_Cheyenne_Rail_Site_Study_Presentat/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-05-31_Work_Session_-_Cheyenne_Rail_Site_Study_Presentat/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
