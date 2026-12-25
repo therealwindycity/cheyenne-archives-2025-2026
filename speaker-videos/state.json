@@ -2994,6 +2994,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_FY_2026_Budget_-_Planning_Development_and_Downtown_Development_Authority": {
+      "identifier": "cochwy-Work_Session_-_FY_2026_Budget_-_Planning_Development_and_Downtown_Development_Authority",
+      "date": "2025-05-16",
+      "title": "Work Session - FY 2026 Budget - Planning & Development and Downtown Development Authority",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-05-16-t_Authority",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-05-16-t_Authority",
+      "index_path": "speaker-videos/2025-05-16_Work_Session_-_FY_2026_Budget_-_Planning_Developm/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-05-16_Work_Session_-_FY_2026_Budget_-_Planning_Developm/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
