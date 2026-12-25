@@ -3150,6 +3150,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Public_Services_Committee_04-21-25": {
+      "identifier": "cochwy-Public_Services_Committee_04-21-25",
+      "date": "2025-04-23",
+      "title": "Public Services Committee 04-21-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-04-23-ee_04-21-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-04-23-ee_04-21-25",
+      "index_path": "speaker-videos/2025-04-23_Public_Services_Committee_04-21-25/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-04-23_Public_Services_Committee_04-21-25/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
