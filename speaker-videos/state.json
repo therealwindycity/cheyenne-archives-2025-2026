@@ -3176,6 +3176,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_04-18-25_-_BOPU_FY_2026_Budget_Presentation": {
+      "identifier": "cochwy-Work_Session_04-18-25_-_BOPU_FY_2026_Budget_Presentation",
+      "date": "2025-04-21",
+      "title": "Work Session 04-18-25 - BOPU FY 2026 Budget Presentation",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-04-21-resentation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-04-21-resentation",
+      "index_path": "speaker-videos/2025-04-21_Work_Session_04-18-25_-_BOPU_FY_2026_Budget_Prese/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-04-21_Work_Session_04-18-25_-_BOPU_FY_2026_Budget_Prese/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
