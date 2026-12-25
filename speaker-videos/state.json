@@ -3046,6 +3046,19 @@
       "speakers": 10,
       "clips": 75,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_FY_2026_-_City_Attorney_Engineering_Dept._-05-09-25": {
+      "identifier": "cochwy-Work_Session_-_FY_2026_-_City_Attorney_Engineering_Dept._-05-09-25",
+      "date": "2025-05-10",
+      "title": "Work Session - FY 2026 - City Attorney & Engineering Dept. -05-09-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-05-10-._-05-09-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-05-10-._-05-09-25",
+      "index_path": "speaker-videos/2025-05-10_Work_Session_-_FY_2026_-_City_Attorney_Engineerin/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-05-10_Work_Session_-_FY_2026_-_City_Attorney_Engineerin/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
