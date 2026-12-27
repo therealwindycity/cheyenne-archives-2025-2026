@@ -3345,6 +3345,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_Council_Special_Meeting_with_I.A.F.F_Local_No_279_-_02-24-25_-_Complete_Meeting": {
+      "identifier": "cochwy-City_Council_Special_Meeting_with_I.A.F.F_Local_No_279_-_02-24-25_-_Complete_Meeting",
+      "date": "2025-02-25",
+      "title": "City Council/Special Meeting with I.A.F.F Local No 279 - 02-24-25 - Complete Meeting",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-02-25-ete_Meeting",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-02-25-ete_Meeting",
+      "index_path": "speaker-videos/2025-02-25_City_Council_Special_Meeting_with_I.A.F.F_Local_N/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-02-25_City_Council_Special_Meeting_with_I.A.F.F_Local_N/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
