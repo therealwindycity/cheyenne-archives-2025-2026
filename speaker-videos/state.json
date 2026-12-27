@@ -3475,6 +3475,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-CFR_Recruitment_Video": {
+      "identifier": "cochwy-CFR_Recruitment_Video",
+      "date": "2025-01-30",
+      "title": "CFR Recruitment Video",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-01-30-tment_Video",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-01-30-tment_Video",
+      "index_path": "speaker-videos/2025-01-30_CFR_Recruitment_Video/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-01-30_CFR_Recruitment_Video/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
