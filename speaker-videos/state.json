@@ -3423,6 +3423,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Goal_Setting_2025_-_Round_2_02-04-25": {
+      "identifier": "cochwy-Goal_Setting_2025_-_Round_2_02-04-25",
+      "date": "2025-02-05",
+      "title": "Goal Setting 2025 - Round 2 02-04-25",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-02-05-_2_02-04-25",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-02-05-_2_02-04-25",
+      "index_path": "speaker-videos/2025-02-05_Goal_Setting_2025_-_Round_2_02-04-25/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-02-05_Goal_Setting_2025_-_Round_2_02-04-25/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
