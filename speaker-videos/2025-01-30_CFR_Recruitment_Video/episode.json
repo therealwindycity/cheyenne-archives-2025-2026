@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-CFR_Recruitment_Video",
+  "title": "CFR Recruitment Video",
+  "date": "2025-01-30",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-01-30-tment_Video",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-01-30-tment_Video",
+  "archive_embed_url": "https://archive.org/embed/cochwy-CFR_Recruitment_Video",
+  "archive_stream_url": "https://archive.org/download/cochwy-CFR_Recruitment_Video/CFR_Recruitment_Video.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 17688140,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-01-30-tment_Video/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
