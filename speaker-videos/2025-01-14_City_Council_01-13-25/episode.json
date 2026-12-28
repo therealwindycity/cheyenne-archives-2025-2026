@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_Council_01-13-25",
+  "title": "City Council 01-13-25",
+  "date": "2025-01-14",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-01-14-il_01-13-25",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-01-14-il_01-13-25",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_01-13-25",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_01-13-25/City_Council_01-13-25.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Glenn_Garrett",
+      "clips_count": 1,
+      "size_bytes": 367779440,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-01-14-il_01-13-25/Speaker_01_Glenn_Garrett_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
