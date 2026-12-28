@@ -3540,6 +3540,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_01-17-25_-_Sanitation_Rerouting": {
+      "identifier": "cochwy-Work_Session_-_01-17-25_-_Sanitation_Rerouting",
+      "date": "2025-01-18",
+      "title": "Work Session - 01-17-25 - Sanitation Rerouting",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2025-01-18-n_Rerouting",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-01-18-n_Rerouting",
+      "index_path": "speaker-videos/2025-01-18_Work_Session_-_01-17-25_-_Sanitation_Rerouting/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2025-01-18_Work_Session_-_01-17-25_-_Sanitation_Rerouting/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
