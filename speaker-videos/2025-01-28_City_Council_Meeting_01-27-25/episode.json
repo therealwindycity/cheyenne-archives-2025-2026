@@ -1,0 +1,45 @@
+{
+  "identifier": "cochwy-City_Council_Meeting_01-27-25",
+  "title": "City Council Meeting 01-27-25",
+  "date": "2025-01-28",
+  "season": 14,
+  "repo": "therealwindycity/cheyenne-archives-2025-2026",
+  "release_tag": "speaker-videos-2025-01-28-ng_01-27-25",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2025-01-28-ng_01-27-25",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_Meeting_01-27-25",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_Meeting_01-27-25/City_Council_Meeting_01-27-25.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_05",
+      "clips_count": 2,
+      "size_bytes": 5699021,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-01-28-ng_01-27-25/Speaker_01_Voice_Cluster_05_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_03",
+      "clips_count": 9,
+      "size_bytes": 62181202,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-01-28-ng_01-27-25/Speaker_02_Voice_Cluster_03_09_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_02",
+      "clips_count": 7,
+      "size_bytes": 8167155,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-01-28-ng_01-27-25/Speaker_03_Voice_Cluster_02_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_01",
+      "clips_count": 7,
+      "size_bytes": 23277864,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-01-28-ng_01-27-25/Speaker_04_Voice_Cluster_01_07_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_04",
+      "clips_count": 4,
+      "size_bytes": 4121449,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/download/speaker-videos-2025-01-28-ng_01-27-25/Speaker_05_Voice_Cluster_04_04_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 29
+}
