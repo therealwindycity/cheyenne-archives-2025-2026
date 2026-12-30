@@ -3618,6 +3618,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-The_City_at_Work_-_Working_for_the_City-IwTkcvLHZV0": {
+      "identifier": "cochwy-The_City_at_Work_-_Working_for_the_City-IwTkcvLHZV0",
+      "date": "2026-12-30",
+      "title": "The City at Work - Working for the City",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-12-30-IwTkcvLHZV0",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-30-IwTkcvLHZV0",
+      "index_path": "speaker-videos/2026-12-30_The_City_at_Work_-_Working_for_the_City/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-12-30_The_City_at_Work_-_Working_for_the_City/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
