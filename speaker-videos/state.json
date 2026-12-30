@@ -3631,6 +3631,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_Council_-_12-28-26-3Gp5-Vcvrjk": {
+      "identifier": "cochwy-City_Council_-_12-28-26-3Gp5-Vcvrjk",
+      "date": "2026-12-29",
+      "title": "City Council - 12-28-26",
+      "repo": "therealwindycity/cheyenne-archives-2025-2026",
+      "release_tag": "speaker-videos-2026-12-29-3Gp5-Vcvrjk",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/releases/tag/speaker-videos-2026-12-29-3Gp5-Vcvrjk",
+      "index_path": "speaker-videos/2026-12-29_City_Council_-_12-28-26/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2026-12-29_City_Council_-_12-28-26/episode.json",
+      "speakers": 10,
+      "clips": 340,
+      "status": "published"
     }
   }
 }
